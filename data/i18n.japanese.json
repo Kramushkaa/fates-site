@@ -1,0 +1,187 @@
+{
+  "strings": {
+    "site_title": "Might & Magic Fates — カードライブラリ",
+    "catalog": "カタログ",
+    "timeline": "タイムライン",
+    "search": "カードを検索",
+    "reset": "リセット",
+    "filters": "フィルター",
+    "type": "タイプ",
+    "faction": "勢力",
+    "school": "魔法学校",
+    "payday": "ゴールド生産",
+    "page": "ページ",
+    "cards": "カード",
+    "changes": "変更",
+    "durability": "耐久力",
+    "description": "説明",
+    "initial_release": "初期リリース",
+    "rotation_stale": "ローテーション情報が古い可能性があります",
+    "sort": "並び替え",
+    "language": "言語",
+    "sort_name": "名前",
+    "sort_cost": "コスト",
+    "sort_attack": "攻撃",
+    "sort_health": "体力",
+    "sort_rarity": "レアリティ",
+    "sort_release": "リリース",
+    "subtype": "サブタイプ",
+    "keywords": "キーワード",
+    "release": "リリース",
+    "week": "週",
+    "period": "リリース / 週",
+    "in_rotation": "ローテーション中",
+    "rotated_out": "除外",
+    "not_released": "未リリース",
+    "featured": "注目",
+    "first_release": "初リリース",
+    "limited": "限定",
+    "download_png": "PNGをダウンロード",
+    "related": "関連カード",
+    "skills": "ヒーロースキル",
+    "lore": "伝承",
+    "balance_changes": "バランス調整",
+    "rotation_history": "ローテーション履歴",
+    "no_cards": "カードが見つかりません",
+    "token": "トークン",
+    "arrived": "追加",
+    "left": "除外",
+    "restored": "復帰",
+    "game_update": "ゲームアップデート",
+    "rotation_week": "週次ローテーション",
+    "unreleased_arrived": "データに追加、まだ入手不可",
+    "observed": "検出",
+    "all": "すべて",
+    "edition": "エディション"
+  },
+  "types": {
+    "artifact": "遺物",
+    "building": "建造物",
+    "hero": "ヒーロー",
+    "spell": "呪文",
+    "unit": "クリーチャー"
+  },
+  "factions": {
+    "faction_academy": "アカデミー",
+    "faction_haven": "ヘイヴン",
+    "faction_inferno": "インフェルノ",
+    "faction_necropolis": "ネクロポリス",
+    "faction_neutral": "中立",
+    "faction_stronghold": "ストロングホールド",
+    "faction_sylvan": "シルヴァン"
+  },
+  "schools": {
+    "air": "風",
+    "darkness": "闇",
+    "earth": "大地",
+    "fire": "炎",
+    "light": "光",
+    "neutral": "力",
+    "primal": "原初",
+    "water": "Water"
+  },
+  "rarities": {
+    "Common": "コモン",
+    "Rare": "レア",
+    "Epic": "エピック",
+    "Legendary": "レジェンダリー"
+  },
+  "subtypes": {
+    "unit_angel": "天使",
+    "unit_beast": "ビースト",
+    "unit_construct": "人造クリーチャー",
+    "unit_demon": "デーモン",
+    "unit_djinn": "ジン",
+    "unit_dragon": "ドラゴン",
+    "unit_elemental": "精霊",
+    "unit_elf": "エルフ",
+    "unit_human": "人間",
+    "unit_orc": "オーク",
+    "unit_spirit": "精神",
+    "unit_undead": "アンデッド",
+    "unit_vampire": "ヴァンパイア",
+    "unit_wizard": "ウィザード"
+  },
+  "keywords": {
+    "attack_twice_keyword": {
+      "name": "ダブルアタック",
+      "desc": "2回攻撃可能。"
+    },
+    "battle_cry_keyword": {
+      "name": "配備",
+      "desc": "プレイすると次の効果を発動。"
+    },
+    "cleave_keyword": {
+      "name": "クリーブ",
+      "desc": "攻撃すると近くの対象にもダメージを与える。"
+    },
+    "death_rattle_keyword": {
+      "name": "死",
+      "desc": "この対象が倒れると次の効果を発動。"
+    },
+    "extra_attack_keyword": {
+      "name": "ダブルアタック",
+      "desc": "2回攻撃可能。"
+    },
+    "fly_keyword": {
+      "name": "飛行",
+      "desc": "飛行または遠距離を持たないキャラクターからは攻撃されない。"
+    },
+    "holy_shield_keyword": {
+      "name": "ホーリーシールド",
+      "desc": "次回のダメージを吸収する。"
+    },
+    "immune_to_retaliation_keyword": {
+      "name": "反撃無効",
+      "desc": "このキャラクターが攻撃した場合、ターゲットは反撃できない。"
+    },
+    "lifeleech_keyword": {
+      "name": "ライフリーチ",
+      "desc": "与えたダメージと同量のライフを回復する。"
+    },
+    "onkill_keyword": {
+      "name": "スレイ",
+      "desc": "このキャラクターがクリーチャーを倒したときに発動。"
+    },
+    "ranged_keyword": {
+      "name": "遠距離",
+      "desc": "反撃を受けずに攻撃できる。飛行するキャラクターを攻撃できる。"
+    },
+    "resurrection_keyword": {
+      "name": "Resurrection",
+      "desc": ""
+    },
+    "spell_immune_keyword": {
+      "name": "呪文無効",
+      "desc": "味方や敵が発動したすべての呪文効果とダメージを受けない。"
+    },
+    "stealth_keyword": {
+      "name": "ステルス",
+      "desc": "呪文や効果の対象にならず、攻撃もされない。\nユニットが攻撃する、ダメージを受ける、またはターンが終了すると解除される。"
+    },
+    "stun_touch_keyword": {
+      "name": "スタン",
+      "desc": "スタンされたキャラクターはラウンド終了時まで攻撃、反撃、発動できない。"
+    },
+    "taunt_keyword": {
+      "name": "プロテクター",
+      "desc": "相手のキャラクターは、まずプロテクターを持つキャラクターを攻撃しなければならない。"
+    }
+  },
+  "editions": {
+    "card_edition_set_01_origin": "起源",
+    "card_edition_set_base": "Base",
+    "card_edition_set_inprogress": "未リリース"
+  },
+  "states": {
+    "": "",
+    "FirstRelease": "初リリース",
+    "LimitedSupply": "限定",
+    "Removed": "除外",
+    "UpcomingSet": "未リリース",
+    "Token": "トークン",
+    "FTUE": "未リリース",
+    "NonPack": "未リリース"
+  },
+  "language": "japanese"
+}

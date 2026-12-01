@@ -1,0 +1,5663 @@
+{
+  "version": "8.1.1582",
+  "build": "build_26951917_2026_11_27",
+  "date": "2026-11-27",
+  "rotation_week": "2026-11-24",
+  "availability_known": true,
+  "initial": false,
+  "version_known": true,
+  "cards": {
+    "card.unit.wretched_ghoul.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 3,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Wretched Ghoul",
+      "desc": ""
+    },
+    "card.unit.peasant.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": 1,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Peasant",
+      "desc": "Gold Production +1"
+    },
+    "card.building.heretic_library.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": 8,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Heretic's Library",
+      "desc": "Activate: Add a random Fire spell to your hand. Deal 2 damage to your Hero."
+    },
+    "card.unit.blood_frenzied_wyvern.name": {
+      "cost": 8,
+      "payday": 2,
+      "attack": 5,
+      "health": 8,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Blood-Frenzied Wyvern",
+      "desc": "Fly\nEnrage: Gain +2/+2"
+    },
+    "card.unit.crusher.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 3,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Crusher",
+      "desc": ""
+    },
+    "card.unit.phoenix.name": {
+      "cost": 8,
+      "payday": 1,
+      "attack": 6,
+      "health": 4,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "fly_keyword",
+        "resurrection_keyword"
+      ],
+      "name": "Phoenix",
+      "desc": "Fly\nDeath: This creature is revived Stunned, or Banish it if it already died this round."
+    },
+    "card.building.tower_of_the_elders.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": 6,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Tower of the Elders",
+      "desc": "Activate: Return target friendly creature to your hand."
+    },
+    "card.unit.angry_wyvern.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 3,
+      "health": 6,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Angry Wyvern",
+      "desc": "Whenever this creature is damaged, gain +2 Attack and Fly."
+    },
+    "card.unit.vestal.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 1,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Vestal",
+      "desc": "At the end of the round, restore 2 Health to friendly characters."
+    },
+    "card.spell.dark.culling.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Culling",
+      "desc": "Destroy target creature that costs 3 or less."
+    },
+    "card.spell.dark.shadow_image.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Shadow Image",
+      "desc": "Summon a copy of target creature. Set its Health to 1."
+    },
+    "card.unit.soul_consuming_wraith.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 3,
+      "health": 4,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Soul-consuming Wraith",
+      "desc": "Fly\nSlay: Shelve the targeted creature."
+    },
+    "card.unit.lava_spawn.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
+      "name": "Lava Spawn",
+      "desc": "Fly\nDeploy: Summon 2 copies of itself."
+    },
+    "card.spell.neutral.weapon_supplies.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Weapon Supplies",
+      "desc": "Shelve 1 artifact card."
+    },
+    "card.spell.earth.wasp_swarm.name": {
+      "cost": 3,
+      "payday": 1,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Wasp Swarm",
+      "desc": "Stun target creature. Create a Wasp Swarm in your hand."
+    },
+    "card.unit.enslaved_harpy.name": {
+      "cost": 0,
+      "payday": 2,
+      "attack": 3,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Enslaved Harpy",
+      "desc": "Deploy: Can't attack this round."
+    },
+    "card.unit.dryad.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Dryad",
+      "desc": "Deploy: Restore 3 Health to Adjacent Elemental creatures."
+    },
+    "card.spell.dark.a_life_for_a_life.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "A life for a life",
+      "desc": "Target a friendly creature. Destroy it and a random enemy creature of equal cost or less."
+    },
+    "card.spell.prime.implosion.name": {
+      "cost": 10,
+      "payday": 1,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Implosion",
+      "desc": "Deal 10 damage to target entity."
+    },
+    "card.spell.neutral.revised_tactics.name": {
+      "cost": 1,
+      "payday": 1,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Revised Tactics",
+      "desc": "Give the Initiative to target Hero."
+    },
+    "card.unit.manastorm_titan.name": {
+      "cost": 11,
+      "payday": 2,
+      "attack": 6,
+      "health": 6,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Manastorm Titan",
+      "desc": "Deploy: Prime spells in your hand cost 0 until end of round."
+    },
+    "card.unit.surging_djinn.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 3,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
+      "name": "Surging Djinn",
+      "desc": "Fly\nDeploy: Deal 1 damage to all enemy entities for each friendly artifact on the board."
+    },
+    "card.unit.doom_bringer.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 5,
+      "health": 3,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "death_rattle_keyword"
+      ],
+      "name": "Doom Bringer",
+      "desc": "Death: Deal 3 damage to the enemy Hero."
+    },
+    "card.unit.nergal_lord_of_pestilence.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 2,
+      "health": 6,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Nergal, Lord of Pestilence",
+      "desc": "After each of your combat turn, give -1 Attack and deal 1 damage to all non-Undead creatures."
+    },
+    "card.unit.nature_elemental.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Nature Elemental",
+      "desc": "Deploy: Give +1 Health to friendly characters."
+    },
+    "card.spell.prime.void_ripple.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Void Ripple",
+      "desc": "Banish target creature."
+    },
+    "card.unit.rotting_zombie.name": {
+      "cost": 1,
+      "payday": 1,
+      "attack": 1,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "taunt_keyword"
+      ],
+      "name": "Rotting Zombie",
+      "desc": "Protector"
+    },
+    "card.unit.horned_overseer.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 5,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Horned Overseer",
+      "desc": ""
+    },
+    "card.unit.falcon_praetorian.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Falcon Praetorian",
+      "desc": ""
+    },
+    "card.unit.ancestral_champion.name": {
+      "cost": 3,
+      "payday": 1,
+      "attack": 4,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "death_rattle_keyword"
+      ],
+      "name": "Ancestral Champion",
+      "desc": "Death: Gain 1 XP."
+    },
+    "card.unit.skeleton.name": {
+      "cost": 0,
+      "payday": 2,
+      "attack": 1,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Skeleton",
+      "desc": ""
+    },
+    "card.spell.dark.dance_of_the_dead.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Dance of the Dead",
+      "desc": "Summon 3 Undead that cost 2 or less at random from your Graveyard."
+    },
+    "card.unit.sinithala.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 4,
+      "health": 4,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "death_rattle_keyword"
+      ],
+      "name": "Sinithala",
+      "desc": "Whenever you summon an Elemental, give it +2/+1.\nDeath: Add a Dryad to your Shelve."
+    },
+    "card.unit.spellhungry_breeder.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 3,
+      "health": 3,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Spell-hungry Breeder",
+      "desc": "Whenever you cast a spell, gain +1 Attack."
+    },
+    "card.unit.siham_spirit_severer.name": {
+      "cost": 10,
+      "payday": 2,
+      "attack": 1,
+      "health": 4,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Siham, Spirit Severer",
+      "desc": "Deploy: Destroy all other creatures. Gain +1 Attack for each creature destroyed."
+    },
+    "card.unit.hakeem_seeker_of_mysteries.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 5,
+      "health": 6,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Hakeem, Seeker of Mysteries",
+      "desc": "Deploy: Add 5 random 1-cost spells to your hand."
+    },
+    "card.unit.chaos_seer.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 1,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Chaos Seer",
+      "desc": "Deploy: Shelve 2 spells cards. Deal 3 damage to your Hero."
+    },
+    "card.unit.sentinel_of_the_ages.name": {
+      "cost": 8,
+      "payday": 2,
+      "attack": 4,
+      "health": 9,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "immune_to_retaliation_keyword",
+        "cleave_keyword"
+      ],
+      "name": "Sentinel of the ages",
+      "desc": "Immune to retaliation\nCleave"
+    },
+    "card.unit.vampire_assassin.name": {
+      "cost": 5,
+      "payday": 1,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Vampire Assassin",
+      "desc": "Deploy: Destroy target enemy creature."
+    },
+    "card.artifact.amulet_of_necromancy.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 5,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Amulet of Necromancy",
+      "desc": "Whenever you summon an Undead creature, give it +2 Attack."
+    },
+    "card.unit.crusader_sergeant.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 3,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Crusader Sergeant",
+      "desc": "Deploy: Gain the Initiative."
+    },
+    "card.spell.earth.deep_roots.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Deep Roots",
+      "desc": "Target enemy creature can't attack this round. Chain to 2 other characters."
+    },
+    "card.unit.sylrael.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 5,
+      "health": 6,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Sylrael",
+      "desc": "At the start of the combat phase, draw the bottom Earth spell of your deck. It costs 0."
+    },
+    "card.unit.treant.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 2,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Treant",
+      "desc": "Deploy: Adjacent characters gain Stealth."
+    },
+    "card.unit.tormentor.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 2,
+      "health": 7,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Tormentor",
+      "desc": "Whenever this creature is damaged, gain +2 Attack."
+    },
+    "card.unit.ranaar_harpy.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 1,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Pao Harpy",
+      "desc": "Fly\nStrike: Give +1 Attack to friendly Beasts."
+    },
+    "card.spell.earth.stone_spike.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Stone Spike",
+      "desc": "Deal 1 damage to all non-Flying enemy entities."
+    },
+    "card.unit.grave_warden.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 3,
+      "health": 8,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Grave Warden",
+      "desc": ""
+    },
+    "card.spell.earth.rock_wall.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Summon Rock Wall",
+      "desc": "Summon 2 Rock Wall that can't attack for your opponent."
+    },
+    "card.unit.bone_ancestor.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 3,
+      "health": 3,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "death_rattle_keyword"
+      ],
+      "name": "Bone Ancestor",
+      "desc": "Death: Friendly Orcs gain Attack equal to this creature's Attack."
+    },
+    "card.unit.sun_crusader.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 5,
+      "health": 5,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Sun Crusader",
+      "desc": "Flanking: Gain +3 Attack for this attack."
+    },
+    "card.building.hangman_tree.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": null,
+      "health": 8,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Hangman Tree",
+      "desc": "Activate: Summon a random Spider."
+    },
+    "card.unit.rakshasa_skirmisher.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": 2,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Rakshasa Skirmisher",
+      "desc": "Flanking: Gain +2 Attack for this attack."
+    },
+    "Cold Fear": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Cold Fear",
+      "desc": "Creatures with 2 Atk or below cannot attack this round."
+    },
+    "card.building.dwarven_smith.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": null,
+      "health": 5,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Dwarven Smith",
+      "desc": "Activate: Your hero has +3 Attack until end of round."
+    },
+    "card.unit.eleonore_voice_of_harmony.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 5,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Eleonore, Voice of Harmony",
+      "desc": "Whenever a friendly creature is summoned, give it Holy Shield."
+    },
+    "card.building.angel_temple.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": 6,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Hall of Memories",
+      "desc": "Activate: Reduce the cost of all friendly Angels by 1 for the rest of this game."
+    },
+    "card.unit.wizard_disciple.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Wizard Disciple",
+      "desc": "Whenever you cast a spell, gain +1/+1."
+    },
+    "card.artifact.necklace_of_vitality.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 5,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Necklace of Vitality",
+      "desc": "Whenever you summon a creature, give it +2 Health."
+    },
+    "card.artifact.sword_of_might.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 2,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Sword of Might",
+      "desc": "Your Hero has +3 Attack."
+    },
+    "card.unit.enraged_cyclops.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 4,
+      "health": 5,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Enraged Cyclops",
+      "desc": "Ranged\nEnrage: Gain +2/+2"
+    },
+    "card.unit.demented.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 3,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Demented",
+      "desc": "Adjacent characters have +1 Attack."
+    },
+    "card.building.arcane_orb.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": null,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Arcane Orb",
+      "desc": "Activate: Spellpower +2 until end of round."
+    },
+    "card.unit.dark_wood_hermit.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 1,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Dark Wood Hermit",
+      "desc": "Enemy Hero has -1 Attack."
+    },
+    "card.unit.succubus_seducer.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 4,
+      "health": 2,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "stun_touch_keyword",
+        "immune_to_retaliation_keyword"
+      ],
+      "name": "Succubus Seducer",
+      "desc": "Immune to Retaliation\nStrike: Stun"
+    },
+    "card.unit.druid_tamer.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Druid Tamer",
+      "desc": "Before attacking, summon a random 3-cost Beast."
+    },
+    "card.unit.wyngaal.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 4,
+      "health": 3,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Wyngaal",
+      "desc": "Ranged\nAt the start of the fight phase, gains Stealth.\nFlanking: Gains Double Attack this round."
+    },
+    "card.artifact.ring_of_conjuring.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 4,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Ring of Conjuring",
+      "desc": "Whevener you deal damage to the enemy Hero by card effect, draw 1 card and reduce its cost by 1."
+    },
+    "card.unit.phiras_prince_of_annihilation.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 6,
+      "health": 5,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Phiras, Prince of Annihilation",
+      "desc": "Adjacent characters have Cleave."
+    },
+    "card.spell.fire.lava_stream.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Lava Stream",
+      "desc": "Deal 5 damage to target creature without Fly."
+    },
+    "card.unit.dancing_dervish.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Dancing Dervish",
+      "desc": "Deploy: If you've cast a spell this round, deal 1 damage to 3 random enemy characters."
+    },
+    "card.unit.fate_bender.name": {
+      "cost": 3,
+      "payday": 1,
+      "attack": 3,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword",
+        "battle_cry_keyword"
+      ],
+      "name": "Fate Bender",
+      "desc": "Ranged\nDeploy: Shelve 1 Fire spell card from your Graveyard."
+    },
+    "card.unit.wolf_guard.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Wolf Guard",
+      "desc": "Deploy: Summon 2 Dire Wolf."
+    },
+    "card.unit.wizard_tutor.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 3,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Wizard Tutor",
+      "desc": "Deploy: Shelve 1 spell card."
+    },
+    "card.unit.thrall_of_hatred.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 4,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Thrall of Hatred",
+      "desc": "Fly"
+    },
+    "card.unit.choosen_of_elrath.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Chosen of Elrath",
+      "desc": "At the end of round, restore all of its Health."
+    },
+    "card.unit.master_hunter.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword",
+        "attack_twice_keyword"
+      ],
+      "name": "Master Hunter",
+      "desc": "Ranged\nDouble Attack"
+    },
+    "card.unit.black_skull_shredder.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 3,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "attack_twice_keyword"
+      ],
+      "name": "Blackskull Shredder",
+      "desc": "Double Attack\nIf your Hero is level 3 or more, has +3 Attack."
+    },
+    "card.unit.swift_blade.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
+      "name": "Swift Blade",
+      "desc": "Immune to Retaliation\nAfter attacking, gain Holy Shield."
+    },
+    "card.unit.abyssal_worm.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 7,
+      "health": 4,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "taunt_keyword",
+        "battle_cry_keyword"
+      ],
+      "name": "Abyssal Worm",
+      "desc": "Protector\nDeploy: Destroy all enemy buildings."
+    },
+    "card.unit.oak_dryad.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 3,
+      "health": 3,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Oak Dryad",
+      "desc": "Whenever another friendly Elemental receives damage, restore 1 Health to it."
+    },
+    "card.unit.greater_earth_elemental.name": {
+      "cost": 9,
+      "payday": 2,
+      "attack": 4,
+      "health": 9,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "taunt_keyword"
+      ],
+      "name": "Greater Earth Elemental",
+      "desc": "Protector\nAt the end of round, restore all of its Health."
+    },
+    "card.spell.earth.fissure.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Fissure",
+      "desc": "Destroy target building, deal 2 damage to adjacent entities."
+    },
+    "card.unit.tainted_orc.name": {
+      "cost": 3,
+      "payday": 1,
+      "attack": 5,
+      "health": 7,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Tainted Orc",
+      "desc": ""
+    },
+    "card.unit.blind_brother.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 3,
+      "health": 3,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Blind Brother",
+      "desc": "Deploy: Dispel target creature with cost 5 or lower."
+    },
+    "card.unit.griffin_knight.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 3,
+      "health": 5,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
+      "name": "Griffin Knight",
+      "desc": "Fly\nDeploy: Give +2 Health to adjacent characters."
+    },
+    "card.artifact.ring_of_caution.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 3,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Ring of Caution",
+      "desc": "Whenever a friendly character receives damage, restore 1 Health to it."
+    },
+    "card.unit.lizardman.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 1,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "cleave_keyword",
+        "ranged_keyword"
+      ],
+      "name": "Lizardman",
+      "desc": "Ranged\nCleave"
+    },
+    "card.unit.akane_caller_of_memories.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 4,
+      "health": 4,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "death_rattle_keyword"
+      ],
+      "name": "Akane, Caller of Memories",
+      "desc": "Death: Shelve 3 cards."
+    },
+    "card.unit.panther_warrior.name": {
+      "cost": 2,
+      "payday": 1,
+      "attack": 3,
+      "health": 1,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "cleave_keyword"
+      ],
+      "name": "Panther Warrior",
+      "desc": "Cleave"
+    },
+    "card.spell.light.divine_intervention.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Divine Intervention",
+      "desc": "Restore 10 Health to target character and give it Holy shield."
+    },
+    "card.hero.slava_griffin.name": {
+      "cost": null,
+      "payday": null,
+      "attack": 2,
+      "health": 24,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
+      "name": "Slava Griffin",
+      "desc": "Immune to Retaliation"
+    },
+    "card.unit.hellfire_bloater.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "death_rattle_keyword"
+      ],
+      "name": "Hellfire Bloater",
+      "desc": "Death: Deal 1 damage to all entities."
+    },
+    "card.unit.shantiri_titan.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 5,
+      "health": 8,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Shantiri Titan",
+      "desc": "Can't attack."
+    },
+    "card.unit.dragon_golem.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 4,
+      "health": 7,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "taunt_keyword"
+      ],
+      "name": "Dragon Golem",
+      "desc": "Protector\nWhenever your opponent casts a spell, Shelve 1 card."
+    },
+    "card.spell.neutral.tactical_shot.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Tactical Shot",
+      "desc": "Deal 2 damage to target entity."
+    },
+    "card.unit.bloodsnake_shaman.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 3,
+      "health": 6,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Bloodsnake Shaman",
+      "desc": "Whenever a character Enrage, deal 2 damage to a random enemy character."
+    },
+    "card.spell.neutral.broken_bridge.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Broken Bridge",
+      "desc": "Target creature without Fly can't attack this round."
+    },
+    "card.unit.neophyte_lich.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Neophyte Lich",
+      "desc": "Ranged"
+    },
+    "card.unit.librarian.name": {
+      "cost": 2,
+      "payday": 1,
+      "attack": 1,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Librarian",
+      "desc": "Deploy: Shelve 1 card."
+    },
+    "card.spell.light.bless.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Bless",
+      "desc": "Give +3 Attack to target character until end of round."
+    },
+    "card.spell.earth.vine_trap.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Vine Trap",
+      "desc": "Deal 1 damage to target creature. If it has Fly, it can't attack this round."
+    },
+    "card.spell.light.celestial_armor.name": {
+      "cost": 1,
+      "payday": 1,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Celestial Armor",
+      "desc": "Give +1/+3 to target creature."
+    },
+    "Sea Monster": {
+      "cost": 8,
+      "payday": 2,
+      "attack": 8,
+      "health": 6,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "onkill_keyword"
+      ],
+      "name": "Sea Monster",
+      "desc": "Immune to Spells\nOn Kill: Gain +X/+X, with X being the creature's base Health."
+    },
+    "card.unit.blood_ritualist.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "death_rattle_keyword"
+      ],
+      "name": "Blood Ritualist",
+      "desc": "Death: Reduce the cost of a random Vampire in your hand by 2."
+    },
+    "card.unit.frenzied_maniac.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 4,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Frenzied Maniac",
+      "desc": ""
+    },
+    "card.unit.shadow_panther.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 3,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Shadow Panther",
+      "desc": ""
+    },
+    "card.building.throne_of_ahribban.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": 5,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Throne of Ahribban",
+      "desc": "Activate: Set both heroes’ health to the lower of the two."
+    },
+    "card.unit.elven_noble.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Elven Noble",
+      "desc": "Deploy: Draw an Elf."
+    },
+    "card.unit.captive_djinn.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": 1,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "death_rattle_keyword"
+      ],
+      "name": "Captive Djinn",
+      "desc": "Death: Create 2 Forgotten Spells in your hand."
+    },
+    "card.unit.griffin_crossbowman.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Griffin Crossbowman",
+      "desc": "Ranged"
+    },
+    "card.unit.dark_wood_treant.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 1,
+      "health": 7,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "taunt_keyword"
+      ],
+      "name": "Dark Wood Treant",
+      "desc": "Protector"
+    },
+    "card.unit.mystic_hunter.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 3,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword",
+        "stealth_keyword"
+      ],
+      "name": "Mystic Hunter",
+      "desc": "Stealth\nRanged"
+    },
+    "card.unit.lacerator.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 7,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Lacerator",
+      "desc": ""
+    },
+    "card.unit.vindicator.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 6,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Vindicator",
+      "desc": ""
+    },
+    "card.unit.thornsower_druid.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 3,
+      "health": 4,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Thornsower Druid",
+      "desc": "Whenever you cast an Earth spell, enemy characters lose 1 Attack this round."
+    },
+    "card.unit.arcane_archer.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 5,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Arcane Archer",
+      "desc": "Ranged"
+    },
+    "card.artifact.necromancer_helm.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 4,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Necromancer's Helm",
+      "desc": "Whenever a non-Necropolis creature dies, summon a Skeleton."
+    },
+    "card.unit.forest_wyvern.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 5,
+      "health": 5,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Forest Wyvern",
+      "desc": "Fly\nAfter each combat turn, restore 1 Health to itself."
+    },
+    "card.spell.fire.frenzy.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Frenzy",
+      "desc": "Target creature deals damage to adjacent entites equal to its Attack."
+    },
+    "card.hero.giovanni.name": {
+      "cost": null,
+      "payday": null,
+      "attack": 1,
+      "health": 20,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "lifeleech_keyword"
+      ],
+      "name": "Giovanni",
+      "desc": "Lifeleech"
+    },
+    "card.unit.loyal_griffin.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Loyal Griffin",
+      "desc": "Fly"
+    },
+    "card.artifact.bag_of_gold.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 3,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Bag of Gold",
+      "desc": "Gold Production +2"
+    },
+    "card.spell.earth.call_of_the_pack.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Call of the Pack",
+      "desc": "Summon 2 Dire Wolves. Give +1/+1 to all friendly Beasts."
+    },
+    "card.unit.putrid_dragon.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 0,
+      "health": 8,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "battle_cry_keyword",
+        "taunt_keyword"
+      ],
+      "name": "Putrid Dragon",
+      "desc": "Protector\nDeploy: Gain +1 Attack for each creature in your Graveyard."
+    },
+    "card.unit.darkflame_fanatic.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Darkflame Fanatic",
+      "desc": "Deploy: Add 1 Firebolt to your hand."
+    },
+    "card.unit.lesser_shadow_elemental.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 1,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Lesser Shadow Elemental",
+      "desc": "Strike: Dispel target creature."
+    },
+    "card.unit.rakshasa_raja.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 5,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
+      "name": "Rakshasa Raja",
+      "desc": "Immune to Retaliation"
+    },
+    "card.unit.warden_apprentice.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 3,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
+      "name": "Warden Apprentice",
+      "desc": "Immune to Retaliation\nStrike: Gain +1/+1."
+    },
+    "card.building.crimson_tower.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": 3,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Crimson Tower",
+      "desc": "Fly\nActivate: Add a random Wizard to your Shelve."
+    },
+    "card.unit.celestial.name": {
+      "cost": 9,
+      "payday": 2,
+      "attack": 8,
+      "health": 8,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "fly_keyword",
+        "holy_shield_keyword"
+      ],
+      "name": "Celestial",
+      "desc": "Fly\nHoly Shield"
+    },
+    "card.building.war_banner.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": 3,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "War Banner",
+      "desc": "Adjacent characters have +1 Attack.\nActivate: Increase this bonus by 1 until end of round."
+    },
+    "card.unit.black_skull_clan_warlord.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 4,
+      "health": 8,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Blackskull Clan Warlord",
+      "desc": "Whenever your opponent casts a spell, gain +2 Attack."
+    },
+    "card.unit.ranaar_mauler.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 3,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Pao Mauler",
+      "desc": "Enrage: Gain +1/+1"
+    },
+    "card.unit.pit_lord.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 3,
+      "health": 5,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Pit Lord",
+      "desc": "Before attacking, summon a random 2-cost Demon."
+    },
+    "card.building.warding_pillars.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": 3,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Warding Pillars",
+      "desc": "Adjacent characters have Immune to Spells\nActivate: Destroy this building and make the bonus permanent."
+    },
+    "card.unit.lesser_air_elemental.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Lesser Air Elemental",
+      "desc": "Fly"
+    },
+    "card.unit.vampire_knight.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 3,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "fly_keyword",
+        "immune_to_retaliation_keyword",
+        "lifeleech_keyword"
+      ],
+      "name": "Vampire Knight",
+      "desc": "Fly\nLifeleech\nImmune to Retaliation"
+    },
+    "Mermaid": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Mermaid",
+      "desc": "Deploy: Banish target opponent creature that cost 3 or less. Summon a copy of it."
+    },
+    "card.unit.angel_commander.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 6,
+      "health": 6,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
+      "name": "Angel Commander",
+      "desc": "Fly\nDeploy: Gain the Initiative."
+    },
+    "card.unit.sun_rider.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 4,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Sun Rider",
+      "desc": "Flanking: Gain +2 Attack for this attack."
+    },
+    "card.unit.blood_caller.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 3,
+      "health": 3,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Blood Caller",
+      "desc": "Deploy: Destroy your lowest-Attack creature. Your creatures gain that much Attack."
+    },
+    "card.unit.maniac_taskmaster.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Maniac Taskmaster",
+      "desc": "Deploy: If you control 2 or more other creatures, gain +2/+1."
+    },
+    "card.unit.imperial_guard.name": {
+      "cost": 6,
+      "payday": 3,
+      "attack": 3,
+      "health": 4,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "taunt_keyword"
+      ],
+      "name": "Imperial Guard",
+      "desc": "Protector"
+    },
+    "card.unit.skeleton_spearman.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 3,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Skeleton Spearman",
+      "desc": "Ranged"
+    },
+    "Amulet of Health": {
+      "cost": 2,
+      "payday": 1,
+      "attack": null,
+      "health": null,
+      "durability": 6,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Amulet of Health",
+      "desc": "At the start of the fight, give +1 Health to a random friendly creature."
+    },
+    "Heal": {
+      "cost": 1,
+      "payday": 1,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Heal",
+      "desc": "Restore 6 Health to target friendly character."
+    },
+    "card.unit.hellfire_imp.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 1,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Hellfire Imp",
+      "desc": "Spellpower +1"
+    },
+    "card.unit.druid_elder.name": {
+      "cost": 3,
+      "payday": 1,
+      "attack": 3,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Druid Elder",
+      "desc": "Deploy: Draw 1 Earth spell and reduce its cost by 1."
+    },
+    "card.unit.djinn_mentor.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 3,
+      "health": 5,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
+      "name": "Djinn Mentor",
+      "desc": "Fly\nDeploy: Gain 1 XP."
+    },
+    "card.unit.grim_reaper.name": {
+      "cost": 9,
+      "payday": 2,
+      "attack": 8,
+      "health": 6,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Grim Reaper",
+      "desc": "Deploy: Destroy target enemy creature."
+    },
+    "card.unit.black_skull_vulture_rider.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 3,
+      "health": 6,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Blackskull Vulture Rider",
+      "desc": "Fly\nDeploy: If a friendly creature died in the previous round, gain +3 Attack."
+    },
+    "card.unit.spirit_bound_djinn.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 4,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Spirit-bound Djinn",
+      "desc": "Fly\nAfter a spell is cast, this card returns to your hand."
+    },
+    "card.unit.kraken.name": {
+      "cost": 8,
+      "payday": 2,
+      "attack": 3,
+      "health": 7,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "battle_cry_keyword",
+        "death_rattle_keyword"
+      ],
+      "name": "Kraken",
+      "desc": "Deploy & Death: Destroy the enemy entity with the lowest cost."
+    },
+    "card.unit.necromancer_apprentice.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 1,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Necromancer Apprentice",
+      "desc": "Deploy: Summon a random creature from your Graveyard that costs 2 or less."
+    },
+    "card.unit.void_sycophant.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 5,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Arcane Sycophant",
+      "desc": "At the start of the combat phase, add a random 1-cost spell to your hand."
+    },
+    "card.unit.moonsilk_spinner.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 5,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Moonsilk Spinner",
+      "desc": "Whenever an enemy creature with Fly is summoned, Stun it."
+    },
+    "card.unit.juggernaut.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 6,
+      "health": 6,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Juggernaut",
+      "desc": "Deploy: Destroy a random enemy building."
+    },
+    "card.unit.osmotic_breeder.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 4,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Osmotic Breeder",
+      "desc": "Deploy: Destroy target enemy artifact."
+    },
+    "card.unit.dire_wolf.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": 2,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Dire Wolf",
+      "desc": ""
+    },
+    "card.unit.moon_doe.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Moon Doe",
+      "desc": ""
+    },
+    "card.unit.sharpshooter.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 4,
+      "health": 3,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "stealth_keyword",
+        "ranged_keyword"
+      ],
+      "name": "Sharpshooter",
+      "desc": "Stealth\nRanged\nWhen attacking a Hero, gain +2 Attack."
+    },
+    "card.unit.guardian_golem.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 4,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Guardian Golem",
+      "desc": "Your Hero has Immune to Spells."
+    },
+    "card.unit.vengeful_spectre.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "stun_touch_keyword",
+        "fly_keyword"
+      ],
+      "name": "Vengeful Specter",
+      "desc": "Fly\nStrike: Stun"
+    },
+    "card.unit.watchman.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Watchman",
+      "desc": "Ranged\nWhenever an enemy creature is summoned during the fight phase, deal 2 damage to it."
+    },
+    "card.building.storm_terrace.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": 3,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Storm Terrace",
+      "desc": "Fly\nActivate: Deal 1 damage to target creature. Then chain to two other creatures, dealing 2 and 3 damage."
+    },
+    "card.unit.holy_priest.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 1,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Holy Priest",
+      "desc": "Deploy: Give Holy Shield to target character."
+    },
+    "card.unit.behemoth.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 7,
+      "health": 7,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Behemoth",
+      "desc": "Enrage: Gain +2/+2"
+    },
+    "card.unit.agyn_mercenary.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 3,
+      "health": 3,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Agyn Mercenary",
+      "desc": "At the end of the round, gain +1/+1 for each unspent gold."
+    },
+    "card.unit.gust_harpy.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
+      "name": "Gust Harpy",
+      "desc": "Fly\nDeploy: Give +1/+1 to other friendly Flying creatures."
+    },
+    "card.unit.djinn_cloudshaper.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 5,
+      "health": 5,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Djinn Cloudshaper",
+      "desc": "Fly\nYour Air spells cost 1 less to play."
+    },
+    "card.unit.blademage.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 4,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Blademage",
+      "desc": ""
+    },
+    "card.unit.bloodscar_goblin.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": 2,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Bloodscar Goblin",
+      "desc": ""
+    },
+    "card.unit.angel_protector.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 5,
+      "health": 7,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
+      "name": "Angel Protector",
+      "desc": "Fly\nDeploy: Give Holy Shield to your Hero."
+    },
+    "card.spell.earth.regeneration.name": {
+      "cost": 0,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Regeneration",
+      "desc": "Restore 2 Health to target character."
+    },
+    "card.unit.mounted_spearman.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 3,
+      "health": 4,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Mounted Spearman",
+      "desc": "Flanking: Gain Double Attack until end of round."
+    },
+    "Twilight": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Twilight",
+      "desc": "Reduce the cost of your Light and Dark spells by 1."
+    },
+    "card.spell.fire.firebolt.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Firebolt",
+      "desc": "Deal 1 damage to target entity."
+    },
+    "card.unit.eternal_mentor.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 3,
+      "health": 4,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Eternal Mentor",
+      "desc": "Deploy: Destroy target friendly creature with cost 5 or less, then revive it."
+    },
+    "card.unit.gold_dragon.name": {
+      "cost": 12,
+      "payday": 2,
+      "attack": 12,
+      "health": 12,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
+      "name": "Light Dragon",
+      "desc": "Fly\nDeploy: Restore 3 Health to friendly characters."
+    },
+    "card.unit.blade_master.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 3,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "cleave_keyword"
+      ],
+      "name": "Blade Master",
+      "desc": "Cleave"
+    },
+    "card.spell.fire.armageddon.name": {
+      "cost": 7,
+      "payday": 1,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Armageddon",
+      "desc": "Deal 6 damage to all entities."
+    },
+    "card.building.mystic_pond.name": {
+      "cost": 2,
+      "payday": 3,
+      "attack": null,
+      "health": 3,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Mystic Pond",
+      "desc": "Activate: Gain 4 Gold."
+    },
+    "card.artifact.boots_of_the_explorer.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 2,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Boots of the Explorer",
+      "desc": "At the start of the round, draw 2 cards."
+    },
+    "card.artifact.lion_shield.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 3,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Lion Shield",
+      "desc": "At the start of the fight, give Holy Shield to your Hero."
+    },
+    "card.unit.bone_setter.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 3,
+      "health": 3,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Bone Setter",
+      "desc": "Deploy: Summon 2 Skeletons."
+    },
+    "card.building.graveyard.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Graveyard",
+      "desc": "Activate: Summon a random creature that cost 3 or less from your Graveyard."
+    },
+    "card.spell.fire.heat_wave.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Heat Wave",
+      "desc": "Deal 1 damage to target entity and adjacent entities."
+    },
+    "card.spell.dark.puppet_master.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Puppet Master",
+      "desc": "Summon a copy of target enemy creature."
+    },
+    "card.unit.greater_fire_elemental.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 6,
+      "health": 3,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
+      "name": "Greater Fire Elemental",
+      "desc": "Immune to Retaliation"
+    },
+    "card.unit.sprite.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 1,
+      "health": 1,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "cleave_keyword",
+        "fly_keyword",
+        "immune_to_retaliation_keyword"
+      ],
+      "name": "Sprite",
+      "desc": "Fly\nImmune to Retaliation\nCleave"
+    },
+    "card.spell.light.elrath_protection.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Elrath's Protection",
+      "desc": "Give +1/+1 to your creatures."
+    },
+    "card.unit.ylthin.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 4,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Ylthin",
+      "desc": "Deploy: Draw a Beast.\nWhenever you summon a Beast, give it +1/+1 and Immune to Spells."
+    },
+    "card.unit.scattershot_marksman.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword",
+        "attack_twice_keyword"
+      ],
+      "name": "Scattershot Marksman",
+      "desc": "Ranged\nDouble Attack"
+    },
+    "card.spell.fire.ragefire.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Ragefire",
+      "desc": "Give Cleave to target Creature. Set its Health to 1."
+    },
+    "card.building.garrison.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": 5,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Garrison",
+      "desc": "Activate: Summon a copy of target friendly Human with cost 3 or less."
+    },
+    "card.unit.acamas_champion_of_the_bloodhorn.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 6,
+      "health": 6,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Acamas, Champion of the Bloodhorn",
+      "desc": "Deploy: Friendly characters instantly Enrage, twice."
+    },
+    "card.unit.catapult.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Catapult",
+      "desc": "Ranged\nStrike: Destroy target if it is a building."
+    },
+    "card.unit.cerberus.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 4,
+      "health": 3,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "cleave_keyword",
+        "immune_to_retaliation_keyword"
+      ],
+      "name": "Cerberus",
+      "desc": "Immune to retaliation\nCleave"
+    },
+    "card.spell.air.blast_of_wind.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Blast of Wind",
+      "desc": "Stun target character and adjacent characters."
+    },
+    "card.spell.earth.petrification.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Petrification",
+      "desc": "Give Protector and Can't Attack to target creature."
+    },
+    "card.unit.ignatius.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 1,
+      "health": 5,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Ignatius",
+      "desc": "Your Fire spells cost 0 during combat phase."
+    },
+    "card.unit.immaculate_glory.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 3,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Immaculate Glory",
+      "desc": "Other friendly creatures have +1 Attack."
+    },
+    "card.artifact.bracelet_of_the_druid.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 3,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Bracelet of the Druid",
+      "desc": "Whenever a friendly Beast receives damage, restore 2 Health to it."
+    },
+    "card.spell.fire.fireball.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Fireball",
+      "desc": "Deal 4 damage to target entity and 1 damage to adjacent entities."
+    },
+    "card.spell.fire.fire_shield.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Fire Shield",
+      "desc": "Give +2/+1 to target creature."
+    },
+    "card.spell.light.lay_of_hands.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Lay of Hands",
+      "desc": "Give +1/+1 to target friendly creature for each friendly Human on the board."
+    },
+    "card.spell.dark.death_touch.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Death Touch",
+      "desc": "Deal 1 damage to target creature for each spell in your Graveyard."
+    },
+    "card.unit.obsidian_gargoyle.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 1,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "taunt_keyword",
+        "spell_immune_keyword"
+      ],
+      "name": "Obsidian Gargoyle",
+      "desc": "Protector\nImmune to Spells"
+    },
+    "card.unit.ghost_dragon.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 7,
+      "health": 5,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "stun_touch_keyword",
+        "fly_keyword"
+      ],
+      "name": "Ghost Dragon",
+      "desc": "Fly\nStrike: Stun"
+    },
+    "card.building.marketplace.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Marketplace",
+      "desc": "Activate: Shelve 1 card."
+    },
+    "card.spell.prime.minor_recall.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Minor Recall",
+      "desc": "Draw a random Might spell from your Graveyard."
+    },
+    "card.spell.dark.vampiric_ritual.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Vampiric Ritual",
+      "desc": "Deal 2 damage to all enemy characters. Restore that much Health to your Hero."
+    },
+    "card.unit.banshee.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 3,
+      "health": 4,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Banshee",
+      "desc": "Deploy: Stun a random enemy creature."
+    },
+    "card.unit.glyph_carved_golem.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 3,
+      "health": 3,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Glyph-carved Golem",
+      "desc": "Deploy: Gain +2/+2 for each spell card of a different school in your Graveyard."
+    },
+    "card.spell.air.chain_lightning.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Chain Lightning",
+      "desc": "Deal 5 damage to target entity. Then chain to two other entities, dealing 4 and 3 damage."
+    },
+    "card.unit.bramble_beast.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "lifeleech_keyword"
+      ],
+      "name": "Bramble Beast",
+      "desc": "Lifeleech"
+    },
+    "card.unit.centaur_sharpshooter.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 4,
+      "health": 3,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "ranged_keyword",
+        "battle_cry_keyword"
+      ],
+      "name": "Centaur Sharpshooter",
+      "desc": "Ranged\nDeploy: Deal 4 damage to a random enemy creature."
+    },
+    "card.spell.light.resurrection.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Resurrection",
+      "desc": "Summon the last friendly creature that died."
+    },
+    "Clashing tides": {
+      "cost": 5,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Clashing tides",
+      "desc": "Deal 2 damage to all Creatures"
+    },
+    "card.unit.namtaru_channeler.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 2,
+      "health": 8,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "attack_twice_keyword"
+      ],
+      "name": "Namtaru Channeler",
+      "desc": "Double Attack\nWhenever a spell is cast, gain +1 Attack."
+    },
+    "card.unit.plague_bearer.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 3,
+      "health": 7,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Plague Bearer",
+      "desc": "Enemy creatures have -1 Attack."
+    },
+    "card.hero.sandor.name": {
+      "cost": null,
+      "payday": null,
+      "attack": 2,
+      "health": 24,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
+      "name": "Sandor",
+      "desc": "Immune to Retaliation"
+    },
+    "card.unit.wolf_praetorian.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 1,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Wolf Praetorian",
+      "desc": "Adjacent Beasts have Protector."
+    },
+    "card.unit.ancient_treant.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 1,
+      "health": 6,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "taunt_keyword"
+      ],
+      "name": "Ancient Treant",
+      "desc": "Protector\nDeploy: Give Protector to target friendly creature."
+    },
+    "card.unit.imp.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": 1,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Imp",
+      "desc": "Deploy: Increase by 1 the cost of a random spell in opponent's hand."
+    },
+    "card.unit.griffin_captain.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 4,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Griffin Captain",
+      "desc": "Fly\nFlanking: Give +2 Attack to other friendly characters until end of round."
+    },
+    "card.artifact.dragon_flame_tongue.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 2,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Dragon Flame Tongue",
+      "desc": "Your Hero has Cleave."
+    },
+    "card.unit.blazing_glory.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 4,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Blazing Glory",
+      "desc": "Whenever a friendly character is healed, gain +1/+1."
+    },
+    "card.unit.crusader_chaplain.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 5,
+      "health": 5,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Crusader Chaplain",
+      "desc": "Deploy: Gains Holy Shield and Protector if a friendly creature died this round."
+    },
+    "Sextant of the Sea Elves": {
+      "cost": 1,
+      "payday": 1,
+      "attack": null,
+      "health": null,
+      "durability": 2,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Sextant of the Sea Elves",
+      "desc": "At the end of the round, Shelve 2. You may only play 2 cards per round while this is in play."
+    },
+    "card.unit.corpse_cart.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "death_rattle_keyword"
+      ],
+      "name": "Corpse Harvester",
+      "desc": "Death: Summon 2 random 2-cost Undead."
+    },
+    "card.artifact.arachne.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 4,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Arachne",
+      "desc": "Your Hero has Lifeleech."
+    },
+    "card.artifact.magister_codex.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 0,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Magister Codex",
+      "desc": "At the end of the round, if you have no cards in hand, Shelve 2 cards."
+    },
+    "card.unit.suicide_goblin.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Suicide Goblin",
+      "desc": "After attacking, destroy this creature. If the attacked card was a creature, destroy it as well."
+    },
+    "card.unit.swelling_breeder.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 3,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword",
+        "cleave_keyword"
+      ],
+      "name": "Swelling Breeder",
+      "desc": "Ranged\nCleave"
+    },
+    "card.artifact.centaur_bow.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 0,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Centaur's Bow",
+      "desc": "Friendly Ranged characters have +1 Attack."
+    },
+    "card.spell.air.lightning_burst.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Lightning Burst",
+      "desc": "Deal 3 damage to target entity and adjacent entities."
+    },
+    "card.unit.shadow_breeder.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 2,
+      "health": 6,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "stealth_keyword"
+      ],
+      "name": "Shadow Breeder",
+      "desc": "Stealth\nWhenever you deal damage to the enemy Hero, give +1 Attack to all 1-cost friendly creatures."
+    },
+    "card.spell.air.cyclone.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Cyclone",
+      "desc": "Return target creature to its owner's hand."
+    },
+    "card.unit.warbound_cyclops.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 4,
+      "health": 6,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "taunt_keyword"
+      ],
+      "name": "Warbound Cyclops",
+      "desc": "Protector\nCan't attack"
+    },
+    "card.spell.prime.dispel_magic.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Dispel Magic",
+      "desc": "Dispel target creature."
+    },
+    "card.unit.silver_unicorn.name": {
+      "cost": 9,
+      "payday": 3,
+      "attack": 4,
+      "health": 5,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
+      "name": "Silver Unicorn",
+      "desc": "Immune to Retaliation\nBefore Attacking, give Holy Shield to adjacent characters."
+    },
+    "card.spell.light.martyr.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Martyr",
+      "desc": "Give Protector to your Hero until end of round."
+    },
+    "card.artifact.unicorn_horn_bow.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 4,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Unicorn Horn Bow",
+      "desc": "If your Hero has Ranged, it has Double Attack."
+    },
+    "card.spell.neutral.rally_flag.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Rally Flag",
+      "desc": "Give +2 Attack to your Hero until end of round.\nGain the Initiative."
+    },
+    "card.unit.rogue_mercenary.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 3,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
+      "name": "Rogue Mercenary",
+      "desc": "Immune to Retaliation"
+    },
+    "card.unit.bloodscar_ritualist.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Bloodscar Ritualist",
+      "desc": "Deploy: Target character instantly Enrage."
+    },
+    "card.unit.pixie.name": {
+      "cost": 0,
+      "payday": 2,
+      "attack": 1,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "fly_keyword",
+        "immune_to_retaliation_keyword"
+      ],
+      "name": "Pixie",
+      "desc": "Fly\nImmune to Retaliation"
+    },
+    "card.spell.earth.the_might_of_nature.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "The Might of Nature",
+      "desc": "Double the attack value of friendly creatures until end of round."
+    },
+    "card.building.orc_camp.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": 6,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Orc Camp",
+      "desc": "Activate: Shelve an Orc."
+    },
+    "card.spell.earth.stone_shield.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Stone Shield",
+      "desc": "Your Hero gains +2 Health."
+    },
+    "card.unit.spirit_traveller.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 1,
+      "health": 3,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Spirit Traveler",
+      "desc": "Strike: Shelve 1 card."
+    },
+    "card.unit.crusader_vanguard.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 1,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Crusader Vanguard",
+      "desc": "Deploy: Give +1/+1 to the next 2 creatures you draw."
+    },
+    "card.hero.ossir.name": {
+      "cost": null,
+      "payday": null,
+      "attack": 2,
+      "health": 24,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Ossir",
+      "desc": "Ranged"
+    },
+    "card.spell.prime.town_portal.name": {
+      "cost": 0,
+      "payday": 1,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Town Portal",
+      "desc": "Spend all your Gold. Summon a random Creature with a cost based on Gold spent."
+    },
+    "card.unit.bloodhydra_shaman.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 4,
+      "health": 5,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Bloodhydra Shaman",
+      "desc": "Enrage: Draw the top creature of your Graveyard."
+    },
+    "card.unit.lingering_ghost.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": 2,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Lingering Ghost",
+      "desc": "Fly"
+    },
+    "card.unit.imp_jester.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 1,
+      "health": 2,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Imp Jester",
+      "desc": "Increase the cost of opponent spells by 2."
+    },
+    "card.spell.air.air_trap.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Air Trap",
+      "desc": "Destroy target creature with Fly."
+    },
+    "card.artifact.brythigga_amber.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 0,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Brythigga Amber",
+      "desc": "Earth Spellpower +2."
+    },
+    "card.building.foundry.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": 5,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Foundry",
+      "desc": "Activate: Destroy target friendly artifact. Summon a random Construct."
+    },
+    "card.spell.neutral.extortion.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Extortion",
+      "desc": "Reduce the gold production of all cards in your opponent’s hand by 1."
+    },
+    "card.spell.prime.magic_steal.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Magic Steal",
+      "desc": "Dispel target enemy creature. All effects dispelled this way goes to a random friendly creature."
+    },
+    "card.spell.neutral.inheritance.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Inheritance",
+      "desc": "Shelve 1 card."
+    },
+    "card.artifact.ogre_club.name": {
+      "cost": 2,
+      "payday": 1,
+      "attack": null,
+      "health": null,
+      "durability": 2,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Ogre's Club",
+      "desc": "Your Hero has +1 Attack and Strike: Stun."
+    },
+    "card.spell.light.sunburst.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Sunburst",
+      "desc": "Deal 3 damage to enemy Hero and adjacent creatures."
+    },
+    "card.unit.ranger_tutor.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 1,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Ranger Tutor",
+      "desc": "Ranged\nOther friendly Ranged creatures have +1 Attack when attacking."
+    },
+    "card.unit.holy_praetorian.name": {
+      "cost": 2,
+      "payday": 1,
+      "attack": 1,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "taunt_keyword",
+        "holy_shield_keyword"
+      ],
+      "name": "Holy Praetorian",
+      "desc": "Protector\nHoly Shield"
+    },
+    "card.spell.dark.soul_calling.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Soul Calling",
+      "desc": "Summon a Lingering Ghost for each creature in your Graveyard."
+    },
+    "card.artifact.crown_of_the_supreme_magus.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 0,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Crown of the Magister",
+      "desc": "Spellpower +1"
+    },
+    "card.unit.warrior_seraph.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 6,
+      "health": 6,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Warrior Seraph",
+      "desc": "Fly"
+    },
+    "card.unit.legionnaire.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Legionnaire",
+      "desc": ""
+    },
+    "card.unit.black_guard.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 3,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Black Guard",
+      "desc": "After attacking, gain Protector until end of round."
+    },
+    "card.unit.cabir_master.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 2,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Cabir Master",
+      "desc": "Deploy: Give +1 charge to each friendly artifact on the board."
+    },
+    "card.unit.black_skull_crusher.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 5,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "spell_immune_keyword"
+      ],
+      "name": "Blackskull Crusher",
+      "desc": "Immune to spells"
+    },
+    "card.unit.goblin_mentor.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Goblin Mentor",
+      "desc": "Deploy: Give +1 Attack to adjacent Orcs."
+    },
+    "card.unit.greater_air_elemental.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 2,
+      "health": 5,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Greater Air Elemental",
+      "desc": "Fly\nAfter each combat turn, gain +1 Attack until end of round."
+    },
+    "card.unit.druid.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Druid",
+      "desc": "Ranged\nStrike: Shelve 1 Earth spell."
+    },
+    "card.unit.matewa_voice_of_thunder.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 3,
+      "health": 5,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Matewa, Voice of Thunder",
+      "desc": "When this creature attack, damages chain to 3 other targets."
+    },
+    "card.unit.titan.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 5,
+      "health": 6,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "taunt_keyword"
+      ],
+      "name": "Titan",
+      "desc": "Protector"
+    },
+    "card.building.soul_spire.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": 7,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Soul Spire",
+      "desc": "Activate: Deal 1 damage to the opponent hero and adjacent entities for each creature card in your graveyard. Then, Banish those cards."
+    },
+    "card.unit.wyvern_rider.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 3,
+      "health": 7,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "fly_keyword",
+        "ranged_keyword"
+      ],
+      "name": "Wyvern Rider",
+      "desc": "Fly\nRanged"
+    },
+    "card.unit.dreamreaver.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 2,
+      "health": 6,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Dreamreaver",
+      "desc": "Whenever another friendly creature attacks, give it +2 Attack for this attack."
+    },
+    "card.unit.plague_zombie.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 1,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Plague Zombie",
+      "desc": "Deploy: Give -2 Attack to a random enemy creature."
+    },
+    "card.unit.undead_minotaur.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 3,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "taunt_keyword"
+      ],
+      "name": "Undead Minotaur",
+      "desc": "Protector"
+    },
+    "card.unit.trapper_spider.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Trapper Spider",
+      "desc": "Whenever an enemy creature is summoned, deal 1 damage to it."
+    },
+    "card.building.healing_tent.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": null,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Healing Tent",
+      "desc": "Activate: Restore 3 Health to target character."
+    },
+    "card.unit.ur-khrag_enforcer.name": {
+      "cost": 8,
+      "payday": 2,
+      "attack": 7,
+      "health": 6,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "cleave_keyword"
+      ],
+      "name": "Ur-Khrag Enforcer",
+      "desc": "Cleave"
+    },
+    "card.building.prison.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": 8,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Prison",
+      "desc": "Activate: Target Creature cannot attack this round."
+    },
+    "card.unit.breeder_progenitor.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Breeder Progenitor",
+      "desc": "Whenever this creature is damaged, summon a Breeder Larva."
+    },
+    "card.unit.simurgh.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 3,
+      "health": 5,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Simurgh",
+      "desc": "Fly\nSpellpower +3"
+    },
+    "card.unit.bloodmask_shaman.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 3,
+      "health": 5,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Bloodmask Shaman",
+      "desc": "Friendly creatures have Immune to spell during combat phase."
+    },
+    "card.unit.sun_deer.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 4,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "holy_shield_keyword"
+      ],
+      "name": "Sun Deer",
+      "desc": "Holy Shield\nAdjacent Beasts have +1 Attack."
+    },
+    "card.unit.lashing_lilim.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 3,
+      "health": 2,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Lashing Lilim",
+      "desc": "Whenever a friendly creature is summoned, deal 1 damage to it and it gain +2 Attack."
+    },
+    "card.building.chaos_rift.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": 5,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Chaos Rift",
+      "desc": "Activate: Draw 1 card, then if you have less cards in hand than your opponent, increase the cost of their spells by 2."
+    },
+    "card.spell.neutral.second_chance.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Second Chance",
+      "desc": "Draw the top card of your Graveyard."
+    },
+    "card.building.training_ground.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": 6,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Training Ground",
+      "desc": "Activate: Give +1/+1 to your Hero."
+    },
+    "card.unit.expert_marksman.name": {
+      "cost": 3,
+      "payday": 1,
+      "attack": 3,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword",
+        "battle_cry_keyword"
+      ],
+      "name": "Expert Marksman",
+      "desc": "Ranged\nDeploy: Deal 2 damage to target entity."
+    },
+    "card.unit.soldier.name": {
+      "cost": 0,
+      "payday": 2,
+      "attack": 1,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Soldier",
+      "desc": ""
+    },
+    "card.unit.silverback.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Silverback",
+      "desc": ""
+    },
+    "card.unit.mulchmancer.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 4,
+      "health": 9,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Mulchmancer",
+      "desc": ""
+    },
+    "card.unit.black_skull_goblin.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 3,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Blackskull Goblin",
+      "desc": "Ranged"
+    },
+    "card.artifact.rune_of_flame.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 3,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Rune of Flame",
+      "desc": "Whenever you cast a Fire spell, deal 1 damage to 2 different random enemy entities."
+    },
+    "card.building.embassy.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": 6,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Embassy",
+      "desc": "Activate: Summon a random Neutral Creature with a cost based on your opponent's Gold."
+    },
+    "card.unit.atropos_weaver_of_the_dead.name": {
+      "cost": 9,
+      "payday": 2,
+      "attack": 3,
+      "health": 6,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Atropos, Weaver of the Dead",
+      "desc": "Deploy: Summon the 2 creatures with the highest cost from your Graveyard."
+    },
+    "card.unit.black_skull_cyclops.name": {
+      "cost": 9,
+      "payday": 2,
+      "attack": 5,
+      "health": 9,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "attack_twice_keyword"
+      ],
+      "name": "Blackskull Cyclops",
+      "desc": "Double Attack"
+    },
+    "card.unit.rakshasa_scout.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": 2,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Rakshasa Scout",
+      "desc": "Deploy: If you have the initiative, draw 2 cards."
+    },
+    "card.unit.unicorn.name": {
+      "cost": 5,
+      "payday": 3,
+      "attack": 3,
+      "health": 3,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "spell_immune_keyword"
+      ],
+      "name": "Unicorn",
+      "desc": "Immune to spells\nDeploy: Give Holy Shield to target friendly creature."
+    },
+    "card.building.vampire_altar.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": 6,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Vampire Altar",
+      "desc": "Activate: Give +2/+2 to target friendly Vampire."
+    },
+    "card.unit.gargoyle.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 1,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "taunt_keyword"
+      ],
+      "name": "Gargoyle",
+      "desc": "Protector"
+    },
+    "card.unit.surging_titan.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 5,
+      "health": 6,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "ranged_keyword",
+        "battle_cry_keyword"
+      ],
+      "name": "Surging Titan",
+      "desc": "Ranged\nDeploy: Deal 5 damage to a random enemy creature."
+    },
+    "card.spell.light.guardian_angel.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Guardian Angel",
+      "desc": "Give Holy Shield to target character."
+    },
+    "card.unit.dhamiria_caller_of_madness.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 6,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Dhamiria, Caller of Madness",
+      "desc": "Fly\nAt the end of the round, inflict 1 damage to both Heroes for each creature on the board."
+    },
+    "card.building.sacrificial_pit.name": {
+      "cost": 0,
+      "payday": 2,
+      "attack": null,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Sacrificial Pit",
+      "desc": "Activate: Deal 1 damage to your Hero, give it +1 Attack."
+    },
+    "card.artifact.badge_of_courage.name": {
+      "cost": 3,
+      "payday": 1,
+      "attack": null,
+      "health": null,
+      "durability": 0,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Badge of Courage",
+      "desc": "Friendly creatures have +1 Attack."
+    },
+    "card.spell.light.chain_heal.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Chain Heal",
+      "desc": "Restore 3 Health to target friendly character. Then chain to two other characters, restoring 2 and 1 Health."
+    },
+    "card.artifact.elemental_ring.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 5,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Elemental Ring",
+      "desc": "Whenever you cast a spell, summon a random Elemental based on the cost of that spell."
+    },
+    "card.unit.sleeping_bear.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 0,
+      "health": 6,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "taunt_keyword"
+      ],
+      "name": "Sleeping Bear",
+      "desc": "Protector\nEnrage: Gain +3 Attack until end of round."
+    },
+    "card.unit.wandering_bard.name": {
+      "cost": 2,
+      "payday": 1,
+      "attack": 1,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Wandering Bard",
+      "desc": "Whenever you summon a creature, give it +1/+1."
+    },
+    "card.spell.prime.time_jump.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Time Jump",
+      "desc": "Enemy creatures can't attack until end of round."
+    },
+    "card.spell.neutral.reinforcements.name": {
+      "cost": 5,
+      "payday": 1,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Reinforcements",
+      "desc": "Summon a copy of target friendly creature."
+    },
+    "card.unit.lesser_fire_elemental.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 3,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Lesser Fire Elemental",
+      "desc": ""
+    },
+    "card.unit.newborn_vampire.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 1,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "lifeleech_keyword"
+      ],
+      "name": "Newborn Vampire",
+      "desc": "Lifeleech"
+    },
+    "card.unit.spell_stealer_heretic.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 2,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Spellstealer Heretic",
+      "desc": "Deploy: Draw the top Spell card of opponent's graveyard."
+    },
+    "card.unit.pristine_unicorn.name": {
+      "cost": 7,
+      "payday": 3,
+      "attack": 4,
+      "health": 5,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "spell_immune_keyword"
+      ],
+      "name": "Pristine Unicorn",
+      "desc": "Immune to spells\nAdjacent characters have Immune to Spells."
+    },
+    "card.unit.jaguar_warrior.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 4,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Jaguar Warrior",
+      "desc": "Enrage: Gain +1/+1"
+    },
+    "card.spell.air.lightning_speed.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Lightning Speed",
+      "desc": "Give Double Attack to target creature."
+    },
+    "card.spell.fire.firestorm.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Firestorm",
+      "desc": "Deal 1 damage 6 times randomly split among all entities."
+    },
+    "card.building.arena.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": 6,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Arena",
+      "desc": "Deploy & Activate: Highest-Attack creatures of both sides deal damage to each other."
+    },
+    "Ring of Swiftness": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 1,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Ring of Swiftness",
+      "desc": "Gain the Initiative. Creatures you control have Immune to Retaliation."
+    },
+    "card.unit.arcane_keeper.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 3,
+      "health": 5,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Arcane Keeper",
+      "desc": "Deploy: Banish target opponent creature."
+    },
+    "card.artifact.gauntlets_of_the_brawler.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 3,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Gauntlets of the Brawler",
+      "desc": "Your Hero has +4 Attack."
+    },
+    "Sea Elf Pirate": {
+      "cost": 1,
+      "payday": 1,
+      "attack": 1,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "immune_to_retaliation_keyword",
+        "extra_attack_keyword"
+      ],
+      "name": "Sea Elf Pirate",
+      "desc": "Immune to Retaliation, Double Attack"
+    },
+    "card.unit.taweret_warrior.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 2,
+      "health": 6,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Taweret Warrior",
+      "desc": "Whenever you cast a spell, gains +1/+3."
+    },
+    "card.spell.dark.weakness.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Weakness",
+      "desc": "Set target creature's Attack to 1 until end of round."
+    },
+    "card.spell.neutral.campfire.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Campfire",
+      "desc": "Restore 3 Health to target character."
+    },
+    "card.unit.soothsayer.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 1,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Soothsayer",
+      "desc": "Spellpower +1"
+    },
+    "card.unit.bursting_fire_elemental.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 4,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Bursting Fire Elemental",
+      "desc": "Deploy: Deal 2 damage to a random enemy entity."
+    },
+    "card.unit.arcane_eagle.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Arcane Eagle",
+      "desc": "Fly\nAt the start of the fight phase, create 1 Forgotten Spell in your hand."
+    },
+    "card.artifact.orb_of_darkness.name": {
+      "cost": 3,
+      "payday": 1,
+      "attack": null,
+      "health": null,
+      "durability": 3,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Orb of Darkness",
+      "desc": "Your Dark spells cost 1 less.\nWhenever you cast a Dark spell, Shelve 1 card."
+    },
+    "card.unit.vampire_lord.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 5,
+      "health": 7,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "fly_keyword",
+        "immune_to_retaliation_keyword",
+        "lifeleech_keyword"
+      ],
+      "name": "Vampire Lord",
+      "desc": "Fly\nLifeleech\nImmune to Retaliation"
+    },
+    "card.unit.succubus.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 3,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
+      "name": "Succubus",
+      "desc": "Immune to Retaliation"
+    },
+    "card.artifact.gorada_rael.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 3,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Gorada Rael",
+      "desc": "Whenever you summon a Demon, summon a copy of it."
+    },
+    "card.hero.anastasia.name": {
+      "cost": null,
+      "payday": null,
+      "attack": 2,
+      "health": 24,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Anastasya",
+      "desc": "Ranged"
+    },
+    "card.artifact.shackles_of_the_last_man.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 3,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Shackles of the Last Man",
+      "desc": "At the start of the fight, the highest-Attack enemy creature can't attack this turn."
+    },
+    "card.unit.enslaved_juggernaut.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 3,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Enslaved Juggernaut",
+      "desc": "Flanking: Gain +3 Attack for this attack."
+    },
+    "card.unit.chronicler.name": {
+      "cost": 3,
+      "payday": 1,
+      "attack": 1,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Chronicler",
+      "desc": "Whenever an enemy creature dies, Shelve 1 card."
+    },
+    "card.unit.blessing_inquisitor.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 4,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Blessing Inquisitor",
+      "desc": "Adjacent characters have +2 Attack."
+    },
+    "card.unit.djinn_catalyst.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 3,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Djinn Catalyst",
+      "desc": "Fly\nSpellpower +1"
+    },
+    "Visions": {
+      "cost": 0,
+      "payday": 1,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Visions",
+      "desc": "Discard your hand, draw as many cards."
+    },
+    "card.hero.jezebeth.name": {
+      "cost": null,
+      "payday": null,
+      "attack": 2,
+      "health": 20,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Jezebeth",
+      "desc": "Ranged"
+    },
+    "card.unit.breeder_larva.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": 1,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "death_rattle_keyword"
+      ],
+      "name": "Breeder Larva",
+      "desc": "Death: Deal 1 damage to a random enemy entity."
+    },
+    "card.spell.neutral.pillage.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Pillage",
+      "desc": "Destroy target building or artifact."
+    },
+    "card.unit.arcane_shade.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 1,
+      "health": 1,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "stealth_keyword"
+      ],
+      "name": "Arcane Shade",
+      "desc": "Stealth\nWhenever you cast a spell, give -1 Attack to a random enemy creature."
+    },
+    "card.spell.neutral.dragon_vein.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Dragon Vein",
+      "desc": "Reduce the cost of all spells in your hand by 1."
+    },
+    "card.artifact.rangers_cape.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 5,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Ranger's Cape",
+      "desc": "Whenever you summon an Elf, draw 1 Card."
+    },
+    "card.building.altar_of_asha.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": 5,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Altar of Asha",
+      "desc": "Activate: Destroy a random creature for both players."
+    },
+    "card.unit.anael_angel_of_redemption.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 4,
+      "health": 4,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
+      "name": "Anael, Angel of Redemption",
+      "desc": "Fly\nDeploy: Give +2/+2 to all friendly creatures."
+    },
+    "card.unit.crimson_apprentice.name": {
+      "cost": 0,
+      "payday": 2,
+      "attack": 1,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Crimson Apprentice",
+      "desc": "Ranged\nAdjacent Beasts have +1 Attack."
+    },
+    "card.unit.giant_turtle.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 2,
+      "health": 6,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "taunt_keyword"
+      ],
+      "name": "Giant Turtle",
+      "desc": "Protector"
+    },
+    "card.building.barricade.name": {
+      "cost": 3,
+      "payday": 1,
+      "attack": null,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Barricade",
+      "desc": "Deploy & Activate: Give Protector to adjacent creatures."
+    },
+    "card.unit.djinn.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 4,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Djinn",
+      "desc": "Fly"
+    },
+    "card.hero.agrael.name": {
+      "cost": null,
+      "payday": null,
+      "attack": 2,
+      "health": 24,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
+      "name": "Agrael",
+      "desc": "Immune to Retaliation"
+    },
+    "card.unit.landsknecht.name": {
+      "cost": 6,
+      "payday": 1,
+      "attack": 5,
+      "health": 5,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "cleave_keyword"
+      ],
+      "name": "Landsknecht",
+      "desc": "Cleave"
+    },
+    "card.building.temple.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Temple",
+      "desc": "Deploy & Activate: Give +2 Health to adjacent characters."
+    },
+    "card.unit.necromancer_reinforcer.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Necromancer Reinforcer",
+      "desc": "Reduce the cost of your Undead by 1."
+    },
+    "card.unit.moon_phoenix.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Moon Phoenix",
+      "desc": "Fly\nAt the end of the round, double this creature's Attack and Health."
+    },
+    "card.unit.void_arbiter.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 4,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Void Arbiter",
+      "desc": "Whenever your opponent casts a spell, Shelve 1 card."
+    },
+    "card.unit.ravager.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 6,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "taunt_keyword"
+      ],
+      "name": "Ravager",
+      "desc": "Protector"
+    },
+    "card.unit.rakshasa.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 3,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Rakshasa",
+      "desc": ""
+    },
+    "card.unit.minotaur_brute.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 7,
+      "health": 7,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Minotaur Brute",
+      "desc": "Deploy: Stun your Hero."
+    },
+    "card.unit.masterpiece_titan.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 7,
+      "health": 7,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Masterpiece Titan",
+      "desc": "Deploy: If you have 7 or more Construct cards in your graveyard, gain Cleave, Holy Shield and Spell Immunity."
+    },
+    "card.spell.neutral.call_to_duty.name": {
+      "cost": 2,
+      "payday": 1,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Call to Duty",
+      "desc": "Shelve 1 creature card."
+    },
+    "card.unit.emerald_dragon.name": {
+      "cost": 8,
+      "payday": 2,
+      "attack": 7,
+      "health": 7,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Emerald Dragon",
+      "desc": "Deploy: Set all enemy creatures Health to 1."
+    },
+    "card.artifact.angelic_alliance.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 3,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Angelic Alliance",
+      "desc": "Whenever your Hero attacks, restore 3 Health to it and adjacent creatures."
+    },
+    "card.unit.angel_of_mourning.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 4,
+      "health": 4,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
+      "name": "Angel of Mourning",
+      "desc": "Fly\nDeploy: Restore 1 Health to your Hero for each creature in your Graveyard."
+    },
+    "card.artifact.amulet_of_the_jaguar.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 2,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Amulet of the Jaguar",
+      "desc": "Your Hero has +2 Attack."
+    },
+    "card.unit.mother_treant.name": {
+      "cost": 8,
+      "payday": 2,
+      "attack": 3,
+      "health": 7,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "taunt_keyword"
+      ],
+      "name": "Mother Treant",
+      "desc": "Protector\nAt end of round, fully heal all friendly creatures with Protector."
+    },
+    "card.spell.neutral.stone_of_enlightenment.name": {
+      "cost": 2,
+      "payday": 1,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Stone of Enlightenment",
+      "desc": "Gain 1 XP."
+    },
+    "card.building.horse_stable.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Horse Stable",
+      "desc": "Activate: Give the Initiative to target Hero."
+    },
+    "card.unit.spellstealer_wizard.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Spellstealer Wizard",
+      "desc": "Whenever you cast a spell, draw the top spell card from opponent's graveyard."
+    },
+    "card.spell.prime.slow.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Slow",
+      "desc": "Target creature can't attack this round."
+    },
+    "card.unit.angel_of_salvation.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 4,
+      "health": 4,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Angel of Salvation",
+      "desc": "Deploy: Give +1/+1 to target friendly creature."
+    },
+    "card.unit.lesser_light_elemental.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 1,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Lesser Light Elemental",
+      "desc": "Deploy: Restore 1 Health to adjacent characters."
+    },
+    "card.unit.forest_bear.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 4,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Forest Bear",
+      "desc": ""
+    },
+    "Arcane Bracelet": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 5,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Arcane Bracelet",
+      "desc": "At the end of the round, add 3 'Implosion' to your deck."
+    },
+    "card.unit.skeleton_master.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Skeleton Master",
+      "desc": "Deploy: Summon a Skeleton. It gains +1/+1 for each Skeleton in your Graveyard."
+    },
+    "card.unit.guerilla_master.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 1,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Guerilla Master",
+      "desc": "Ranged\nFlanking: Gain +3 Attack"
+    },
+    "card.unit.fate_sealer.name": {
+      "cost": 4,
+      "payday": 1,
+      "attack": 3,
+      "health": 5,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Fate Sealer",
+      "desc": "Whenever a friendly creature dies, Shelve 1 card."
+    },
+    "Sanctuary": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Sanctuary",
+      "desc": "Give Holy Shield, Immune to Spells and Immune to Retaliation to target friendly creature."
+    },
+    "card.spell.air.wind_shield.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Wind Shield",
+      "desc": "Give -2 Attack to all enemy Ranged characters until end of round."
+    },
+    "card.unit.shi-no-shi.name": {
+      "cost": 11,
+      "payday": 2,
+      "attack": 6,
+      "health": 6,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "battle_cry_keyword",
+        "fly_keyword",
+        "cleave_keyword"
+      ],
+      "name": "Shi-no-shi",
+      "desc": "Fly, Cleave\nDeploy: Gain the Initiative."
+    },
+    "card.unit.eternal_archon.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 4,
+      "health": 5,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "resurrection_keyword"
+      ],
+      "name": "Eternal Archon",
+      "desc": "Death: This creature is revived Stunned, or Banish it if it already died this round."
+    },
+    "card.hero.nur.name": {
+      "cost": null,
+      "payday": null,
+      "attack": 1,
+      "health": 24,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Nur",
+      "desc": "Ranged"
+    },
+    "card.unit.soul-consuming_efreet.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 4,
+      "health": 4,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Soul-consuming Efreet",
+      "desc": "Fly\nSlay: deal 1 damage to all enemy characters."
+    },
+    "card.artifact.shantiri_helmet.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 4,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Shantiri Helmet",
+      "desc": "Whenever a friendly creature is summoned, give it Immune to Spells until end of round."
+    },
+    "card.spell.earth.putrid_dragons_breath.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Putrid dragon's breath",
+      "desc": "Set target Creature's Health to 1."
+    },
+    "card.unit.blade_dancer.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 4,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Blade Dancer",
+      "desc": ""
+    },
+    "card.spell.fire.combustion.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Combustion",
+      "desc": "Deal 4 damage to the enemy Hero."
+    },
+    "card.spell.earth.natures_fortitude.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Nature's Fortitude",
+      "desc": "Give +4 Health to target creature."
+    },
+    "card.building.blood_shaman_hut.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": null,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Blood Shaman Hut",
+      "desc": "Activate: Give +2 Attack to target creature."
+    },
+    "card.unit.scholar.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 1,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Scholar",
+      "desc": "Whenever your Hero gains XP, gain +2/+2."
+    },
+    "card.artifact.pendant_of_primal_rage.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 6,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Pendant of Primal Rage",
+      "desc": "Whenever a friendly creature attacks, other friendly creatures gain +1 Attack this round."
+    },
+    "card.building.town_hall.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": 6,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Town Hall",
+      "desc": "Gold Production +1\nActivate: Increase this building Gold Production by 1."
+    },
+    "card.unit.breeder_matron.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 3,
+      "health": 3,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Breeder Matron",
+      "desc": "Whenever you summon a creature during the fight phase, give it +1/+1."
+    },
+    "Magic Arrow": {
+      "cost": 0,
+      "payday": 0,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Magic Arrow",
+      "desc": "Deal 1 damage to target entity."
+    },
+    "card.unit.soul_consuming_lich.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 4,
+      "health": 4,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [
+        "ranged_keyword",
+        "onkill_keyword"
+      ],
+      "name": "Soul-consuming Lich",
+      "desc": "Ranged\nSlay: Gain +2/+2."
+    },
+    "card.unit.cyclops_brawler.name": {
+      "cost": 4,
+      "payday": 1,
+      "attack": 7,
+      "health": 6,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Cyclops Brawler",
+      "desc": ""
+    },
+    "card.unit.war_oliphant.name": {
+      "cost": 10,
+      "payday": 2,
+      "attack": 7,
+      "health": 13,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "War Oliphant",
+      "desc": ""
+    },
+    "card.unit.nethermancer.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 4,
+      "health": 3,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Arcanomancer",
+      "desc": "Deploy: Dispel target creature."
+    },
+    "card.unit.hasafah_the_unseen_arrow.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 3,
+      "health": 1,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Hasafah, the Unseen Arrow",
+      "desc": "Ranged\nDeploy: Deal 3 damage to a random enemy creature.\nSlay:Return this card to your hand."
+    },
+    "card.artifact.blade_of_binding.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": 3,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Blade of Binding",
+      "desc": "Your hero has Slay: If the target is a creature, summon it."
+    },
+    "card.unit.high_druid.name": {
+      "cost": 4,
+      "payday": 1,
+      "attack": 3,
+      "health": 6,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "High Druid",
+      "desc": "Spellpower +1\nDuring the combat phase, your Earth spells cost 1 less."
+    },
+    "card.unit.putrid_ghoul.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Putrid Ghoul",
+      "desc": "Whenever a creature dies, gain +1 Attack."
+    },
+    "card.unit.imperial_griffin.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 3,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "fly_keyword",
+        "immune_to_retaliation_keyword"
+      ],
+      "name": "Imperial Griffin",
+      "desc": "Fly\nImmune to Retaliation"
+    },
+    "card.spell.air.lightning_bolt.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Lightning Bolt",
+      "desc": "Deal 3 damage to target entity."
+    },
+    "Word of Light": {
+      "cost": 3,
+      "payday": 3,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Word of Light",
+      "desc": "Deal 2 damage to target creature. Deal 2 damage again if the target is a Demon or an Undead."
+    },
+    "card.unit.white_tiger.name": {
+      "cost": 8,
+      "payday": 2,
+      "attack": 5,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "stealth_keyword",
+        "cleave_keyword"
+      ],
+      "name": "White Tiger",
+      "desc": "Stealth\nCleave"
+    },
+    "card.unit.archlich.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 3,
+      "health": 5,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "ranged_keyword",
+        "cleave_keyword"
+      ],
+      "name": "Archlich",
+      "desc": "Ranged\nCleave"
+    },
+    "card.unit.mercenary_archer.name": {
+      "cost": 2,
+      "payday": 1,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Mercenary Archer",
+      "desc": "Ranged\nFlanking: Gain +2 Attack for this attack."
+    },
+    "card.unit.springing_lynx.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 4,
+      "health": 4,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "stealth_keyword",
+        "onkill_keyword",
+        "immune_to_retaliation_keyword"
+      ],
+      "name": "Springing Lynx",
+      "desc": "Stealth\nImmune to Retaliation\nSlay: Gain Stealth."
+    },
+    "card.unit.lamasu.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Lamasu",
+      "desc": "Fly"
+    },
+    "card.unit.warden_inquisitor.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 3,
+      "health": 6,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Warden Inquisitor",
+      "desc": "Deploy: Give Immune to Spells to target creature."
+    },
+    "card.unit.centaur_archer.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 4,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Centaur Archer",
+      "desc": "Ranged\nFlanking: Draw 1 Beast and give it +1/+1."
+    },
+    "card.unit.living_nightmare.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 1,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "death_rattle_keyword"
+      ],
+      "name": "Living Nightmare",
+      "desc": "Death: This creature is revived next round.\nDeploy: Gains +1 Attack for each time a friendly Living Nightmare died this game."
+    },
+    "card.unit.healing_sister.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 1,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Healing Sister",
+      "desc": "Deploy: Restore 3 Health to target character."
+    },
+    "card.spell.prime.arcane_armor.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Arcane Armor",
+      "desc": "Give Immune to Spells to target character until end of round."
+    },
+    "card.spell.fire.blind.name": {
+      "cost": 2,
+      "payday": 1,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Blind",
+      "desc": "Stun target character."
+    },
+    "card.unit.centaur_marauder.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 3,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Centaur Marauder",
+      "desc": "Ranged\nEnrage: Reduce by 1 the cost of Beasts in your hand."
+    },
+    "card.unit.goblin_scout.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": 1,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Goblin Scout",
+      "desc": "Ranged\nDeploy: Draw 1 card."
+    },
+    "card.building.sylvan_ballista.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Sylvan Ballista",
+      "desc": "Activate: Deal 4 damage to target creature or building."
+    },
+    "card.unit.hunter.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "ranged_keyword"
+      ],
+      "name": "Hunter",
+      "desc": "Ranged"
+    },
+    "card.spell.fire.fiery_weapon.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Fiery Weapon",
+      "desc": "Deal 1 damage to target creature. It gains +2 Attack until end of round."
+    },
+    "card.unit.tithe_collector.name": {
+      "cost": 2,
+      "payday": 3,
+      "attack": 1,
+      "health": 2,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Tithe Collector",
+      "desc": "Gold Production +1"
+    },
+    "card.spell.air.wind_arrows.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Wind Arrows",
+      "desc": "Give Ranged to target creature."
+    },
+    "card.building.bloodscar_totem.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": 4,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Bloodscar Totem",
+      "desc": "Activate: Destroy all damaged enemy creatures."
+    },
+    "card.spell.dark.mass_weakness.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Mass Weakness",
+      "desc": "Set all enemy creatures' Attack to 1 until end of round."
+    },
+    "card.unit.sellsword_thug.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 3,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Sellsword Thug",
+      "desc": "Deploy: Summon a random common weapon."
+    },
+    "card.unit.trap_master.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 1,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "stealth_keyword"
+      ],
+      "name": "Trap Master",
+      "desc": "Stealth\nStuns the first creature your opponent summons each round."
+    },
+    "card.unit.crusader_commander.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 3,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Crusader Commander",
+      "desc": "Deploy: Give +1/+1 to adjacent characters."
+    },
+    "card.unit.vampire_guard.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 2,
+      "health": 6,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "taunt_keyword",
+        "lifeleech_keyword"
+      ],
+      "name": "Vampire Guard",
+      "desc": "Protector\nLifeleech"
+    },
+    "card.unit.makeshift_golem.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "death_rattle_keyword"
+      ],
+      "name": "Makeshift Golem",
+      "desc": "Death: Shelve a Construct."
+    },
+    "card.unit.magic_peddler.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": 1,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Magic Peddler",
+      "desc": "Deploy: Add a random spell to your hand."
+    },
+    "card.spell.dark.soulreaver.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Soulreaver",
+      "desc": "Destroy target friendly creature to draw 2 cards."
+    },
+    "card.unit.hell_hound.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "cleave_keyword"
+      ],
+      "name": "Hell Hound",
+      "desc": "Cleave"
+    },
+    "card.unit.serpentfly.name": {
+      "cost": 1,
+      "payday": 2,
+      "attack": 1,
+      "health": 1,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Serpentfly",
+      "desc": "Fly\nStrike: Give -1 Attack to target character."
+    },
+    "card.unit.sandalphon_lord_of_power.name": {
+      "cost": 14,
+      "payday": 2,
+      "attack": 7,
+      "health": 7,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "battle_cry_keyword",
+        "fly_keyword"
+      ],
+      "name": "Sandalphon, Lord of Power",
+      "desc": "Fly\nDeploy: Give +7/+7 to your Hero."
+    },
+    "card.unit.dark_assassin.name": {
+      "cost": 4,
+      "payday": 1,
+      "attack": 4,
+      "health": 2,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Dark Assassin",
+      "desc": "Deploy: Destroy target creature with 3 or less Attack."
+    },
+    "card.unit.succubus_executioner.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 2,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Executioner Succubus",
+      "desc": "Whenever another character attacks, gain +1 Attack until end of round."
+    },
+    "card.unit.green_dragon.name": {
+      "cost": 6,
+      "payday": 2,
+      "attack": 3,
+      "health": 5,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Green Dragon",
+      "desc": "Whenever you cast an Earth spell, gains +2/+2."
+    },
+    "Lucky Strike": {
+      "cost": 1,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Lucky Strike",
+      "desc": "Target creature gains 'Luck: Deal 3 extra damages.' until end of round.\nDraw 1 card."
+    },
+    "card.unit.black_skull_warchanter.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 4,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Blackskull Warchanter",
+      "desc": "At end of round, friendly creatures gain +1/+1."
+    },
+    "card.spell.earth.mass_regeneration.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [],
+      "name": "Mass Regeneration",
+      "desc": "Restore 4 Health to target character and adjacent characters."
+    },
+    "card.unit.abyssal_lord.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 5,
+      "health": 7,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Abyssal Lord",
+      "desc": "Before attacking, summon a random 3-cost Demon."
+    },
+    "card.building.dream_forest.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": null,
+      "health": 6,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Dream Forest",
+      "desc": "Deploy & Activate: Give Stealth to all friendly creatures."
+    },
+    "card.unit.decay_spitter.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "death_rattle_keyword"
+      ],
+      "name": "Decay Spitter",
+      "desc": "Death: Stun a random enemy character."
+    },
+    "card.unit.treasurer.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 5,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Treasurer",
+      "desc": "Gold Production +2"
+    },
+    "card.unit.venom_soldier.name": {
+      "cost": 2,
+      "payday": 2,
+      "attack": 2,
+      "health": 1,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Venom Soldier",
+      "desc": "Enemy creatures have -1 Attack."
+    },
+    "card.spell.light.elraths_blessing.name": {
+      "cost": 7,
+      "payday": 1,
+      "attack": null,
+      "health": null,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Elrath's Blessing",
+      "desc": "Give target damaged friendly creature +7/+7."
+    },
+    "card.building.spawning_chamber.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": 4,
+      "durability": null,
+      "rarity": "Epic",
+      "keywords": [],
+      "name": "Spawning Chamber",
+      "desc": "Activate: Summon 2 Breeder Larva."
+    },
+    "card.unit.sargon.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 3,
+      "health": 2,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [
+        "attack_twice_keyword",
+        "immune_to_retaliation_keyword"
+      ],
+      "name": "Sargon, The Prince",
+      "desc": "Double attack.\nImmune to Retaliation.\nAfter attacking, gain Fly this round."
+    },
+    "card.unit.rotting_mummy.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 1,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "death_rattle_keyword"
+      ],
+      "name": "Rotting Mummy",
+      "desc": "Death: Summon a Rotting Zombie."
+    },
+    "card.unit.insatiable_djinn.name": {
+      "cost": 5,
+      "payday": 2,
+      "attack": 4,
+      "health": 4,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "fly_keyword"
+      ],
+      "name": "Insatiable Djinn",
+      "desc": "Fly\nBefore attacking, gain +1/+1 for each spell cards in your hand, then Banish those cards."
+    },
+    "card.unit.elite_squire.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 2,
+      "health": 3,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "taunt_keyword",
+        "battle_cry_keyword"
+      ],
+      "name": "Elite Squire",
+      "desc": "Protector\nDeploy: Gain +1/+1 for each friendly artifact on the board."
+    },
+    "card.unit.raider.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": 1,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Raider",
+      "desc": "Deploy: Shelve 1 building card."
+    },
+    "card.unit.zefiria_windchaser.name": {
+      "cost": 8,
+      "payday": 2,
+      "attack": 3,
+      "health": 6,
+      "durability": null,
+      "rarity": "Legendary",
+      "keywords": [],
+      "name": "Zefiria Windchaser",
+      "desc": "Adjacent characters gain an extra attack."
+    },
+    "card.unit.raging_smasher.name": {
+      "cost": 7,
+      "payday": 2,
+      "attack": 6,
+      "health": 7,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [],
+      "name": "Raging Smasher",
+      "desc": "Enrage: Gain Cleave until end of round."
+    },
+    "card.unit.fire_hound.name": {
+      "cost": 4,
+      "payday": 2,
+      "attack": 4,
+      "health": 2,
+      "durability": null,
+      "rarity": "Common",
+      "keywords": [
+        "cleave_keyword"
+      ],
+      "name": "Fire Hound",
+      "desc": "Cleave"
+    },
+    "card.building.stele_of_house_anima.name": {
+      "cost": 3,
+      "payday": 2,
+      "attack": null,
+      "health": 6,
+      "durability": null,
+      "rarity": "Rare",
+      "keywords": [
+        "battle_cry_keyword"
+      ],
+      "name": "Stele of House Anima",
+      "desc": "Deploy & Activate: Create 1 Forgotten Spell in your hand."
+    }
+  },
+  "changes": [
+    {
+      "name_key": "card.unit.sargon.name",
+      "fields": [
+        {
+          "field": "desc",
+          "old": "Double attack.\nAfter attacking, gain Holy shield and Fly this round.",
+          "new": "Double attack.\nImmune to Retaliation.\nAfter attacking, gain Fly this round."
+        },
+        {
+          "field": "keywords",
+          "old": [
+            "attack_twice_keyword"
+          ],
+          "new": [
+            "attack_twice_keyword",
+            "immune_to_retaliation_keyword"
+          ]
+        }
+      ]
+    }
+  ],
+  "added": [],
+  "unreleased_added": [],
+  "removed": []
+}

@@ -1,0 +1,45 @@
+{
+  "languages": [
+    "english",
+    "russian",
+    "french",
+    "german",
+    "spanish",
+    "italian",
+    "polish",
+    "brazilian",
+    "japanese",
+    "korean",
+    "turkish",
+    "thai"
+  ],
+  "default_language": "english",
+  "latest_version": "8.2.1591",
+  "latest_build": "build_27039623_2026_12_01",
+  "build_date": "2026-12-01",
+  "generated_at": "2026-12-01T21:52:21",
+  "rotation_stale": true,
+  "rotation_weeks": [
+    "2026-11-24",
+    "2026-11-30"
+  ],
+  "current_rotation_week": "2026-11-30",
+  "releases": [
+    {
+      "version": "8.0.1567",
+      "date": "2026-11-24"
+    },
+    {
+      "version": "8.1.1582",
+      "date": "2026-11-27"
+    },
+    {
+      "version": "8.2.1591",
+      "date": "2026-12-01"
+    }
+  ],
+  "counts": {
+    "cards": 477,
+    "tokens": 10
+  }
+}

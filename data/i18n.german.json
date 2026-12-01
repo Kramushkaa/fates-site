@@ -1,0 +1,187 @@
+{
+  "strings": {
+    "site_title": "Might & Magic Fates — Kartensammlung",
+    "catalog": "Katalog",
+    "timeline": "Zeitlinie",
+    "search": "Karten suchen",
+    "reset": "Zurücksetzen",
+    "filters": "Filter",
+    "type": "Typ",
+    "faction": "Fraktion",
+    "school": "Magieschule",
+    "payday": "Goldproduktion",
+    "page": "Seite",
+    "cards": "Karten",
+    "changes": "Änderungen",
+    "durability": "Haltbarkeit",
+    "description": "Beschreibung",
+    "initial_release": "Erste Version",
+    "rotation_stale": "Rotationsdaten sind möglicherweise veraltet",
+    "sort": "Sortieren",
+    "language": "Sprache",
+    "sort_name": "Name",
+    "sort_cost": "Kosten",
+    "sort_attack": "Angriff",
+    "sort_health": "Gesundheit",
+    "sort_rarity": "Seltenheit",
+    "sort_release": "Release",
+    "subtype": "Untertyp",
+    "keywords": "Schlüsselwörter",
+    "release": "Release",
+    "week": "Woche",
+    "period": "Release / Woche",
+    "in_rotation": "In Rotation",
+    "rotated_out": "Entfernt",
+    "not_released": "Nicht veröffentlicht",
+    "featured": "Im Fokus",
+    "first_release": "Erstveröffentlichung",
+    "limited": "Begrenzt",
+    "download_png": "PNG herunterladen",
+    "related": "Verwandte Karten",
+    "skills": "Heldenfähigkeiten",
+    "lore": "Hintergrund",
+    "balance_changes": "Balance-Änderungen",
+    "rotation_history": "Rotationsverlauf",
+    "no_cards": "Keine Karten gefunden",
+    "token": "Token",
+    "arrived": "Hinzugefügt",
+    "left": "Entfernt",
+    "restored": "Wiederhergestellt",
+    "game_update": "Spiel-Update",
+    "rotation_week": "Wöchentliche Rotation",
+    "unreleased_arrived": "In den Daten erschienen, noch nicht erhältlich",
+    "observed": "Beobachtet",
+    "all": "Alle",
+    "edition": "Edition"
+  },
+  "types": {
+    "artifact": "Artefakt",
+    "building": "Gebäude",
+    "hero": "Held",
+    "spell": "Bann",
+    "unit": "Kreatur"
+  },
+  "factions": {
+    "faction_academy": "Akademie",
+    "faction_haven": "Zuflucht",
+    "faction_inferno": "Inferno",
+    "faction_necropolis": "Nekropolis",
+    "faction_neutral": "Neutral",
+    "faction_stronghold": "Festung",
+    "faction_sylvan": "Wald"
+  },
+  "schools": {
+    "air": "Luft",
+    "darkness": "Dunkel",
+    "earth": "Erde",
+    "fire": "Feuer",
+    "light": "Licht",
+    "neutral": "Macht",
+    "primal": "Prima",
+    "water": "Water"
+  },
+  "rarities": {
+    "Common": "Gewöhnlich",
+    "Rare": "Selten",
+    "Epic": "Episch",
+    "Legendary": "Legendär"
+  },
+  "subtypes": {
+    "unit_angel": "Engel",
+    "unit_beast": "Bestie",
+    "unit_construct": "Konstrukt",
+    "unit_demon": "Dämon",
+    "unit_djinn": "Dschinn",
+    "unit_dragon": "Drache",
+    "unit_elemental": "Elementar",
+    "unit_elf": "Elf",
+    "unit_human": "Mensch",
+    "unit_orc": "Ork",
+    "unit_spirit": "Geist",
+    "unit_undead": "Untoter",
+    "unit_vampire": "Vampir",
+    "unit_wizard": "Zauberer"
+  },
+  "keywords": {
+    "attack_twice_keyword": {
+      "name": "Doppelangriff",
+      "desc": "Kann zweimal angreifen."
+    },
+    "battle_cry_keyword": {
+      "name": "Einsetzen",
+      "desc": "Löse beim Spielen folgenden Effekt aus."
+    },
+    "cleave_keyword": {
+      "name": "Flächenschlag",
+      "desc": "Angriffe beschädigen auch angrenzende Einheiten."
+    },
+    "death_rattle_keyword": {
+      "name": "Tod",
+      "desc": "Löse den folgenden Effekt aus, wenn diese Einheit stirbt."
+    },
+    "extra_attack_keyword": {
+      "name": "Doppelangriff",
+      "desc": "Kann zweimal angreifen."
+    },
+    "fly_keyword": {
+      "name": "Fliegen",
+      "desc": "Kann nicht von Charakteren angegriffen werden, die nicht die Fähigkeiten Fliegen oder Fernkampf besitzen."
+    },
+    "holy_shield_keyword": {
+      "name": "Heiliger Schild",
+      "desc": "Absorbiere den nächsten Schaden."
+    },
+    "immune_to_retaliation_keyword": {
+      "name": "Immun gegen Vergeltung",
+      "desc": "Wenn dieser Charakter angreift, kann das Ziel sich nicht wehren."
+    },
+    "lifeleech_keyword": {
+      "name": "Lebensraub",
+      "desc": "Die Lebenspunkte werden um den verursachten Schaden wiederhergestellt."
+    },
+    "onkill_keyword": {
+      "name": "Töten",
+      "desc": "Wird ausgelöst, wenn dieser Charakter eine Kreatur zerstört."
+    },
+    "ranged_keyword": {
+      "name": "Fernkampf",
+      "desc": "Kann angreifen, ohne Vergeltung zu befürchten. Kann Charaktere mit Fliegen angreifen."
+    },
+    "resurrection_keyword": {
+      "name": "Resurrection",
+      "desc": ""
+    },
+    "spell_immune_keyword": {
+      "name": "Immun gegen Zauber",
+      "desc": "Immun gegen alle Zaubereffekte und Schadensarten, egal ob sie von Verbündeten oder Gegnern gewirkt werden."
+    },
+    "stealth_keyword": {
+      "name": "Tarnung",
+      "desc": "Kann nicht von Zaubern und Effekten anvisiert werden und ist nicht angreifbar.\nWird entfernt, wenn die Einheit angreift oder Schaden erleidet oder wenn der Zug endet."
+    },
+    "stun_touch_keyword": {
+      "name": "Betäuben",
+      "desc": "Betäubte Charaktere können bis zum Ende der Runde weder angreifen, sich wehren noch aktiviert werden."
+    },
+    "taunt_keyword": {
+      "name": "Beschützer",
+      "desc": "Gegnerische Charaktere müssen zuerst Charaktere mit Beschützer angreifen."
+    }
+  },
+  "editions": {
+    "card_edition_set_01_origin": "Herkunft",
+    "card_edition_set_base": "Base",
+    "card_edition_set_inprogress": "Nicht veröffentlicht"
+  },
+  "states": {
+    "": "",
+    "FirstRelease": "Erstveröffentlichung",
+    "LimitedSupply": "Begrenzt",
+    "Removed": "Entfernt",
+    "UpcomingSet": "Nicht veröffentlicht",
+    "Token": "Token",
+    "FTUE": "Nicht veröffentlicht",
+    "NonPack": "Nicht veröffentlicht"
+  },
+  "language": "german"
+}

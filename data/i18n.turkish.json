@@ -1,0 +1,187 @@
+{
+  "strings": {
+    "site_title": "Might & Magic Fates — Kart Kütüphanesi",
+    "catalog": "Katalog",
+    "timeline": "Zaman çizelgesi",
+    "search": "Kart ara",
+    "reset": "Sıfırla",
+    "filters": "Filtreler",
+    "type": "Tür",
+    "faction": "Fraksiyon",
+    "school": "Büyü okulu",
+    "payday": "Altın üretimi",
+    "page": "Sayfa",
+    "cards": "Kartlar",
+    "changes": "Değişiklikler",
+    "durability": "Dayanıklılık",
+    "description": "Açıklama",
+    "initial_release": "İlk sürüm",
+    "rotation_stale": "Rotasyon verileri eski olabilir",
+    "sort": "Sırala",
+    "language": "Dil",
+    "sort_name": "Ad",
+    "sort_cost": "Maliyet",
+    "sort_attack": "Saldırı",
+    "sort_health": "Sağlık",
+    "sort_rarity": "Nadirlik",
+    "sort_release": "Sürüm",
+    "subtype": "Alt tür",
+    "keywords": "Anahtar kelimeler",
+    "release": "Sürüm",
+    "week": "Hafta",
+    "period": "Sürüm / hafta",
+    "in_rotation": "Rotasyonda",
+    "rotated_out": "Çıkarıldı",
+    "not_released": "Yayınlanmadı",
+    "featured": "Öne çıkan",
+    "first_release": "İlk sürüm",
+    "limited": "Sınırlı",
+    "download_png": "PNG indir",
+    "related": "İlgili kartlar",
+    "skills": "Kahraman yetenekleri",
+    "lore": "Hikâye",
+    "balance_changes": "Denge değişiklikleri",
+    "rotation_history": "Rotasyon geçmişi",
+    "no_cards": "Kart bulunamadı",
+    "token": "Jeton",
+    "arrived": "Eklendi",
+    "left": "Çıktı",
+    "restored": "Geri döndü",
+    "game_update": "Oyun güncellemesi",
+    "rotation_week": "Haftalık rotasyon",
+    "unreleased_arrived": "Verilerde göründü, henüz elde edilemez",
+    "observed": "Gözlemlendi",
+    "all": "Tümü",
+    "edition": "Sürüm"
+  },
+  "types": {
+    "artifact": "Eser",
+    "building": "Bina",
+    "hero": "Kahraman",
+    "spell": "Büyü",
+    "unit": "Yaratık"
+  },
+  "factions": {
+    "faction_academy": "Akademi",
+    "faction_haven": "Sığınak",
+    "faction_inferno": "Cehennem",
+    "faction_necropolis": "Nekropol",
+    "faction_neutral": "Tarafsız",
+    "faction_stronghold": "Kale",
+    "faction_sylvan": "Sylvan"
+  },
+  "schools": {
+    "air": "Hava",
+    "darkness": "Karanlık",
+    "earth": "Toprak",
+    "fire": "Ateş",
+    "light": "Işık",
+    "neutral": "Kudret",
+    "primal": "Asal",
+    "water": "Water"
+  },
+  "rarities": {
+    "Common": "Yaygın",
+    "Rare": "Nadir",
+    "Epic": "Destansı",
+    "Legendary": "Efsanevi"
+  },
+  "subtypes": {
+    "unit_angel": "Melek",
+    "unit_beast": "Yaratık",
+    "unit_construct": "İnşa Et",
+    "unit_demon": "İblis",
+    "unit_djinn": "Cin",
+    "unit_dragon": "Ejderha",
+    "unit_elemental": "Elementsel",
+    "unit_elf": "Elf",
+    "unit_human": "İnsan",
+    "unit_orc": "Ork",
+    "unit_spirit": "Ruh",
+    "unit_undead": "Yaşayan Ölü",
+    "unit_vampire": "Vampir",
+    "unit_wizard": "Büyücü"
+  },
+  "keywords": {
+    "attack_twice_keyword": {
+      "name": "Çifte Saldırı",
+      "desc": "İki kez saldırabilir."
+    },
+    "battle_cry_keyword": {
+      "name": "Yerleştirme",
+      "desc": "Kullanıldığında aşağıdaki etkiyi tetikle."
+    },
+    "cleave_keyword": {
+      "name": "Yarma",
+      "desc": "Saldırılar aynı zamanda bitişik varlıklara da hasar verir."
+    },
+    "death_rattle_keyword": {
+      "name": "Ölüm",
+      "desc": "Bu varlık öldüğünde aşağıdaki etkiyi tetikle."
+    },
+    "extra_attack_keyword": {
+      "name": "Çifte Saldırı",
+      "desc": "İki kez saldırabilir."
+    },
+    "fly_keyword": {
+      "name": "Uçma",
+      "desc": "Uçma veya Menzilli özelliklerine sahip olmayan karakterler tarafından saldırıya uğrayamaz."
+    },
+    "holy_shield_keyword": {
+      "name": "Kutsal Kalkan",
+      "desc": "Bir sonraki hasarı soğur."
+    },
+    "immune_to_retaliation_keyword": {
+      "name": "Misillemeye Karşı Bağışık",
+      "desc": "Bu karakter saldırdığında hedef misilleme yapamaz."
+    },
+    "lifeleech_keyword": {
+      "name": "Yaşam Emme",
+      "desc": "Verilen hasara eşit miktarda Can geri kazan."
+    },
+    "onkill_keyword": {
+      "name": "Öldürme",
+      "desc": "Bu karakter bir yaratığı yok ettiğinde tetiklenir."
+    },
+    "ranged_keyword": {
+      "name": "Menzilli",
+      "desc": "Misillemeye uğramaksızın saldırabilir. Uçma yeteneğine sahip karakterlere saldırabilir."
+    },
+    "resurrection_keyword": {
+      "name": "Resurrection",
+      "desc": ""
+    },
+    "spell_immune_keyword": {
+      "name": "Büyüye Karşı Bağışık",
+      "desc": "Müttefiklerin veya düşmanların tarafından yapıldığı fark etmeksizin tüm büyü etkilerine ve hasarlarına karşı bağışıktır."
+    },
+    "stealth_keyword": {
+      "name": "Gizlenme",
+      "desc": "Büyüler ve etkilerle hedef alınamaz ve saldırıya uğrayamaz.\nBirim saldırdığında veya hasar aldığında ya da tur sona erdiğinde kaldırılır."
+    },
+    "stun_touch_keyword": {
+      "name": "Sersemletme",
+      "desc": "Sersemlemiş karakterler tur sonuna kadar saldıramaz, misilleme yapamaz veya etkinleştirilemez."
+    },
+    "taunt_keyword": {
+      "name": "Koruyucu",
+      "desc": "Rakip karakterler öncelikle Koruyucu özelliğe sahip karakterlere saldırmalıdır."
+    }
+  },
+  "editions": {
+    "card_edition_set_01_origin": "Köken",
+    "card_edition_set_base": "Base",
+    "card_edition_set_inprogress": "Yayınlanmadı"
+  },
+  "states": {
+    "": "",
+    "FirstRelease": "İlk sürüm",
+    "LimitedSupply": "Sınırlı",
+    "Removed": "Çıkarıldı",
+    "UpcomingSet": "Yayınlanmadı",
+    "Token": "Jeton",
+    "FTUE": "Yayınlanmadı",
+    "NonPack": "Yayınlanmadı"
+  },
+  "language": "turkish"
+}
