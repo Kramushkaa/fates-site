@@ -708,6 +708,19 @@
     download.addEventListener("click", async () => {
       download.disabled = true;
       try {
+        // Download the original full-resolution artwork (assets/illu/hd/*.png),
+        // not the rendered card. Fall back to the canvas render only when the
+        // card has no illustration at all.
+        if (card.illustration) {
+          const link = document.createElement("a");
+          link.href = ROOT + `assets/illu/hd/${card.illustration}.png`;
+          link.download = `${card.slug}.png`;
+          link.rel = "noopener";
+          document.body.appendChild(link);
+          link.click();
+          link.remove();
+          return;
+        }
         const offscreen = document.createElement("canvas");
         await CardRender.renderCard(offscreen, card, TEXTS, I18N, { quality: "hd", scale: 2 });
         offscreen.toBlob((blob) => {

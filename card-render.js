@@ -280,7 +280,7 @@
     const icons = iconNames(card);
     const schoolNames = cardSchools(card).map(schoolIconName).filter(Boolean);
     const requested = [
-      illuKey ? ASSET_ROOT + `illu/${quality}/${illuKey}.webp` : null,
+      illuKey ? ASSET_ROOT + `illu/${quality}/${illuKey}.${quality === "hd" ? "png" : "webp"}` : null,
       ASSET_ROOT + `frames/${frameStem}.png`,
       ASSET_ROOT + `masks/${frameStem}.png`,
       ASSET_ROOT + "icons/spr_gold_icon_recycle.png",
