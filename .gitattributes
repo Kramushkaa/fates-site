@@ -1,0 +1,19 @@
+# Normalize text files to LF line endings.
+# Use git add --renormalize . after adding this file.
+* text=auto eol=lf
+
+# Binary assets — no text handling.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.bmp binary
+*.ico binary
+*.ttf binary
+*.otf binary
+*.woff2 binary
+*.woff binary
+*.eot binary
+*.dll binary
+*.glb binary
