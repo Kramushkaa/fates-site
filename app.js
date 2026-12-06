@@ -198,6 +198,34 @@
     });
   }
 
+  // Release assets are cross-origin, so the `download` attribute is ignored
+  // by browsers: fetch the bytes and hand out an object URL instead.
+  async function fetchHdBlob(url) {
+    try {
+      const response = await fetch(url, { mode: "cors" });
+      if (!response.ok) return null;
+      return await response.blob();
+    } catch {
+      return null;
+    }
+  }
+
+  // The original artwork lives in a GitHub Release (outside the site repo)
+  // so the published site stays small.  Without hd_base_url the files are
+  // still served from the site itself.
+  function hdAssetName(key) {
+    // Mirrors hd_release.asset_name in the data repository.
+    return (key || "").replace(/[^A-Za-z0-9._-]/g, "_");
+  }
+
+  function hdUrl(card) {
+    if (!card.illustration) return "";
+    if (META.hd_base_url) {
+      return META.hd_base_url + hdAssetName(card.illustration) + ".png";
+    }
+    return ROOT + `assets/illu/hd/${card.illustration}.png`;
+  }
+
   // ===== badges / stats =====
 
   function badgeHtml(card) {
@@ -708,17 +736,29 @@
     download.addEventListener("click", async () => {
       download.disabled = true;
       try {
-        // Download the original full-resolution artwork (assets/illu/hd/*.png),
-        // not the rendered card. Fall back to the canvas render only when the
-        // card has no illustration at all.
-        if (card.illustration) {
+        // Download the original full-resolution artwork, not the rendered
+        // card. The file may be served from a GitHub Release (cross-origin),
+        // so we fetch it as a blob and hand out an object URL instead of
+        // relying on the `download` attribute.  Fall back to the canvas
+        // render only when the card has no illustration at all.
+        const url = hdUrl(card);
+        if (url) {
+          const blob = await fetchHdBlob(url);
           const link = document.createElement("a");
-          link.href = ROOT + `assets/illu/hd/${card.illustration}.png`;
+          if (blob) {
+            link.href = URL.createObjectURL(blob);
+          } else {
+            // CORS or network failure: open the release URL so the browser
+            // can show / save the original.
+            link.href = url;
+            link.target = "_blank";
+          }
           link.download = `${card.slug}.png`;
           link.rel = "noopener";
           document.body.appendChild(link);
           link.click();
           link.remove();
+          if (blob) setTimeout(() => URL.revokeObjectURL(link.href), 5000);
           return;
         }
         const offscreen = document.createElement("canvas");
