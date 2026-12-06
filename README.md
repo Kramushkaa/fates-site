@@ -20,12 +20,11 @@ fates-site/
 │   ├── cards.json       # Индекс карт (все языки, мета)
 │   ├── cards.<lang>.json # Тексты карт по языкам
 │   ├── i18n.<lang>.json  # UI-строки по языкам
-│   ├── meta.json         # Метаданные сборки (языки, релизы, ротация)
+│   ├── meta.json         # Метаданные сборки (языки, релизы, hd_base_url)
 │   └── releases.json     # История релизов и изменений
 ├── assets/
 │   ├── illu/ld/         # Иллюстрации для сетки (WebP, ~78 quality)
 │   ├── illu/md/         # Иллюстрации для карточки (WebP, ~84 quality)
-│   ├── illu/hd/         # HD-оригиналы (PNG) — см. ROADMAP: будут вынесены
 │   ├── frames/          # Рамки карт (PNG)
 │   ├── masks/           # Маски для обрезки
 │   ├── icons/           # Иконки фракций, школ, редкости
@@ -34,11 +33,22 @@ fates-site/
 └── .nojekyll            # GitHub Pages: не обрабатывать как Jekyll
 ```
 
+## Где лежат HD-оригиналы
+
+Полноразмерные PNG в этом репозитории **не хранятся** — иначе сайт упёрся бы
+в лимит GitHub Pages. Они опубликованы как ассеты релиза `hd-art`, а
+`data/meta.json` содержит `hd_base_url`, из которого кнопка «Download PNG»
+собирает ссылку. Файлы отдаются с `Content-Disposition: attachment`, поэтому
+браузер сохраняет их напрямую (через `fetch()` их не прочитать — у релизов
+нет CORS-заголовка).
+
 ## Как обновить
 
 ```bash
 cd ../fates-data
+python tools/upload_hds.py      # новые/изменённые HD-оригиналы -> Release
 python pipeline.py site
+cd ../fates-site
 git add -A && git commit -m "site: build <build_name>" && git push
 ```
 

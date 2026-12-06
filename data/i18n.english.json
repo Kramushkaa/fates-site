@@ -1,65 +1,8 @@
 {
-  "strings": {
-    "site_title": "Might & Magic Fates — Card Library",
-    "catalog": "Catalog",
-    "timeline": "Timeline",
-    "search": "Search cards",
-    "reset": "Reset",
-    "filters": "Filters",
-    "type": "Type",
-    "faction": "Faction",
-    "school": "Magic school",
-    "payday": "Gold production",
-    "page": "Page",
-    "cards": "Cards",
-    "changes": "Changes",
-    "durability": "Durability",
-    "description": "Description",
-    "initial_release": "Initial release",
-    "rotation_stale": "Rotation data may be outdated",
-    "sort": "Sort",
-    "language": "Language",
-    "sort_name": "Name",
-    "sort_cost": "Cost",
-    "sort_attack": "Attack",
-    "sort_health": "Health",
-    "sort_rarity": "Rarity",
-    "sort_release": "Release",
-    "subtype": "Subtype",
-    "keywords": "Keywords",
-    "release": "Release",
-    "week": "Week",
-    "period": "Release / week",
-    "in_rotation": "In rotation",
-    "rotated_out": "Rotated out",
-    "not_released": "Not released",
-    "featured": "Featured",
-    "first_release": "First release",
-    "limited": "Limited",
-    "download_png": "Download PNG",
-    "related": "Related cards",
-    "skills": "Hero skills",
-    "lore": "Lore",
-    "balance_changes": "Balance changes",
-    "rotation_history": "Rotation history",
-    "no_cards": "No cards found",
-    "token": "Token",
-    "arrived": "Arrived",
-    "left": "Left",
-    "restored": "Restored",
-    "game_update": "Game update",
-    "rotation_week": "Weekly rotation",
-    "unreleased_arrived": "Appeared in data, not obtainable yet",
-    "observed": "Observed",
-    "all": "All",
-    "edition": "Edition"
-  },
-  "types": {
-    "artifact": "Artifact",
-    "building": "Building",
-    "hero": "Hero",
-    "spell": "Spell",
-    "unit": "Creature"
+  "editions": {
+    "card_edition_set_01_origin": "Origin",
+    "card_edition_set_base": "Base",
+    "card_edition_set_inprogress": "Not released"
   },
   "factions": {
     "faction_academy": "Academy",
@@ -69,6 +12,79 @@
     "faction_neutral": "Neutral",
     "faction_stronghold": "Stronghold",
     "faction_sylvan": "Sylvan"
+  },
+  "keywords": {
+    "attack_twice_keyword": {
+      "desc": "Can attack twice.",
+      "name": "Double Attack"
+    },
+    "battle_cry_keyword": {
+      "desc": "Trigger the following effect when played.",
+      "name": "Deploy"
+    },
+    "cleave_keyword": {
+      "desc": "Attacks also damage adjacent entities.",
+      "name": "Cleave"
+    },
+    "death_rattle_keyword": {
+      "desc": "Trigger the following effect when this entity dies.",
+      "name": "Death"
+    },
+    "extra_attack_keyword": {
+      "desc": "Can attack twice.",
+      "name": "Double Attack"
+    },
+    "fly_keyword": {
+      "desc": "Cannot be attacked by characters without Fly or Ranged.",
+      "name": "Fly"
+    },
+    "holy_shield_keyword": {
+      "desc": "Absorb the next instance of damage.",
+      "name": "Holy Shield"
+    },
+    "immune_to_retaliation_keyword": {
+      "desc": "When this character attacks, the target cannot retaliate.",
+      "name": "Immune to Retaliation"
+    },
+    "lifeleech_keyword": {
+      "desc": "Restore Health equal to the damage inflicted.",
+      "name": "Lifeleech"
+    },
+    "onkill_keyword": {
+      "desc": "Triggers when this character destroys a creature.",
+      "name": "Slay"
+    },
+    "ranged_keyword": {
+      "desc": "Can attack without suffering from retaliation. Can attack characters with Fly.",
+      "name": "Ranged"
+    },
+    "resurrection_keyword": {
+      "desc": "",
+      "name": "Resurrection"
+    },
+    "spell_immune_keyword": {
+      "desc": "Immune to all spell effects and damages, whether cast by allies or enemies.",
+      "name": "Immune to Spell"
+    },
+    "stealth_keyword": {
+      "desc": "Untargetable by spells and effects, and cannot be attacked.\nRemoved when the unit attacks or receives damage, or when the turn ends.",
+      "name": "Stealth"
+    },
+    "stun_touch_keyword": {
+      "desc": "Stunned characters can't attack, retaliate or be activated until end of round.",
+      "name": "Stun"
+    },
+    "taunt_keyword": {
+      "desc": "Opponent characters must attack characters with Protector first.",
+      "name": "Protector"
+    }
+  },
+  "language": "english",
+  "rarities": {
+    "Common": "Common",
+    "Epic": "Epic",
+    "Legendary": "Legendary",
+    "Rare": "Rare"
   },
   "schools": {
     "air": "Air",
@@ -80,11 +96,70 @@
     "primal": "Prime",
     "water": "Water"
   },
-  "rarities": {
-    "Common": "Common",
-    "Rare": "Rare",
-    "Epic": "Epic",
-    "Legendary": "Legendary"
+  "states": {
+    "": "",
+    "FTUE": "Not released",
+    "FirstRelease": "First release",
+    "LimitedSupply": "Limited",
+    "NonPack": "Not released",
+    "Removed": "Rotated out",
+    "Token": "Token",
+    "UpcomingSet": "Not released"
+  },
+  "strings": {
+    "all": "All",
+    "arrived": "Arrived",
+    "balance_changes": "Balance changes",
+    "cards": "Cards",
+    "catalog": "Catalog",
+    "changes": "Changes",
+    "description": "Description",
+    "download_png": "Download PNG",
+    "durability": "Durability",
+    "edition": "Edition",
+    "faction": "Faction",
+    "featured": "Featured",
+    "filters": "Filters",
+    "first_release": "First release",
+    "game_update": "Game update",
+    "in_rotation": "In rotation",
+    "initial_release": "Initial release",
+    "keywords": "Keywords",
+    "language": "Language",
+    "left": "Left",
+    "limited": "Limited",
+    "lore": "Lore",
+    "no_cards": "No cards found",
+    "not_released": "Not released",
+    "observed": "Observed",
+    "page": "Page",
+    "payday": "Gold production",
+    "period": "Release / week",
+    "related": "Related cards",
+    "release": "Release",
+    "reset": "Reset",
+    "restored": "Restored",
+    "rotated_out": "Rotated out",
+    "rotation_history": "Rotation history",
+    "rotation_stale": "Rotation data may be outdated",
+    "rotation_week": "Weekly rotation",
+    "school": "Magic school",
+    "search": "Search cards",
+    "site_title": "Might & Magic Fates — Card Library",
+    "skills": "Hero skills",
+    "sort": "Sort",
+    "sort_attack": "Attack",
+    "sort_cost": "Cost",
+    "sort_health": "Health",
+    "sort_name": "Name",
+    "sort_rarity": "Rarity",
+    "sort_release": "Release",
+    "subtype": "Subtype",
+    "timeline": "Timeline",
+    "token": "Token",
+    "type": "Type",
+    "unreleased_arrived": "Appeared in data, not obtainable yet",
+    "week": "Week"
   },
   "subtypes": {
     "unit_angel": "Angel",
@@ -102,86 +177,11 @@
     "unit_vampire": "Vampire",
     "unit_wizard": "Wizard"
   },
-  "keywords": {
-    "attack_twice_keyword": {
-      "name": "Double Attack",
-      "desc": "Can attack twice."
-    },
-    "battle_cry_keyword": {
-      "name": "Deploy",
-      "desc": "Trigger the following effect when played."
-    },
-    "cleave_keyword": {
-      "name": "Cleave",
-      "desc": "Attacks also damage adjacent entities."
-    },
-    "death_rattle_keyword": {
-      "name": "Death",
-      "desc": "Trigger the following effect when this entity dies."
-    },
-    "extra_attack_keyword": {
-      "name": "Double Attack",
-      "desc": "Can attack twice."
-    },
-    "fly_keyword": {
-      "name": "Fly",
-      "desc": "Cannot be attacked by characters without Fly or Ranged."
-    },
-    "holy_shield_keyword": {
-      "name": "Holy Shield",
-      "desc": "Absorb the next instance of damage."
-    },
-    "immune_to_retaliation_keyword": {
-      "name": "Immune to Retaliation",
-      "desc": "When this character attacks, the target cannot retaliate."
-    },
-    "lifeleech_keyword": {
-      "name": "Lifeleech",
-      "desc": "Restore Health equal to the damage inflicted."
-    },
-    "onkill_keyword": {
-      "name": "Slay",
-      "desc": "Triggers when this character destroys a creature."
-    },
-    "ranged_keyword": {
-      "name": "Ranged",
-      "desc": "Can attack without suffering from retaliation. Can attack characters with Fly."
-    },
-    "resurrection_keyword": {
-      "name": "Resurrection",
-      "desc": ""
-    },
-    "spell_immune_keyword": {
-      "name": "Immune to Spell",
-      "desc": "Immune to all spell effects and damages, whether cast by allies or enemies."
-    },
-    "stealth_keyword": {
-      "name": "Stealth",
-      "desc": "Untargetable by spells and effects, and cannot be attacked.\nRemoved when the unit attacks or receives damage, or when the turn ends."
-    },
-    "stun_touch_keyword": {
-      "name": "Stun",
-      "desc": "Stunned characters can't attack, retaliate or be activated until end of round."
-    },
-    "taunt_keyword": {
-      "name": "Protector",
-      "desc": "Opponent characters must attack characters with Protector first."
-    }
-  },
-  "editions": {
-    "card_edition_set_01_origin": "Origin",
-    "card_edition_set_base": "Base",
-    "card_edition_set_inprogress": "Not released"
-  },
-  "states": {
-    "": "",
-    "FirstRelease": "First release",
-    "LimitedSupply": "Limited",
-    "Removed": "Rotated out",
-    "UpcomingSet": "Not released",
-    "Token": "Token",
-    "FTUE": "Not released",
-    "NonPack": "Not released"
-  },
-  "language": "english"
+  "types": {
+    "artifact": "Artifact",
+    "building": "Building",
+    "hero": "Hero",
+    "spell": "Spell",
+    "unit": "Creature"
+  }
 }

@@ -1,65 +1,8 @@
 {
-  "strings": {
-    "site_title": "Might & Magic Fates — Bibliothèque de cartes",
-    "catalog": "Catalogue",
-    "timeline": "Chronologie",
-    "search": "Rechercher une carte",
-    "reset": "Réinitialiser",
-    "filters": "Filtres",
-    "type": "Type",
-    "faction": "Faction",
-    "school": "École de magie",
-    "payday": "Production d'or",
-    "page": "Page",
-    "cards": "Cartes",
-    "changes": "Changements",
-    "durability": "Durabilité",
-    "description": "Description",
-    "initial_release": "Version initiale",
-    "rotation_stale": "Les données de rotation peuvent être obsolètes",
-    "sort": "Trier",
-    "language": "Langue",
-    "sort_name": "Nom",
-    "sort_cost": "Coût",
-    "sort_attack": "Attaque",
-    "sort_health": "Santé",
-    "sort_rarity": "Rareté",
-    "sort_release": "Version",
-    "subtype": "Sous-type",
-    "keywords": "Mots-clés",
-    "release": "Version",
-    "week": "Semaine",
-    "period": "Version / semaine",
-    "in_rotation": "En rotation",
-    "rotated_out": "Retirée",
-    "not_released": "Non publiée",
-    "featured": "À la une",
-    "first_release": "Première sortie",
-    "limited": "Limité",
-    "download_png": "Télécharger PNG",
-    "related": "Cartes liées",
-    "skills": "Compétences du héros",
-    "lore": "Histoire",
-    "balance_changes": "Équilibrage",
-    "rotation_history": "Historique de rotation",
-    "no_cards": "Aucune carte trouvée",
-    "token": "Jeton",
-    "arrived": "Arrivées",
-    "left": "Retirées",
-    "restored": "Restaurées",
-    "game_update": "Mise à jour du jeu",
-    "rotation_week": "Rotation hebdomadaire",
-    "unreleased_arrived": "Apparues dans les données, pas encore disponibles",
-    "observed": "Observé",
-    "all": "Toutes",
-    "edition": "Édition"
-  },
-  "types": {
-    "artifact": "Artefact",
-    "building": "Bâtiment",
-    "hero": "Héros",
-    "spell": "Sort",
-    "unit": "Créature"
+  "editions": {
+    "card_edition_set_01_origin": "Origine",
+    "card_edition_set_base": "Base",
+    "card_edition_set_inprogress": "Non publiée"
   },
   "factions": {
     "faction_academy": "Académie",
@@ -69,6 +12,79 @@
     "faction_neutral": "Neutre",
     "faction_stronghold": "Bastion",
     "faction_sylvan": "Sylve"
+  },
+  "keywords": {
+    "attack_twice_keyword": {
+      "desc": "Peut attaquer deux fois.",
+      "name": "Double Attaque"
+    },
+    "battle_cry_keyword": {
+      "desc": "Déclenche l'effet suivant en la jouant.",
+      "name": "Déploiement"
+    },
+    "cleave_keyword": {
+      "desc": "Les attaques touchent aussi les entités adjacentes.",
+      "name": "Balayage"
+    },
+    "death_rattle_keyword": {
+      "desc": "Déclenche l'effet suivant à la mort de cette entité.",
+      "name": "Mort"
+    },
+    "extra_attack_keyword": {
+      "desc": "Peut attaquer deux fois.",
+      "name": "Double Attaque"
+    },
+    "fly_keyword": {
+      "desc": "Les créatures sans Vol ni Portée ne peuvent pas l'attaquer.",
+      "name": "Vol"
+    },
+    "holy_shield_keyword": {
+      "desc": "Absorbe la prochaine instance de dégâts.",
+      "name": "Bouclier sacré"
+    },
+    "immune_to_retaliation_keyword": {
+      "desc": "Quand ce personnage attaque, la cible ne peut pas riposter.",
+      "name": "Immunité contre les ripostes"
+    },
+    "lifeleech_keyword": {
+      "desc": "Soigne autant de points de vie que de dégâts infligés.",
+      "name": "Drain de vie"
+    },
+    "onkill_keyword": {
+      "desc": "Se déclenche quand ce personnage détruit une créature.",
+      "name": "Élimination"
+    },
+    "ranged_keyword": {
+      "desc": "Peut attaquer sans subir de riposte. Peut attaquer les personnages avec Vol.",
+      "name": "Portée"
+    },
+    "resurrection_keyword": {
+      "desc": "",
+      "name": "Resurrection"
+    },
+    "spell_immune_keyword": {
+      "desc": "Immunité contre tous les dégâts et effets des sorts, alliés comme ennemis.",
+      "name": "Immunité contre les sorts"
+    },
+    "stealth_keyword": {
+      "desc": "Impossible à cibler par les sorts et effets, impossible à attaquer.\nDisparaît quand l'unité attaque ou subit des dégâts, ou à la fin du tour.",
+      "name": "Furtivité"
+    },
+    "stun_touch_keyword": {
+      "desc": "Les personnages étourdis ne peuvent pas attaquer, riposter ni être activés jusqu'à la fin de la manche.",
+      "name": "Étourdissement"
+    },
+    "taunt_keyword": {
+      "desc": "Les personnages adverses doivent d'abord attaquer les personnages avec Protecteur.",
+      "name": "Protecteur"
+    }
+  },
+  "language": "french",
+  "rarities": {
+    "Common": "Ordinaire",
+    "Epic": "Épique",
+    "Legendary": "Légendaire",
+    "Rare": "Rare"
   },
   "schools": {
     "air": "Air",
@@ -80,11 +96,70 @@
     "primal": "Prime",
     "water": "Water"
   },
-  "rarities": {
-    "Common": "Ordinaire",
-    "Rare": "Rare",
-    "Epic": "Épique",
-    "Legendary": "Légendaire"
+  "states": {
+    "": "",
+    "FTUE": "Non publiée",
+    "FirstRelease": "Première sortie",
+    "LimitedSupply": "Limité",
+    "NonPack": "Non publiée",
+    "Removed": "Retirée",
+    "Token": "Jeton",
+    "UpcomingSet": "Non publiée"
+  },
+  "strings": {
+    "all": "Toutes",
+    "arrived": "Arrivées",
+    "balance_changes": "Équilibrage",
+    "cards": "Cartes",
+    "catalog": "Catalogue",
+    "changes": "Changements",
+    "description": "Description",
+    "download_png": "Télécharger PNG",
+    "durability": "Durabilité",
+    "edition": "Édition",
+    "faction": "Faction",
+    "featured": "À la une",
+    "filters": "Filtres",
+    "first_release": "Première sortie",
+    "game_update": "Mise à jour du jeu",
+    "in_rotation": "En rotation",
+    "initial_release": "Version initiale",
+    "keywords": "Mots-clés",
+    "language": "Langue",
+    "left": "Retirées",
+    "limited": "Limité",
+    "lore": "Histoire",
+    "no_cards": "Aucune carte trouvée",
+    "not_released": "Non publiée",
+    "observed": "Observé",
+    "page": "Page",
+    "payday": "Production d'or",
+    "period": "Version / semaine",
+    "related": "Cartes liées",
+    "release": "Version",
+    "reset": "Réinitialiser",
+    "restored": "Restaurées",
+    "rotated_out": "Retirée",
+    "rotation_history": "Historique de rotation",
+    "rotation_stale": "Les données de rotation peuvent être obsolètes",
+    "rotation_week": "Rotation hebdomadaire",
+    "school": "École de magie",
+    "search": "Rechercher une carte",
+    "site_title": "Might & Magic Fates — Bibliothèque de cartes",
+    "skills": "Compétences du héros",
+    "sort": "Trier",
+    "sort_attack": "Attaque",
+    "sort_cost": "Coût",
+    "sort_health": "Santé",
+    "sort_name": "Nom",
+    "sort_rarity": "Rareté",
+    "sort_release": "Version",
+    "subtype": "Sous-type",
+    "timeline": "Chronologie",
+    "token": "Jeton",
+    "type": "Type",
+    "unreleased_arrived": "Apparues dans les données, pas encore disponibles",
+    "week": "Semaine"
   },
   "subtypes": {
     "unit_angel": "Ange",
@@ -102,86 +177,11 @@
     "unit_vampire": "Vampire",
     "unit_wizard": "Mage"
   },
-  "keywords": {
-    "attack_twice_keyword": {
-      "name": "Double Attaque",
-      "desc": "Peut attaquer deux fois."
-    },
-    "battle_cry_keyword": {
-      "name": "Déploiement",
-      "desc": "Déclenche l'effet suivant en la jouant."
-    },
-    "cleave_keyword": {
-      "name": "Balayage",
-      "desc": "Les attaques touchent aussi les entités adjacentes."
-    },
-    "death_rattle_keyword": {
-      "name": "Mort",
-      "desc": "Déclenche l'effet suivant à la mort de cette entité."
-    },
-    "extra_attack_keyword": {
-      "name": "Double Attaque",
-      "desc": "Peut attaquer deux fois."
-    },
-    "fly_keyword": {
-      "name": "Vol",
-      "desc": "Les créatures sans Vol ni Portée ne peuvent pas l'attaquer."
-    },
-    "holy_shield_keyword": {
-      "name": "Bouclier sacré",
-      "desc": "Absorbe la prochaine instance de dégâts."
-    },
-    "immune_to_retaliation_keyword": {
-      "name": "Immunité contre les ripostes",
-      "desc": "Quand ce personnage attaque, la cible ne peut pas riposter."
-    },
-    "lifeleech_keyword": {
-      "name": "Drain de vie",
-      "desc": "Soigne autant de points de vie que de dégâts infligés."
-    },
-    "onkill_keyword": {
-      "name": "Élimination",
-      "desc": "Se déclenche quand ce personnage détruit une créature."
-    },
-    "ranged_keyword": {
-      "name": "Portée",
-      "desc": "Peut attaquer sans subir de riposte. Peut attaquer les personnages avec Vol."
-    },
-    "resurrection_keyword": {
-      "name": "Resurrection",
-      "desc": ""
-    },
-    "spell_immune_keyword": {
-      "name": "Immunité contre les sorts",
-      "desc": "Immunité contre tous les dégâts et effets des sorts, alliés comme ennemis."
-    },
-    "stealth_keyword": {
-      "name": "Furtivité",
-      "desc": "Impossible à cibler par les sorts et effets, impossible à attaquer.\nDisparaît quand l'unité attaque ou subit des dégâts, ou à la fin du tour."
-    },
-    "stun_touch_keyword": {
-      "name": "Étourdissement",
-      "desc": "Les personnages étourdis ne peuvent pas attaquer, riposter ni être activés jusqu'à la fin de la manche."
-    },
-    "taunt_keyword": {
-      "name": "Protecteur",
-      "desc": "Les personnages adverses doivent d'abord attaquer les personnages avec Protecteur."
-    }
-  },
-  "editions": {
-    "card_edition_set_01_origin": "Origine",
-    "card_edition_set_base": "Base",
-    "card_edition_set_inprogress": "Non publiée"
-  },
-  "states": {
-    "": "",
-    "FirstRelease": "Première sortie",
-    "LimitedSupply": "Limité",
-    "Removed": "Retirée",
-    "UpcomingSet": "Non publiée",
-    "Token": "Jeton",
-    "FTUE": "Non publiée",
-    "NonPack": "Non publiée"
-  },
-  "language": "french"
+  "types": {
+    "artifact": "Artefact",
+    "building": "Bâtiment",
+    "hero": "Héros",
+    "spell": "Sort",
+    "unit": "Créature"
+  }
 }

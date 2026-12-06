@@ -1,65 +1,8 @@
 {
-  "strings": {
-    "site_title": "Might & Magic Fates — Biblioteka kart",
-    "catalog": "Katalog",
-    "timeline": "Oś czasu",
-    "search": "Szukaj kart",
-    "reset": "Resetuj",
-    "filters": "Filtry",
-    "type": "Typ",
-    "faction": "Frakcja",
-    "school": "Szkoła magii",
-    "payday": "Produkcja złota",
-    "page": "Strona",
-    "cards": "Karty",
-    "changes": "Zmiany",
-    "durability": "Wytrzymałość",
-    "description": "Opis",
-    "initial_release": "Wydanie początkowe",
-    "rotation_stale": "Dane rotacji mogą być nieaktualne",
-    "sort": "Sortuj",
-    "language": "Język",
-    "sort_name": "Nazwa",
-    "sort_cost": "Koszt",
-    "sort_attack": "Atak",
-    "sort_health": "Zdrowie",
-    "sort_rarity": "Rzadkość",
-    "sort_release": "Wydanie",
-    "subtype": "Podtyp",
-    "keywords": "Słowa kluczowe",
-    "release": "Wydanie",
-    "week": "Tydzień",
-    "period": "Wydanie / tydzień",
-    "in_rotation": "W rotacji",
-    "rotated_out": "Wycofana",
-    "not_released": "Niewydana",
-    "featured": "Wyróżniona",
-    "first_release": "Premiera",
-    "limited": "Limitowana",
-    "download_png": "Pobierz PNG",
-    "related": "Powiązane karty",
-    "skills": "Umiejętności bohatera",
-    "lore": "Fabuła",
-    "balance_changes": "Zmiany balansu",
-    "rotation_history": "Historia rotacji",
-    "no_cards": "Nie znaleziono kart",
-    "token": "Token",
-    "arrived": "Dodane",
-    "left": "Usunięte",
-    "restored": "Przywrócone",
-    "game_update": "Aktualizacja gry",
-    "rotation_week": "Rotacja tygodniowa",
-    "unreleased_arrived": "Pojawiły się w danych, jeszcze niedostępne",
-    "observed": "Zaobserwowano",
-    "all": "Wszystkie",
-    "edition": "Wydanie"
-  },
-  "types": {
-    "artifact": "Artefakt",
-    "building": "Budynek",
-    "hero": "Bohater",
-    "spell": "Zaklęcie",
-    "unit": "Istota"
+  "editions": {
+    "card_edition_set_01_origin": "Pochodzenie",
+    "card_edition_set_base": "Base",
+    "card_edition_set_inprogress": "Niewydana"
   },
   "factions": {
     "faction_academy": "Akademia",
@@ -69,6 +12,79 @@
     "faction_neutral": "Neutralni",
     "faction_stronghold": "Twierdza",
     "faction_sylvan": "Sylwan"
+  },
+  "keywords": {
+    "attack_twice_keyword": {
+      "desc": "Może atakować dwa razy.",
+      "name": "Podwójny atak"
+    },
+    "battle_cry_keyword": {
+      "desc": "Po zagraniu aktywujesz następujący efekt.",
+      "name": "Rozmieszczenie"
+    },
+    "cleave_keyword": {
+      "desc": "Ataki zadają obrażenia również sąsiadującym bytom.",
+      "name": "Rozpłatanie"
+    },
+    "death_rattle_keyword": {
+      "desc": "Gdy ten byt umrze, wywołujesz następujący efekt.",
+      "name": "Śmierć"
+    },
+    "extra_attack_keyword": {
+      "desc": "Może atakować dwa razy.",
+      "name": "Podwójny atak"
+    },
+    "fly_keyword": {
+      "desc": "Brak możliwości zaatakowania przez postacie bez umiejętności Lot lub Atak z dystansu.",
+      "name": "Lot"
+    },
+    "holy_shield_keyword": {
+      "desc": "Pochłania następne zadane obrażenia.",
+      "name": "Święta Tarcza"
+    },
+    "immune_to_retaliation_keyword": {
+      "desc": "Kiedy ta postać atakuje, cel nie może odpowiedzieć kontratakiem.",
+      "name": "Odporność na kontratak"
+    },
+    "lifeleech_keyword": {
+      "desc": "Przywraca zdrowie równe zadanym obrażeniom.",
+      "name": "Wysysanie życia"
+    },
+    "onkill_keyword": {
+      "desc": "Aktywuje się, gdy ta postać zniszczy istotę.",
+      "name": "Uśmierć"
+    },
+    "ranged_keyword": {
+      "desc": "Może atakować bez narażania się na kontratak. Może atakować postacie z umiejętnością Lot.",
+      "name": "Atak z dystansu"
+    },
+    "resurrection_keyword": {
+      "desc": "",
+      "name": "Resurrection"
+    },
+    "spell_immune_keyword": {
+      "desc": "Odporność na wszystkie efekty zaklęć i obrażenia niezależnie od tego, czy podchodzą od sojuszników czy wrogów.",
+      "name": "Odporność na zaklęcia"
+    },
+    "stealth_keyword": {
+      "desc": "Tej jednostki nie można zaatakować za pomocą czarów i efektów.\nEfekt jest usuwany, gdy jednostka zaatakuje lub odniesie obrażenia, lub gdy tura się zakończy.",
+      "name": "Ukrycie"
+    },
+    "stun_touch_keyword": {
+      "desc": "Do końca rundy ogłuszone postacie nie mogą atakować, kontratakować ani zostać aktywowane.",
+      "name": "Ogłuszenie"
+    },
+    "taunt_keyword": {
+      "desc": "Postacie przeciwnika muszą najpierw atakować postacie z Obrońcą.",
+      "name": "Obrońca"
+    }
+  },
+  "language": "polish",
+  "rarities": {
+    "Common": "Pospolita",
+    "Epic": "Epicka",
+    "Legendary": "Legendarna",
+    "Rare": "Rzadka"
   },
   "schools": {
     "air": "Powietrze",
@@ -80,11 +96,70 @@
     "primal": "Szkoła Główna",
     "water": "Water"
   },
-  "rarities": {
-    "Common": "Pospolita",
-    "Rare": "Rzadka",
-    "Epic": "Epicka",
-    "Legendary": "Legendarna"
+  "states": {
+    "": "",
+    "FTUE": "Niewydana",
+    "FirstRelease": "Premiera",
+    "LimitedSupply": "Limitowana",
+    "NonPack": "Niewydana",
+    "Removed": "Wycofana",
+    "Token": "Token",
+    "UpcomingSet": "Niewydana"
+  },
+  "strings": {
+    "all": "Wszystkie",
+    "arrived": "Dodane",
+    "balance_changes": "Zmiany balansu",
+    "cards": "Karty",
+    "catalog": "Katalog",
+    "changes": "Zmiany",
+    "description": "Opis",
+    "download_png": "Pobierz PNG",
+    "durability": "Wytrzymałość",
+    "edition": "Wydanie",
+    "faction": "Frakcja",
+    "featured": "Wyróżniona",
+    "filters": "Filtry",
+    "first_release": "Premiera",
+    "game_update": "Aktualizacja gry",
+    "in_rotation": "W rotacji",
+    "initial_release": "Wydanie początkowe",
+    "keywords": "Słowa kluczowe",
+    "language": "Język",
+    "left": "Usunięte",
+    "limited": "Limitowana",
+    "lore": "Fabuła",
+    "no_cards": "Nie znaleziono kart",
+    "not_released": "Niewydana",
+    "observed": "Zaobserwowano",
+    "page": "Strona",
+    "payday": "Produkcja złota",
+    "period": "Wydanie / tydzień",
+    "related": "Powiązane karty",
+    "release": "Wydanie",
+    "reset": "Resetuj",
+    "restored": "Przywrócone",
+    "rotated_out": "Wycofana",
+    "rotation_history": "Historia rotacji",
+    "rotation_stale": "Dane rotacji mogą być nieaktualne",
+    "rotation_week": "Rotacja tygodniowa",
+    "school": "Szkoła magii",
+    "search": "Szukaj kart",
+    "site_title": "Might & Magic Fates — Biblioteka kart",
+    "skills": "Umiejętności bohatera",
+    "sort": "Sortuj",
+    "sort_attack": "Atak",
+    "sort_cost": "Koszt",
+    "sort_health": "Zdrowie",
+    "sort_name": "Nazwa",
+    "sort_rarity": "Rzadkość",
+    "sort_release": "Wydanie",
+    "subtype": "Podtyp",
+    "timeline": "Oś czasu",
+    "token": "Token",
+    "type": "Typ",
+    "unreleased_arrived": "Pojawiły się w danych, jeszcze niedostępne",
+    "week": "Tydzień"
   },
   "subtypes": {
     "unit_angel": "Anioł",
@@ -102,86 +177,11 @@
     "unit_vampire": "Wampir",
     "unit_wizard": "Czarodziej"
   },
-  "keywords": {
-    "attack_twice_keyword": {
-      "name": "Podwójny atak",
-      "desc": "Może atakować dwa razy."
-    },
-    "battle_cry_keyword": {
-      "name": "Rozmieszczenie",
-      "desc": "Po zagraniu aktywujesz następujący efekt."
-    },
-    "cleave_keyword": {
-      "name": "Rozpłatanie",
-      "desc": "Ataki zadają obrażenia również sąsiadującym bytom."
-    },
-    "death_rattle_keyword": {
-      "name": "Śmierć",
-      "desc": "Gdy ten byt umrze, wywołujesz następujący efekt."
-    },
-    "extra_attack_keyword": {
-      "name": "Podwójny atak",
-      "desc": "Może atakować dwa razy."
-    },
-    "fly_keyword": {
-      "name": "Lot",
-      "desc": "Brak możliwości zaatakowania przez postacie bez umiejętności Lot lub Atak z dystansu."
-    },
-    "holy_shield_keyword": {
-      "name": "Święta Tarcza",
-      "desc": "Pochłania następne zadane obrażenia."
-    },
-    "immune_to_retaliation_keyword": {
-      "name": "Odporność na kontratak",
-      "desc": "Kiedy ta postać atakuje, cel nie może odpowiedzieć kontratakiem."
-    },
-    "lifeleech_keyword": {
-      "name": "Wysysanie życia",
-      "desc": "Przywraca zdrowie równe zadanym obrażeniom."
-    },
-    "onkill_keyword": {
-      "name": "Uśmierć",
-      "desc": "Aktywuje się, gdy ta postać zniszczy istotę."
-    },
-    "ranged_keyword": {
-      "name": "Atak z dystansu",
-      "desc": "Może atakować bez narażania się na kontratak. Może atakować postacie z umiejętnością Lot."
-    },
-    "resurrection_keyword": {
-      "name": "Resurrection",
-      "desc": ""
-    },
-    "spell_immune_keyword": {
-      "name": "Odporność na zaklęcia",
-      "desc": "Odporność na wszystkie efekty zaklęć i obrażenia niezależnie od tego, czy podchodzą od sojuszników czy wrogów."
-    },
-    "stealth_keyword": {
-      "name": "Ukrycie",
-      "desc": "Tej jednostki nie można zaatakować za pomocą czarów i efektów.\nEfekt jest usuwany, gdy jednostka zaatakuje lub odniesie obrażenia, lub gdy tura się zakończy."
-    },
-    "stun_touch_keyword": {
-      "name": "Ogłuszenie",
-      "desc": "Do końca rundy ogłuszone postacie nie mogą atakować, kontratakować ani zostać aktywowane."
-    },
-    "taunt_keyword": {
-      "name": "Obrońca",
-      "desc": "Postacie przeciwnika muszą najpierw atakować postacie z Obrońcą."
-    }
-  },
-  "editions": {
-    "card_edition_set_01_origin": "Pochodzenie",
-    "card_edition_set_base": "Base",
-    "card_edition_set_inprogress": "Niewydana"
-  },
-  "states": {
-    "": "",
-    "FirstRelease": "Premiera",
-    "LimitedSupply": "Limitowana",
-    "Removed": "Wycofana",
-    "UpcomingSet": "Niewydana",
-    "Token": "Token",
-    "FTUE": "Niewydana",
-    "NonPack": "Niewydana"
-  },
-  "language": "polish"
+  "types": {
+    "artifact": "Artefakt",
+    "building": "Budynek",
+    "hero": "Bohater",
+    "spell": "Zaklęcie",
+    "unit": "Istota"
+  }
 }

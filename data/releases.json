@@ -1,252 +1,56 @@
 [
   {
-    "version": "8.0.1567",
-    "build": "build_26815986_2026_11_24",
-    "date": "2026-11-24",
-    "rotation_week": "2026-11-24",
+    "added": [],
     "availability_known": true,
-    "initial": true,
-    "version_known": true,
+    "build": "build_26815986_2026_11_24",
     "card_count": 470,
     "change_count": 0,
     "changes": [],
-    "added": [],
+    "date": "2026-11-24",
+    "initial": true,
+    "removed": [],
+    "rotation_week": "2026-11-24",
     "unreleased_added": [],
-    "removed": []
+    "version": "8.0.1567",
+    "version_known": true
   },
   {
-    "version": "8.1.1582",
-    "build": "build_26951917_2026_11_27",
-    "date": "2026-11-27",
-    "rotation_week": "2026-11-24",
+    "added": [],
     "availability_known": true,
-    "initial": false,
-    "version_known": true,
+    "build": "build_26951917_2026_11_27",
     "card_count": 470,
     "change_count": 1,
     "changes": [
       {
-        "name_key": "card.unit.sargon.name",
         "fields": [
           {
             "field": "desc",
-            "old": "Double attack.\nAfter attacking, gain Holy shield and Fly this round.",
-            "new": "Double attack.\nImmune to Retaliation.\nAfter attacking, gain Fly this round."
+            "new": "Double attack.\nImmune to Retaliation.\nAfter attacking, gain Fly this round.",
+            "old": "Double attack.\nAfter attacking, gain Holy shield and Fly this round."
           },
           {
             "field": "keywords",
-            "old": [
-              "attack_twice_keyword"
-            ],
             "new": [
               "attack_twice_keyword",
               "immune_to_retaliation_keyword"
+            ],
+            "old": [
+              "attack_twice_keyword"
             ]
           }
-        ]
+        ],
+        "name_key": "card.unit.sargon.name"
       }
     ],
-    "added": [],
+    "date": "2026-11-27",
+    "initial": false,
+    "removed": [],
+    "rotation_week": "2026-11-24",
     "unreleased_added": [],
-    "removed": []
+    "version": "8.1.1582",
+    "version_known": true
   },
   {
-    "version": "8.2.1591",
-    "build": "build_27039623_2026_12_01",
-    "date": "2026-12-01",
-    "rotation_week": "2026-11-30",
-    "availability_known": true,
-    "initial": false,
-    "version_known": true,
-    "card_count": 477,
-    "change_count": 16,
-    "changes": [
-      {
-        "name_key": "card.spell.earth.deep_roots.name",
-        "fields": [
-          {
-            "field": "cost",
-            "old": 6,
-            "new": 7
-          }
-        ]
-      },
-      {
-        "name_key": "card.spell.prime.arcane_armor.name",
-        "fields": [
-          {
-            "field": "desc",
-            "old": "Give Immune to Spells to target character until end of round.",
-            "new": "Give Immune to Spells to target character this round.\nDraw 1 card."
-          }
-        ]
-      },
-      {
-        "name_key": "card.unit.ancestral_champion.name",
-        "fields": [
-          {
-            "field": "attack",
-            "old": 4,
-            "new": 3
-          }
-        ]
-      },
-      {
-        "name_key": "card.unit.breeder_matron.name",
-        "fields": [
-          {
-            "field": "attack",
-            "old": 3,
-            "new": 1
-          },
-          {
-            "field": "health",
-            "old": 3,
-            "new": 5
-          }
-        ]
-      },
-      {
-        "name_key": "card.unit.druid_tamer.name",
-        "fields": [
-          {
-            "field": "health",
-            "old": 3,
-            "new": 5
-          }
-        ]
-      },
-      {
-        "name_key": "card.unit.dryad.name",
-        "fields": [
-          {
-            "field": "desc",
-            "old": "Deploy: Restore 3 Health to Adjacent Elemental creatures.",
-            "new": "Deploy: Give +2 Health to adjacent Elemental creatures."
-          }
-        ]
-      },
-      {
-        "name_key": "card.unit.forest_wyvern.name",
-        "fields": [
-          {
-            "field": "attack",
-            "old": 5,
-            "new": 6
-          },
-          {
-            "field": "health",
-            "old": 5,
-            "new": 6
-          }
-        ]
-      },
-      {
-        "name_key": "card.unit.hellfire_imp.name",
-        "fields": [
-          {
-            "field": "cost",
-            "old": 2,
-            "new": 1
-          },
-          {
-            "field": "payday",
-            "old": 2,
-            "new": 1
-          }
-        ]
-      },
-      {
-        "name_key": "card.unit.matewa_voice_of_thunder.name",
-        "fields": [
-          {
-            "field": "attack",
-            "old": 3,
-            "new": 2
-          }
-        ]
-      },
-      {
-        "name_key": "card.unit.phoenix.name",
-        "fields": [
-          {
-            "field": "health",
-            "old": 4,
-            "new": 6
-          }
-        ]
-      },
-      {
-        "name_key": "card.unit.sargon.name",
-        "fields": [
-          {
-            "field": "desc",
-            "old": "Double attack.\nImmune to Retaliation.\nAfter attacking, gain Fly this round.",
-            "new": "Double attack\nImmune to Retaliation\nAfter attacking, gain Fly this round."
-          }
-        ]
-      },
-      {
-        "name_key": "card.unit.sentinel_of_the_ages.name",
-        "fields": [
-          {
-            "field": "health",
-            "old": 9,
-            "new": 8
-          }
-        ]
-      },
-      {
-        "name_key": "card.unit.sylrael.name",
-        "fields": [
-          {
-            "field": "attack",
-            "old": 5,
-            "new": 3
-          },
-          {
-            "field": "health",
-            "old": 6,
-            "new": 7
-          }
-        ]
-      },
-      {
-        "name_key": "card.unit.tainted_orc.name",
-        "fields": [
-          {
-            "field": "health",
-            "old": 7,
-            "new": 6
-          }
-        ]
-      },
-      {
-        "name_key": "card.unit.titan.name",
-        "fields": [
-          {
-            "field": "cost",
-            "old": 6,
-            "new": 5
-          },
-          {
-            "field": "attack",
-            "old": 5,
-            "new": 4
-          }
-        ]
-      },
-      {
-        "name_key": "card.unit.warbound_cyclops.name",
-        "fields": [
-          {
-            "field": "attack",
-            "old": 4,
-            "new": 3
-          }
-        ]
-      }
-    ],
     "added": [
       "card.building.chamber_of_dementia.name",
       "card.spell.earth.contagion.name",
@@ -256,7 +60,203 @@
       "card.unit.pao_scout.name",
       "card.unit.pao_veteran.name"
     ],
+    "availability_known": true,
+    "build": "build_27039623_2026_12_01",
+    "card_count": 477,
+    "change_count": 16,
+    "changes": [
+      {
+        "fields": [
+          {
+            "field": "cost",
+            "new": 7,
+            "old": 6
+          }
+        ],
+        "name_key": "card.spell.earth.deep_roots.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Give Immune to Spells to target character this round.\nDraw 1 card.",
+            "old": "Give Immune to Spells to target character until end of round."
+          }
+        ],
+        "name_key": "card.spell.prime.arcane_armor.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "attack",
+            "new": 3,
+            "old": 4
+          }
+        ],
+        "name_key": "card.unit.ancestral_champion.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "attack",
+            "new": 1,
+            "old": 3
+          },
+          {
+            "field": "health",
+            "new": 5,
+            "old": 3
+          }
+        ],
+        "name_key": "card.unit.breeder_matron.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "health",
+            "new": 5,
+            "old": 3
+          }
+        ],
+        "name_key": "card.unit.druid_tamer.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Deploy: Give +2 Health to adjacent Elemental creatures.",
+            "old": "Deploy: Restore 3 Health to Adjacent Elemental creatures."
+          }
+        ],
+        "name_key": "card.unit.dryad.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "attack",
+            "new": 6,
+            "old": 5
+          },
+          {
+            "field": "health",
+            "new": 6,
+            "old": 5
+          }
+        ],
+        "name_key": "card.unit.forest_wyvern.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "cost",
+            "new": 1,
+            "old": 2
+          },
+          {
+            "field": "payday",
+            "new": 1,
+            "old": 2
+          }
+        ],
+        "name_key": "card.unit.hellfire_imp.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "attack",
+            "new": 2,
+            "old": 3
+          }
+        ],
+        "name_key": "card.unit.matewa_voice_of_thunder.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "health",
+            "new": 6,
+            "old": 4
+          }
+        ],
+        "name_key": "card.unit.phoenix.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Double attack\nImmune to Retaliation\nAfter attacking, gain Fly this round.",
+            "old": "Double attack.\nImmune to Retaliation.\nAfter attacking, gain Fly this round."
+          }
+        ],
+        "name_key": "card.unit.sargon.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "health",
+            "new": 8,
+            "old": 9
+          }
+        ],
+        "name_key": "card.unit.sentinel_of_the_ages.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "attack",
+            "new": 3,
+            "old": 5
+          },
+          {
+            "field": "health",
+            "new": 7,
+            "old": 6
+          }
+        ],
+        "name_key": "card.unit.sylrael.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "health",
+            "new": 6,
+            "old": 7
+          }
+        ],
+        "name_key": "card.unit.tainted_orc.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "cost",
+            "new": 5,
+            "old": 6
+          },
+          {
+            "field": "attack",
+            "new": 4,
+            "old": 5
+          }
+        ],
+        "name_key": "card.unit.titan.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "attack",
+            "new": 3,
+            "old": 4
+          }
+        ],
+        "name_key": "card.unit.warbound_cyclops.name"
+      }
+    ],
+    "date": "2026-12-01",
+    "initial": false,
+    "removed": [],
+    "rotation_week": "2026-11-30",
     "unreleased_added": [],
-    "removed": []
+    "version": "8.2.1591",
+    "version_known": true
   }
 ]

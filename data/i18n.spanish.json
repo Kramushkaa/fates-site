@@ -1,65 +1,8 @@
 {
-  "strings": {
-    "site_title": "Might & Magic Fates — Biblioteca de cartas",
-    "catalog": "Catálogo",
-    "timeline": "Cronología",
-    "search": "Buscar cartas",
-    "reset": "Restablecer",
-    "filters": "Filtros",
-    "type": "Tipo",
-    "faction": "Facción",
-    "school": "Escuela de magia",
-    "payday": "Producción de oro",
-    "page": "Página",
-    "cards": "Cartas",
-    "changes": "Cambios",
-    "durability": "Durabilidad",
-    "description": "Descripción",
-    "initial_release": "Versión inicial",
-    "rotation_stale": "Los datos de rotación pueden estar desactualizados",
-    "sort": "Ordenar",
-    "language": "Idioma",
-    "sort_name": "Nombre",
-    "sort_cost": "Coste",
-    "sort_attack": "Ataque",
-    "sort_health": "Salud",
-    "sort_rarity": "Rareza",
-    "sort_release": "Versión",
-    "subtype": "Subtipo",
-    "keywords": "Palabras clave",
-    "release": "Versión",
-    "week": "Semana",
-    "period": "Versión / semana",
-    "in_rotation": "En rotación",
-    "rotated_out": "Retirada",
-    "not_released": "No publicada",
-    "featured": "Destacada",
-    "first_release": "Primer lanzamiento",
-    "limited": "Limitada",
-    "download_png": "Descargar PNG",
-    "related": "Cartas relacionadas",
-    "skills": "Habilidades del héroe",
-    "lore": "Trasfondo",
-    "balance_changes": "Cambios de balance",
-    "rotation_history": "Historial de rotación",
-    "no_cards": "No se encontraron cartas",
-    "token": "Ficha",
-    "arrived": "Llegaron",
-    "left": "Salieron",
-    "restored": "Restauradas",
-    "game_update": "Actualización del juego",
-    "rotation_week": "Rotación semanal",
-    "unreleased_arrived": "Aparecieron en los datos, aún no disponibles",
-    "observed": "Observado",
-    "all": "Todas",
-    "edition": "Edición"
-  },
-  "types": {
-    "artifact": "Artefacto",
-    "building": "Edificio",
-    "hero": "Héroe",
-    "spell": "Hechizo",
-    "unit": "Criatura"
+  "editions": {
+    "card_edition_set_01_origin": "Origen",
+    "card_edition_set_base": "Base",
+    "card_edition_set_inprogress": "No publicada"
   },
   "factions": {
     "faction_academy": "Academia",
@@ -69,6 +12,79 @@
     "faction_neutral": "Neutral",
     "faction_stronghold": "Baluarte",
     "faction_sylvan": "Foresta"
+  },
+  "keywords": {
+    "attack_twice_keyword": {
+      "desc": "Puede atacar dos veces.",
+      "name": "Ataque doble"
+    },
+    "battle_cry_keyword": {
+      "desc": "Activa el siguiente efecto al jugarla.",
+      "name": "Despliegue"
+    },
+    "cleave_keyword": {
+      "desc": "Los ataques también dañan a las entidades cercanas.",
+      "name": "Ensartar"
+    },
+    "death_rattle_keyword": {
+      "desc": "Activa el siguiente efecto cuando esta entidad muere.",
+      "name": "Muerte"
+    },
+    "extra_attack_keyword": {
+      "desc": "Puede atacar dos veces.",
+      "name": "Ataque doble"
+    },
+    "fly_keyword": {
+      "desc": "Los personajes sin Vuelo o largo alcance no pueden atacarlo.",
+      "name": "Vuelo"
+    },
+    "holy_shield_keyword": {
+      "desc": "Absorbe la siguiente cantidad de daño.",
+      "name": "Escudo Sagrado"
+    },
+    "immune_to_retaliation_keyword": {
+      "desc": "Cuando este personaje ataca, el objetivo no puede contraatacar.",
+      "name": "Inmune a represalias"
+    },
+    "lifeleech_keyword": {
+      "desc": "Restaura una cantidad de salud equivalente al daño infligido.",
+      "name": "Robavidas"
+    },
+    "onkill_keyword": {
+      "desc": "Se activa cuando este personaje destruye una criatura.",
+      "name": "Asesinato"
+    },
+    "ranged_keyword": {
+      "desc": "Puede atacar sin sufrir represalias y también atacar a personajes con Vuelo.",
+      "name": "Largo alcance"
+    },
+    "resurrection_keyword": {
+      "desc": "",
+      "name": "Resurrection"
+    },
+    "spell_immune_keyword": {
+      "desc": "Es inmune a todos los efectos y daños de los hechizos, ya sean de aliados o enemigos.",
+      "name": "Inmunidad a hechizos"
+    },
+    "stealth_keyword": {
+      "desc": "Vuelve a la unidad invulnerable a los hechizos y efectos, y no la pueden atacar.\nSe elimina cuando la unidad ataca o recibe daño, o cuando finaliza el turno.",
+      "name": "Sigilo"
+    },
+    "stun_touch_keyword": {
+      "desc": "Los personajes aturdidos no pueden atacar, contraatacar ni ser activados hasta el final de la ronda.",
+      "name": "Aturdimiento"
+    },
+    "taunt_keyword": {
+      "desc": "Los oponentes deben atacar primero a los personajes con Protector.",
+      "name": "Protector"
+    }
+  },
+  "language": "spanish",
+  "rarities": {
+    "Common": "Común",
+    "Epic": "Épica",
+    "Legendary": "Legendaria",
+    "Rare": "Excepcional"
   },
   "schools": {
     "air": "Aire",
@@ -80,11 +96,70 @@
     "primal": "Primordial",
     "water": "Water"
   },
-  "rarities": {
-    "Common": "Común",
-    "Rare": "Excepcional",
-    "Epic": "Épica",
-    "Legendary": "Legendaria"
+  "states": {
+    "": "",
+    "FTUE": "No publicada",
+    "FirstRelease": "Primer lanzamiento",
+    "LimitedSupply": "Limitada",
+    "NonPack": "No publicada",
+    "Removed": "Retirada",
+    "Token": "Ficha",
+    "UpcomingSet": "No publicada"
+  },
+  "strings": {
+    "all": "Todas",
+    "arrived": "Llegaron",
+    "balance_changes": "Cambios de balance",
+    "cards": "Cartas",
+    "catalog": "Catálogo",
+    "changes": "Cambios",
+    "description": "Descripción",
+    "download_png": "Descargar PNG",
+    "durability": "Durabilidad",
+    "edition": "Edición",
+    "faction": "Facción",
+    "featured": "Destacada",
+    "filters": "Filtros",
+    "first_release": "Primer lanzamiento",
+    "game_update": "Actualización del juego",
+    "in_rotation": "En rotación",
+    "initial_release": "Versión inicial",
+    "keywords": "Palabras clave",
+    "language": "Idioma",
+    "left": "Salieron",
+    "limited": "Limitada",
+    "lore": "Trasfondo",
+    "no_cards": "No se encontraron cartas",
+    "not_released": "No publicada",
+    "observed": "Observado",
+    "page": "Página",
+    "payday": "Producción de oro",
+    "period": "Versión / semana",
+    "related": "Cartas relacionadas",
+    "release": "Versión",
+    "reset": "Restablecer",
+    "restored": "Restauradas",
+    "rotated_out": "Retirada",
+    "rotation_history": "Historial de rotación",
+    "rotation_stale": "Los datos de rotación pueden estar desactualizados",
+    "rotation_week": "Rotación semanal",
+    "school": "Escuela de magia",
+    "search": "Buscar cartas",
+    "site_title": "Might & Magic Fates — Biblioteca de cartas",
+    "skills": "Habilidades del héroe",
+    "sort": "Ordenar",
+    "sort_attack": "Ataque",
+    "sort_cost": "Coste",
+    "sort_health": "Salud",
+    "sort_name": "Nombre",
+    "sort_rarity": "Rareza",
+    "sort_release": "Versión",
+    "subtype": "Subtipo",
+    "timeline": "Cronología",
+    "token": "Ficha",
+    "type": "Tipo",
+    "unreleased_arrived": "Aparecieron en los datos, aún no disponibles",
+    "week": "Semana"
   },
   "subtypes": {
     "unit_angel": "Ángel",
@@ -102,86 +177,11 @@
     "unit_vampire": "Vampiro",
     "unit_wizard": "Mago"
   },
-  "keywords": {
-    "attack_twice_keyword": {
-      "name": "Ataque doble",
-      "desc": "Puede atacar dos veces."
-    },
-    "battle_cry_keyword": {
-      "name": "Despliegue",
-      "desc": "Activa el siguiente efecto al jugarla."
-    },
-    "cleave_keyword": {
-      "name": "Ensartar",
-      "desc": "Los ataques también dañan a las entidades cercanas."
-    },
-    "death_rattle_keyword": {
-      "name": "Muerte",
-      "desc": "Activa el siguiente efecto cuando esta entidad muere."
-    },
-    "extra_attack_keyword": {
-      "name": "Ataque doble",
-      "desc": "Puede atacar dos veces."
-    },
-    "fly_keyword": {
-      "name": "Vuelo",
-      "desc": "Los personajes sin Vuelo o largo alcance no pueden atacarlo."
-    },
-    "holy_shield_keyword": {
-      "name": "Escudo Sagrado",
-      "desc": "Absorbe la siguiente cantidad de daño."
-    },
-    "immune_to_retaliation_keyword": {
-      "name": "Inmune a represalias",
-      "desc": "Cuando este personaje ataca, el objetivo no puede contraatacar."
-    },
-    "lifeleech_keyword": {
-      "name": "Robavidas",
-      "desc": "Restaura una cantidad de salud equivalente al daño infligido."
-    },
-    "onkill_keyword": {
-      "name": "Asesinato",
-      "desc": "Se activa cuando este personaje destruye una criatura."
-    },
-    "ranged_keyword": {
-      "name": "Largo alcance",
-      "desc": "Puede atacar sin sufrir represalias y también atacar a personajes con Vuelo."
-    },
-    "resurrection_keyword": {
-      "name": "Resurrection",
-      "desc": ""
-    },
-    "spell_immune_keyword": {
-      "name": "Inmunidad a hechizos",
-      "desc": "Es inmune a todos los efectos y daños de los hechizos, ya sean de aliados o enemigos."
-    },
-    "stealth_keyword": {
-      "name": "Sigilo",
-      "desc": "Vuelve a la unidad invulnerable a los hechizos y efectos, y no la pueden atacar.\nSe elimina cuando la unidad ataca o recibe daño, o cuando finaliza el turno."
-    },
-    "stun_touch_keyword": {
-      "name": "Aturdimiento",
-      "desc": "Los personajes aturdidos no pueden atacar, contraatacar ni ser activados hasta el final de la ronda."
-    },
-    "taunt_keyword": {
-      "name": "Protector",
-      "desc": "Los oponentes deben atacar primero a los personajes con Protector."
-    }
-  },
-  "editions": {
-    "card_edition_set_01_origin": "Origen",
-    "card_edition_set_base": "Base",
-    "card_edition_set_inprogress": "No publicada"
-  },
-  "states": {
-    "": "",
-    "FirstRelease": "Primer lanzamiento",
-    "LimitedSupply": "Limitada",
-    "Removed": "Retirada",
-    "UpcomingSet": "No publicada",
-    "Token": "Ficha",
-    "FTUE": "No publicada",
-    "NonPack": "No publicada"
-  },
-  "language": "spanish"
+  "types": {
+    "artifact": "Artefacto",
+    "building": "Edificio",
+    "hero": "Héroe",
+    "spell": "Hechizo",
+    "unit": "Criatura"
+  }
 }

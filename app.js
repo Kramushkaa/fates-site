@@ -198,18 +198,6 @@
     });
   }
 
-  // Release assets are cross-origin, so the `download` attribute is ignored
-  // by browsers: fetch the bytes and hand out an object URL instead.
-  async function fetchHdBlob(url) {
-    try {
-      const response = await fetch(url, { mode: "cors" });
-      if (!response.ok) return null;
-      return await response.blob();
-    } catch {
-      return null;
-    }
-  }
-
   // The original artwork lives in a GitHub Release (outside the site repo)
   // so the published site stays small.  Without hd_base_url the files are
   // still served from the site itself.
@@ -737,28 +725,20 @@
       download.disabled = true;
       try {
         // Download the original full-resolution artwork, not the rendered
-        // card. The file may be served from a GitHub Release (cross-origin),
-        // so we fetch it as a blob and hand out an object URL instead of
-        // relying on the `download` attribute.  Fall back to the canvas
-        // render only when the card has no illustration at all.
+        // card.  Release assets are cross-origin, so `download` cannot rename
+        // them; GitHub answers them with `Content-Disposition: attachment`,
+        // which makes the browser save the file anyway.  Fall back to the
+        // canvas render only when the card has no illustration at all.
         const url = hdUrl(card);
         if (url) {
-          const blob = await fetchHdBlob(url);
           const link = document.createElement("a");
-          if (blob) {
-            link.href = URL.createObjectURL(blob);
-          } else {
-            // CORS or network failure: open the release URL so the browser
-            // can show / save the original.
-            link.href = url;
-            link.target = "_blank";
-          }
+          link.href = url;
           link.download = `${card.slug}.png`;
+          if (/^https?:/i.test(url)) link.target = "_blank";
           link.rel = "noopener";
           document.body.appendChild(link);
           link.click();
           link.remove();
-          if (blob) setTimeout(() => URL.revokeObjectURL(link.href), 5000);
           return;
         }
         const offscreen = document.createElement("canvas");

@@ -1,65 +1,8 @@
 {
-  "strings": {
-    "site_title": "Might & Magic Fates — คลังการ์ด",
-    "catalog": "แคตตาล็อก",
-    "timeline": "ไทม์ไลน์",
-    "search": "ค้นหาการ์ด",
-    "reset": "รีเซ็ต",
-    "filters": "ตัวกรอง",
-    "type": "ประเภท",
-    "faction": "ฝ่าย",
-    "school": "โรงเรียนเวทมนตร์",
-    "payday": "การผลิตทอง",
-    "page": "หน้า",
-    "cards": "การ์ด",
-    "changes": "การเปลี่ยนแปลง",
-    "durability": "ความทนทาน",
-    "description": "คำอธิบาย",
-    "initial_release": "รีลีสเริ่มต้น",
-    "rotation_stale": "ข้อมูลโรเทชันอาจล้าสมัย",
-    "sort": "เรียงลำดับ",
-    "language": "ภาษา",
-    "sort_name": "ชื่อ",
-    "sort_cost": "ค่าใช้จ่าย",
-    "sort_attack": "โจมตี",
-    "sort_health": "พลังชีวิต",
-    "sort_rarity": "ความหายาก",
-    "sort_release": "รีลีส",
-    "subtype": "ประเภทย่อย",
-    "keywords": "คีย์เวิร์ด",
-    "release": "รีลีส",
-    "week": "สัปดาห์",
-    "period": "รีลีส / สัปดาห์",
-    "in_rotation": "อยู่ในโรเทชัน",
-    "rotated_out": "ถูกนำออก",
-    "not_released": "ยังไม่ออก",
-    "featured": "แนะนำ",
-    "first_release": "เปิดตัวครั้งแรก",
-    "limited": "จำกัด",
-    "download_png": "ดาวน์โหลด PNG",
-    "related": "การ์ดที่เกี่ยวข้อง",
-    "skills": "สกิลฮีโร่",
-    "lore": "เนื้อเรื่อง",
-    "balance_changes": "การปรับสมดุล",
-    "rotation_history": "ประวัติโรเทชัน",
-    "no_cards": "ไม่พบการ์ด",
-    "token": "โทเคน",
-    "arrived": "เข้ามา",
-    "left": "ออกไป",
-    "restored": "กลับมา",
-    "game_update": "อัปเดตเกม",
-    "rotation_week": "โรเทชันรายสัปดาห์",
-    "unreleased_arrived": "ปรากฏในข้อมูล ยังไม่สามารถรับได้",
-    "observed": "ตรวจพบ",
-    "all": "ทั้งหมด",
-    "edition": "ฉบับ"
-  },
-  "types": {
-    "artifact": "สิ่งประดิษฐ์",
-    "building": "สิ่งปลูกสร้าง",
-    "hero": "ฮีโร่",
-    "spell": "คาถา",
-    "unit": "สิ่งมีชีวิต"
+  "editions": {
+    "card_edition_set_01_origin": "ต้นกำเนิด",
+    "card_edition_set_base": "Base",
+    "card_edition_set_inprogress": "ยังไม่ออก"
   },
   "factions": {
     "faction_academy": "สถาบัน",
@@ -69,6 +12,79 @@
     "faction_neutral": "เป็นกลาง",
     "faction_stronghold": "ป้อมปราการ",
     "faction_sylvan": "ซิลแวน"
+  },
+  "keywords": {
+    "attack_twice_keyword": {
+      "desc": "สามารถโจมตีได้ 2 ครั้ง",
+      "name": "โจมตีสองครั้ง"
+    },
+    "battle_cry_keyword": {
+      "desc": "ทำให้เกิดเอฟเฟกต์ต่อไปนี้เมื่อเล่น",
+      "name": "วางพล"
+    },
+    "cleave_keyword": {
+      "desc": "การโจมตีสร้างความเสียหายให้หน่วยที่อยู่ติดกันด้วย",
+      "name": "ฟันกระจาย"
+    },
+    "death_rattle_keyword": {
+      "desc": "ทำให้เกิดเอฟเฟกต์ต่อไปนี้เมื่อหน่วยนี้ตาย",
+      "name": "ความตาย"
+    },
+    "extra_attack_keyword": {
+      "desc": "สามารถโจมตีได้ 2 ครั้ง",
+      "name": "โจมตีสองครั้ง"
+    },
+    "fly_keyword": {
+      "desc": "ตัวละครที่ไม่มีบินหรือระยะไกลไม่สามารถโจมตีได้",
+      "name": "บิน"
+    },
+    "holy_shield_keyword": {
+      "desc": "ดูดซับความเสียหายที่เกิดขึ้นในครั้งต่อไป",
+      "name": "โล่ศักดิ์สิทธิ์"
+    },
+    "immune_to_retaliation_keyword": {
+      "desc": "เมื่อตัวละครนี้โจมตี เป้าหมายจะตอบโต้ไม่ได้",
+      "name": "ต้านทานการตอบโต้"
+    },
+    "lifeleech_keyword": {
+      "desc": "ฟื้นฟูพลังชีวิตเท่ากับความเสียหายที่เกิดขึ้น",
+      "name": "ดูดชีวิต"
+    },
+    "onkill_keyword": {
+      "desc": "เงื่อนไขการทำงานคือตัวละครนี้ทำลายสิ่งมีชีวิต",
+      "name": "สังหาร"
+    },
+    "ranged_keyword": {
+      "desc": "สามารถโจมตีโดยไม่โดนตอบโต้ โจมตีตัวละครที่มีบินได้",
+      "name": "โจมตีระยะไกล"
+    },
+    "resurrection_keyword": {
+      "desc": "",
+      "name": "Resurrection"
+    },
+    "spell_immune_keyword": {
+      "desc": "ต้านทานคาถาและความเสียหายใดๆ ไม่ว่าจะร่ายโดยฝ่ายเดียวกันหรือศัตรูก็ตาม",
+      "name": "ต้านทานคาถา"
+    },
+    "stealth_keyword": {
+      "desc": "ไม่สามารถตกเป็นเป้าหมายของเวทมนตร์หรือเอฟเฟกต์ใดๆ ได้\nจะหมดไปเมื่อยูนิตโจมตีหรือได้รับความเสียหาย หรือเมื่อสิ้นสุดเทิร์น",
+      "name": "เร้นกาย"
+    },
+    "stun_touch_keyword": {
+      "desc": "ตัวละครที่ถูกทำให้สตันจะไม่สามารถโจมตี ตอบโต้ หรือเปิดใช้งานได้จนกว่าจะจบรอบ",
+      "name": "สตัน"
+    },
+    "taunt_keyword": {
+      "desc": "ตัวละครฝ่ายตรงข้ามจะต้องโจมตีตัวละครที่มีผู้พิทักษ์ก่อน",
+      "name": "ผู้พิทักษ์"
+    }
+  },
+  "language": "thai",
+  "rarities": {
+    "Common": "ทั่วไป",
+    "Epic": "อลังการ",
+    "Legendary": "ตำนาน",
+    "Rare": "หายาก"
   },
   "schools": {
     "air": "อากาศ",
@@ -80,11 +96,70 @@
     "primal": "ไพรม์",
     "water": "Water"
   },
-  "rarities": {
-    "Common": "ทั่วไป",
-    "Rare": "หายาก",
-    "Epic": "อลังการ",
-    "Legendary": "ตำนาน"
+  "states": {
+    "": "",
+    "FTUE": "ยังไม่ออก",
+    "FirstRelease": "เปิดตัวครั้งแรก",
+    "LimitedSupply": "จำกัด",
+    "NonPack": "ยังไม่ออก",
+    "Removed": "ถูกนำออก",
+    "Token": "โทเคน",
+    "UpcomingSet": "ยังไม่ออก"
+  },
+  "strings": {
+    "all": "ทั้งหมด",
+    "arrived": "เข้ามา",
+    "balance_changes": "การปรับสมดุล",
+    "cards": "การ์ด",
+    "catalog": "แคตตาล็อก",
+    "changes": "การเปลี่ยนแปลง",
+    "description": "คำอธิบาย",
+    "download_png": "ดาวน์โหลด PNG",
+    "durability": "ความทนทาน",
+    "edition": "ฉบับ",
+    "faction": "ฝ่าย",
+    "featured": "แนะนำ",
+    "filters": "ตัวกรอง",
+    "first_release": "เปิดตัวครั้งแรก",
+    "game_update": "อัปเดตเกม",
+    "in_rotation": "อยู่ในโรเทชัน",
+    "initial_release": "รีลีสเริ่มต้น",
+    "keywords": "คีย์เวิร์ด",
+    "language": "ภาษา",
+    "left": "ออกไป",
+    "limited": "จำกัด",
+    "lore": "เนื้อเรื่อง",
+    "no_cards": "ไม่พบการ์ด",
+    "not_released": "ยังไม่ออก",
+    "observed": "ตรวจพบ",
+    "page": "หน้า",
+    "payday": "การผลิตทอง",
+    "period": "รีลีส / สัปดาห์",
+    "related": "การ์ดที่เกี่ยวข้อง",
+    "release": "รีลีส",
+    "reset": "รีเซ็ต",
+    "restored": "กลับมา",
+    "rotated_out": "ถูกนำออก",
+    "rotation_history": "ประวัติโรเทชัน",
+    "rotation_stale": "ข้อมูลโรเทชันอาจล้าสมัย",
+    "rotation_week": "โรเทชันรายสัปดาห์",
+    "school": "โรงเรียนเวทมนตร์",
+    "search": "ค้นหาการ์ด",
+    "site_title": "Might & Magic Fates — คลังการ์ด",
+    "skills": "สกิลฮีโร่",
+    "sort": "เรียงลำดับ",
+    "sort_attack": "โจมตี",
+    "sort_cost": "ค่าใช้จ่าย",
+    "sort_health": "พลังชีวิต",
+    "sort_name": "ชื่อ",
+    "sort_rarity": "ความหายาก",
+    "sort_release": "รีลีส",
+    "subtype": "ประเภทย่อย",
+    "timeline": "ไทม์ไลน์",
+    "token": "โทเคน",
+    "type": "ประเภท",
+    "unreleased_arrived": "ปรากฏในข้อมูล ยังไม่สามารถรับได้",
+    "week": "สัปดาห์"
   },
   "subtypes": {
     "unit_angel": "เทวทูต",
@@ -102,86 +177,11 @@
     "unit_vampire": "แวมไพร์",
     "unit_wizard": "พ่อมด"
   },
-  "keywords": {
-    "attack_twice_keyword": {
-      "name": "โจมตีสองครั้ง",
-      "desc": "สามารถโจมตีได้ 2 ครั้ง"
-    },
-    "battle_cry_keyword": {
-      "name": "วางพล",
-      "desc": "ทำให้เกิดเอฟเฟกต์ต่อไปนี้เมื่อเล่น"
-    },
-    "cleave_keyword": {
-      "name": "ฟันกระจาย",
-      "desc": "การโจมตีสร้างความเสียหายให้หน่วยที่อยู่ติดกันด้วย"
-    },
-    "death_rattle_keyword": {
-      "name": "ความตาย",
-      "desc": "ทำให้เกิดเอฟเฟกต์ต่อไปนี้เมื่อหน่วยนี้ตาย"
-    },
-    "extra_attack_keyword": {
-      "name": "โจมตีสองครั้ง",
-      "desc": "สามารถโจมตีได้ 2 ครั้ง"
-    },
-    "fly_keyword": {
-      "name": "บิน",
-      "desc": "ตัวละครที่ไม่มีบินหรือระยะไกลไม่สามารถโจมตีได้"
-    },
-    "holy_shield_keyword": {
-      "name": "โล่ศักดิ์สิทธิ์",
-      "desc": "ดูดซับความเสียหายที่เกิดขึ้นในครั้งต่อไป"
-    },
-    "immune_to_retaliation_keyword": {
-      "name": "ต้านทานการตอบโต้",
-      "desc": "เมื่อตัวละครนี้โจมตี เป้าหมายจะตอบโต้ไม่ได้"
-    },
-    "lifeleech_keyword": {
-      "name": "ดูดชีวิต",
-      "desc": "ฟื้นฟูพลังชีวิตเท่ากับความเสียหายที่เกิดขึ้น"
-    },
-    "onkill_keyword": {
-      "name": "สังหาร",
-      "desc": "เงื่อนไขการทำงานคือตัวละครนี้ทำลายสิ่งมีชีวิต"
-    },
-    "ranged_keyword": {
-      "name": "โจมตีระยะไกล",
-      "desc": "สามารถโจมตีโดยไม่โดนตอบโต้ โจมตีตัวละครที่มีบินได้"
-    },
-    "resurrection_keyword": {
-      "name": "Resurrection",
-      "desc": ""
-    },
-    "spell_immune_keyword": {
-      "name": "ต้านทานคาถา",
-      "desc": "ต้านทานคาถาและความเสียหายใดๆ ไม่ว่าจะร่ายโดยฝ่ายเดียวกันหรือศัตรูก็ตาม"
-    },
-    "stealth_keyword": {
-      "name": "เร้นกาย",
-      "desc": "ไม่สามารถตกเป็นเป้าหมายของเวทมนตร์หรือเอฟเฟกต์ใดๆ ได้\nจะหมดไปเมื่อยูนิตโจมตีหรือได้รับความเสียหาย หรือเมื่อสิ้นสุดเทิร์น"
-    },
-    "stun_touch_keyword": {
-      "name": "สตัน",
-      "desc": "ตัวละครที่ถูกทำให้สตันจะไม่สามารถโจมตี ตอบโต้ หรือเปิดใช้งานได้จนกว่าจะจบรอบ"
-    },
-    "taunt_keyword": {
-      "name": "ผู้พิทักษ์",
-      "desc": "ตัวละครฝ่ายตรงข้ามจะต้องโจมตีตัวละครที่มีผู้พิทักษ์ก่อน"
-    }
-  },
-  "editions": {
-    "card_edition_set_01_origin": "ต้นกำเนิด",
-    "card_edition_set_base": "Base",
-    "card_edition_set_inprogress": "ยังไม่ออก"
-  },
-  "states": {
-    "": "",
-    "FirstRelease": "เปิดตัวครั้งแรก",
-    "LimitedSupply": "จำกัด",
-    "Removed": "ถูกนำออก",
-    "UpcomingSet": "ยังไม่ออก",
-    "Token": "โทเคน",
-    "FTUE": "ยังไม่ออก",
-    "NonPack": "ยังไม่ออก"
-  },
-  "language": "thai"
+  "types": {
+    "artifact": "สิ่งประดิษฐ์",
+    "building": "สิ่งปลูกสร้าง",
+    "hero": "ฮีโร่",
+    "spell": "คาถา",
+    "unit": "สิ่งมีชีวิต"
+  }
 }
