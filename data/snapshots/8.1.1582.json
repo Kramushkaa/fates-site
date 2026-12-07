@@ -5631,29 +5631,11 @@
       "rarity": "Legendary"
     }
   },
-  "changes": [
-    {
-      "fields": [
-        {
-          "field": "desc",
-          "new": "Double attack.\nImmune to Retaliation.\nAfter attacking, gain Fly this round.",
-          "old": "Double attack.\nAfter attacking, gain Holy shield and Fly this round."
-        },
-        {
-          "field": "keywords",
-          "new": [
-            "attack_twice_keyword",
-            "immune_to_retaliation_keyword"
-          ],
-          "old": [
-            "attack_twice_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.sargon.name"
-    }
-  ],
+  "changes": [],
   "date": "2026-11-27",
+  "hidden_changes": [
+    "card.unit.sargon.name"
+  ],
   "initial": false,
   "removed": [],
   "rotation_week": "2026-11-24",

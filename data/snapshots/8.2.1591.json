@@ -5841,16 +5841,6 @@
     {
       "fields": [
         {
-          "field": "desc",
-          "new": "Double attack\nImmune to Retaliation\nAfter attacking, gain Fly this round.",
-          "old": "Double attack.\nImmune to Retaliation.\nAfter attacking, gain Fly this round."
-        }
-      ],
-      "name_key": "card.unit.sargon.name"
-    },
-    {
-      "fields": [
-        {
           "field": "health",
           "new": 8,
           "old": 9
@@ -5910,6 +5900,9 @@
     }
   ],
   "date": "2026-12-01",
+  "hidden_changes": [
+    "card.unit.sargon.name"
+  ],
   "initial": false,
   "removed": [],
   "rotation_week": "2026-11-30",
