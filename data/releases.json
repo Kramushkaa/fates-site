@@ -230,5 +230,21 @@
     "unreleased_added": [],
     "version": "8.2.1591",
     "version_known": true
+  },
+  {
+    "added": [],
+    "availability_known": true,
+    "build": "build_27113386_2026_12_07",
+    "card_count": 477,
+    "change_count": 0,
+    "changes": [],
+    "date": "2026-12-07",
+    "hidden_change_count": 0,
+    "initial": false,
+    "removed": [],
+    "rotation_week": "2026-12-07",
+    "unreleased_added": [],
+    "version": "8.3.1600",
+    "version_known": true
   }
 ]

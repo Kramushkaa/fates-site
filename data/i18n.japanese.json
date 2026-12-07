@@ -1,4 +1,9 @@
 {
+  "access": {
+    "rotation": "ローテーション中",
+    "special": "特別入手",
+    "unavailable": "除外"
+  },
   "editions": {
     "card_edition_set_01_origin": "起源",
     "card_edition_set_base": "Base",
@@ -155,6 +160,7 @@
     "sort_name": "名前",
     "sort_rarity": "レアリティ",
     "sort_release": "リリース",
+    "special_access": "特別入手",
     "subtype": "サブタイプ",
     "timeline": "タイムライン",
     "token": "トークン",

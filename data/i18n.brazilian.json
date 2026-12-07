@@ -1,4 +1,9 @@
 {
+  "access": {
+    "rotation": "Em rotação",
+    "special": "Acesso especial",
+    "unavailable": "Removida"
+  },
   "editions": {
     "card_edition_set_01_origin": "Origem",
     "card_edition_set_base": "Base",
@@ -155,6 +160,7 @@
     "sort_name": "Nome",
     "sort_rarity": "Raridade",
     "sort_release": "Versão",
+    "special_access": "Acesso especial",
     "subtype": "Subtipo",
     "timeline": "Linha do tempo",
     "token": "Ficha",

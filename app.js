@@ -222,8 +222,11 @@
   function badgeHtml(card) {
     const out = [];
     const rotation = card.rotation || {};
-    if (rotation.in_rotation) {
-      // No "in rotation" badge: it would sit on almost every card.
+    // Three availability levels: "rotation" (drops from this week's packs),
+    // "special" (obtainable off-pool: event / battle pass) and "unavailable".
+    // A pool card needs no badge - it is the normal case.
+    if (rotation.access === "special") {
+      out.push(`<span class="badge" title="${esc(t("special_access"))}">${esc(t("special_access"))}</span>`);
     } else if (card.unreleased || rotation.state === "UpcomingSet") {
       out.push(`<span class="badge">${esc(t("not_released"))}</span>`);
     } else if (rotation.removed) {
@@ -770,9 +773,18 @@
     return `<span>${esc(nameByKey(nameKey))}</span>`;
   }
 
-  function nameList(keys) {
+  // ``limited`` maps a name key to the copies left in the weekly pool, so a
+  // card that arrives only as a limited pack edition is told apart from a card
+  // that simply joins the pool.
+  function nameList(keys, limited) {
     if (!keys || !keys.length) return `<span class="muted">—</span>`;
-    return `<div class="name-list">${keys.map((key) => `<span class="chip">${cardLink(key)}</span>`).join("")}</div>`;
+    const supply = limited || {};
+    return `<div class="name-list">${keys.map((key) => {
+      const left = supply[key];
+      const badge = left === undefined || left === null
+        ? "" : ` <span class="badge orange">${esc(t("limited"))}: ${esc(String(left))}</span>`;
+      return `<span class="chip">${cardLink(key)}${badge}</span>`;
+    }).join("")}</div>`;
   }
 
   function releaseEvent(release) {
@@ -816,12 +828,12 @@
       <div class="event-body">
         <h3>${esc(t("rotation_week"))} ${esc((event.start_date || "").slice(0, 10))} → ${esc((event.end_date || "").slice(0, 10))}</h3>
         <div class="event-meta">
-          <span>${(event.in_rotation || []).length} ${esc(t("in_rotation"))}</span>
+          <span>${(event.featured || []).length} ${esc(t("in_rotation"))}</span>
           <span>${(event.removed || []).length} ${esc(t("rotated_out"))}</span>
           ${(event.limited && Object.keys(event.limited).length) ? `<span>${Object.keys(event.limited).length} ${esc(t("limited"))}</span>` : ""}
           ${observed}
         </div>
-        ${(event.arrived || []).length ? `<div class="event-section"><h4>${esc(t("arrived"))}</h4>${nameList(event.arrived)}</div>` : ""}
+        ${(event.arrived || []).length ? `<div class="event-section"><h4>${esc(t("arrived"))}</h4>${nameList(event.arrived, event.limited)}</div>` : ""}
         ${(event.left || []).length ? `<div class="event-section"><h4>${esc(t("left"))}</h4>${nameList(event.left)}</div>` : ""}
         ${(event.removed_added || []).length ? `<div class="event-section"><h4>${esc(t("rotated_out"))}</h4>${nameList(event.removed_added)}</div>` : ""}
         ${(event.restored || []).length ? `<div class="event-section"><h4>${esc(t("restored"))}</h4>${nameList(event.restored)}</div>` : ""}

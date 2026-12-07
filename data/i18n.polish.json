@@ -1,4 +1,9 @@
 {
+  "access": {
+    "rotation": "W rotacji",
+    "special": "Dostęp specjalny",
+    "unavailable": "Wycofana"
+  },
   "editions": {
     "card_edition_set_01_origin": "Pochodzenie",
     "card_edition_set_base": "Base",
@@ -155,6 +160,7 @@
     "sort_name": "Nazwa",
     "sort_rarity": "Rzadkość",
     "sort_release": "Wydanie",
+    "special_access": "Dostęp specjalny",
     "subtype": "Podtyp",
     "timeline": "Oś czasu",
     "token": "Token",

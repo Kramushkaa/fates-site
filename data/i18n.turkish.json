@@ -1,4 +1,9 @@
 {
+  "access": {
+    "rotation": "Rotasyonda",
+    "special": "Özel erişim",
+    "unavailable": "Çıkarıldı"
+  },
   "editions": {
     "card_edition_set_01_origin": "Köken",
     "card_edition_set_base": "Base",
@@ -155,6 +160,7 @@
     "sort_name": "Ad",
     "sort_rarity": "Nadirlik",
     "sort_release": "Sürüm",
+    "special_access": "Özel erişim",
     "subtype": "Alt tür",
     "timeline": "Zaman çizelgesi",
     "token": "Jeton",

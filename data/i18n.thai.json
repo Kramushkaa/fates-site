@@ -1,4 +1,9 @@
 {
+  "access": {
+    "rotation": "อยู่ในโรเทชัน",
+    "special": "เข้าถึงพิเศษ",
+    "unavailable": "ถูกนำออก"
+  },
   "editions": {
     "card_edition_set_01_origin": "ต้นกำเนิด",
     "card_edition_set_base": "Base",
@@ -155,6 +160,7 @@
     "sort_name": "ชื่อ",
     "sort_rarity": "ความหายาก",
     "sort_release": "รีลีส",
+    "special_access": "เข้าถึงพิเศษ",
     "subtype": "ประเภทย่อย",
     "timeline": "ไทม์ไลน์",
     "token": "โทเคน",

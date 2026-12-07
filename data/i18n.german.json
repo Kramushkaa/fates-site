@@ -1,4 +1,9 @@
 {
+  "access": {
+    "rotation": "In Rotation",
+    "special": "Sonderzugang",
+    "unavailable": "Entfernt"
+  },
   "editions": {
     "card_edition_set_01_origin": "Herkunft",
     "card_edition_set_base": "Base",
@@ -155,6 +160,7 @@
     "sort_name": "Name",
     "sort_rarity": "Seltenheit",
     "sort_release": "Release",
+    "special_access": "Sonderzugang",
     "subtype": "Untertyp",
     "timeline": "Zeitlinie",
     "token": "Token",

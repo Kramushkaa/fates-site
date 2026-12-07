@@ -1,4 +1,9 @@
 {
+  "access": {
+    "rotation": "In rotazione",
+    "special": "Accesso speciale",
+    "unavailable": "Rimossa"
+  },
   "editions": {
     "card_edition_set_01_origin": "Origine",
     "card_edition_set_base": "Base",
@@ -155,6 +160,7 @@
     "sort_name": "Nome",
     "sort_rarity": "Rarità",
     "sort_release": "Versione",
+    "special_access": "Accesso speciale",
     "subtype": "Sottotipo",
     "timeline": "Cronologia",
     "token": "Segnalino",

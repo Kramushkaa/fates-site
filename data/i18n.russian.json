@@ -1,4 +1,9 @@
 {
+  "access": {
+    "rotation": "В ротации",
+    "special": "Особый доступ",
+    "unavailable": "Выведена"
+  },
   "editions": {
     "card_edition_set_01_origin": "Источник",
     "card_edition_set_base": "Base",
@@ -155,6 +160,7 @@
     "sort_name": "Название",
     "sort_rarity": "Редкость",
     "sort_release": "Релиз",
+    "special_access": "Особый доступ",
     "subtype": "Подтип",
     "timeline": "Хронология",
     "token": "Токен",

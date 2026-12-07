@@ -1,4 +1,9 @@
 {
+  "access": {
+    "rotation": "En rotation",
+    "special": "Accès spécial",
+    "unavailable": "Retirée"
+  },
   "editions": {
     "card_edition_set_01_origin": "Origine",
     "card_edition_set_base": "Base",
@@ -155,6 +160,7 @@
     "sort_name": "Nom",
     "sort_rarity": "Rareté",
     "sort_release": "Version",
+    "special_access": "Accès spécial",
     "subtype": "Sous-type",
     "timeline": "Chronologie",
     "token": "Jeton",

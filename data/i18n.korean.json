@@ -1,4 +1,9 @@
 {
+  "access": {
+    "rotation": "로테이션 중",
+    "special": "특별 획득",
+    "unavailable": "제외됨"
+  },
   "editions": {
     "card_edition_set_01_origin": "기원",
     "card_edition_set_base": "Base",
@@ -155,6 +160,7 @@
     "sort_name": "이름",
     "sort_rarity": "희귀도",
     "sort_release": "릴리스",
+    "special_access": "특별 획득",
     "subtype": "하위 유형",
     "timeline": "타임라인",
     "token": "토큰",
