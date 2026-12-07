@@ -424,6 +424,28 @@ button.primary:hover { filter: brightness(1.08); }
   padding: 10px 14px;
 }
 .timeline { position: relative; padding-left: 24px; }
+/* Switch that brings back releases which changed no card. */
+.timeline-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 20px;
+  padding: 7px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 13px;
+  cursor: pointer;
+  user-select: none;
+}
+.timeline-filter:hover { color: var(--text); border-color: var(--gold); }
+.timeline-filter input {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  accent-color: var(--gold);
+  cursor: pointer;
+}
 .timeline::before {
   content: "";
   position: absolute;

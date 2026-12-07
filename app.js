@@ -79,6 +79,9 @@
     search: "", type: [], faction: [], school: [], rarity: [], subtype: "",
     keyword: "", cost: "", payday: "", period: "",
     sort: "name", page: 1,
+    // Timeline: releases that changed no card are hidden by default. Stored
+    // like the language, so the choice survives a reload.
+    timelineAll: localStorage.getItem("fates_timeline_all") === "1",
   };
 
   // ===== helpers =====
@@ -826,9 +829,25 @@
     </article>`;
   }
 
+  // A release is worth reading about only when it changed what a player can
+  // actually get or how a card plays: a balance change, or a card arriving or
+  // leaving the rotation. A build that only moved data around stays hidden
+  // until the reader asks for it. ``unreleased_added`` is deliberately not
+  // counted: those cards shipped in the data but are still not obtainable.
+  function releaseIsSignificant(release) {
+    return (release.change_count || 0) > 0
+      || (release.added || []).length > 0
+      || (release.removed || []).length > 0;
+  }
+
   function renderTimeline() {
+    const releases = RELEASES || [];
+    const hidden = releases.filter((release) => !releaseIsSignificant(release)).length;
+    const shown = releases.filter((release) =>
+      state.timelineAll || releaseIsSignificant(release));
+
     const events = [];
-    (RELEASES || []).forEach((release) => {
+    shown.forEach((release) => {
       events.push({ date: release.date, kind: "release", html: releaseEvent(release) });
     });
     (ROTATION.entries || []).forEach((event) => {
@@ -843,9 +862,23 @@
       <main class="timeline-page">
         <h1>${esc(t("timeline"))}</h1>
         ${ROTATION.stale ? `<p class="warning">${esc(t("rotation_stale"))}</p>` : ""}
+        ${hidden ? `<label class="timeline-filter">
+          <input type="checkbox" id="show-all-releases"
+                 ${state.timelineAll ? "checked" : ""}>
+          <span>${esc(t("show_empty_releases"))} (${hidden})</span>
+        </label>` : ""}
         <div class="timeline">${events.map((event) => event.html).join("") ||
           `<p class="empty">${esc(t("no_cards"))}</p>`}</div>
       </main>`;
+
+    const toggle = document.getElementById("show-all-releases");
+    if (toggle) {
+      toggle.addEventListener("change", (event) => {
+        state.timelineAll = event.target.checked;
+        localStorage.setItem("fates_timeline_all", state.timelineAll ? "1" : "0");
+        renderTimeline();
+      });
+    }
   }
 
   // ===== init =====
