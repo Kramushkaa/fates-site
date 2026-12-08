@@ -209,12 +209,13 @@
     return (key || "").replace(/[^A-Za-z0-9._-]/g, "_");
   }
 
-  function hdUrl(card) {
-    if (!card.illustration) return "";
+  function hdUrl(card, key) {
+    const name = key || card.illustration;
+    if (!name) return "";
     if (META.hd_base_url) {
-      return META.hd_base_url + hdAssetName(card.illustration) + ".png";
+      return META.hd_base_url + hdAssetName(name) + ".png";
     }
-    return ROOT + `assets/illu/hd/${card.illustration}.png`;
+    return ROOT + `assets/illu/hd/${name}.png`;
   }
 
   // ===== badges / stats =====
@@ -662,6 +663,7 @@
         <section class="card-view">
           <canvas id="card-canvas" class="card-canvas"></canvas>
           <button type="button" id="download" class="primary">${esc(t("download_png"))}</button>
+          ${card.illustration_limited ? `<button type="button" id="limited-art" class="secondary" aria-pressed="false">${esc(t("limited_art"))}</button>` : ""}
           <div class="badges">${badgeHtml(card)}</div>
         </section>
         <section class="card-info">
@@ -719,7 +721,24 @@
       </main>`;
 
     const canvas = document.getElementById("card-canvas");
-    await CardRender.renderCard(canvas, card, TEXTS, I18N, { quality: "md" });
+    // Some cards have a limited pack edition with its own artwork; the button
+    // below swaps the illustration without touching any other card field.
+    let showLimited = false;
+    const drawCard = () => CardRender.renderCard(canvas, card, TEXTS, I18N, {
+      quality: "md",
+      illustration: showLimited ? card.illustration_limited : "",
+    });
+    await drawCard();
+
+    const limitedBtn = document.getElementById("limited-art");
+    if (limitedBtn) {
+      limitedBtn.addEventListener("click", async () => {
+        showLimited = !showLimited;
+        limitedBtn.setAttribute("aria-pressed", String(showLimited));
+        limitedBtn.textContent = t(showLimited ? "standard_art" : "limited_art");
+        await drawCard();
+      });
+    }
 
     document.querySelectorAll("canvas[data-related]").forEach(async (relatedCanvas) => {
       const related = entryBySlug(relatedCanvas.dataset.related);
@@ -735,11 +754,12 @@
         // them; GitHub answers them with `Content-Disposition: attachment`,
         // which makes the browser save the file anyway.  Fall back to the
         // canvas render only when the card has no illustration at all.
-        const url = hdUrl(card);
+        const limitedKey = showLimited ? card.illustration_limited : "";
+        const url = hdUrl(card, limitedKey);
         if (url) {
           const link = document.createElement("a");
           link.href = url;
-          link.download = `${card.slug}.png`;
+          link.download = `${card.slug}${limitedKey ? "-limited" : ""}.png`;
           if (/^https?:/i.test(url)) link.target = "_blank";
           link.rel = "noopener";
           document.body.appendChild(link);

@@ -276,7 +276,9 @@
     await ensureFonts();
 
     const frameStem = card.frame || "tex_ui_card_front_alb_a";
-    const illuKey = card.illustration || "";
+    // ``options.illustration`` swaps the artwork (the limited pack edition of
+    // the same card), everything else is drawn from the card itself.
+    const illuKey = options.illustration || card.illustration || "";
     const icons = iconNames(card);
     const schoolNames = cardSchools(card).map(schoolIconName).filter(Boolean);
     const requested = [
