@@ -1,12 +1,12 @@
 {
-  "build_date": "2026-12-07",
+  "build_date": "2026-12-09",
   "counts": {
     "cards": 477,
     "tokens": 10
   },
   "current_rotation_week": "2026-12-07",
   "default_language": "english",
-  "generated_at": "2026-12-08T10:24:03+03:00",
+  "generated_at": "2026-12-11T12:50:03+03:00",
   "hd_base_url": "https://github.com/Kramushkaa/fates-site/releases/download/hd-art/",
   "languages": [
     "english",
@@ -20,10 +20,12 @@
     "japanese",
     "korean",
     "turkish",
-    "thai"
+    "thai",
+    "simplified_chinese",
+    "traditional_chinese"
   ],
-  "latest_build": "build_27113386_2026_12_07",
-  "latest_version": "8.3.1600",
+  "latest_build": "build_27227838_2026_12_09",
+  "latest_version": "8.4.1616",
   "releases": [
     {
       "date": "2026-11-24",
@@ -40,9 +42,13 @@
     {
       "date": "2026-12-07",
       "version": "8.3.1600"
+    },
+    {
+      "date": "2026-12-09",
+      "version": "8.4.1616"
     }
   ],
-  "rotation_stale": false,
+  "rotation_stale": true,
   "rotation_weeks": [
     "2026-11-24",
     "2026-11-30",

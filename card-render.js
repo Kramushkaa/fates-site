@@ -20,6 +20,48 @@
   const iconCache = new Map();
   let fontsReady = null;
 
+  // Amrys and NotoSans carry no CJK/Thai glyphs, so those languages need the
+  // game's own cut, subset by the site build to just the characters in use
+  // (see LANG_FONTS in fates/site/assets.py).  Without it the browser falls
+  // back to a system font and the card stops matching the PIL render.
+  const LANG_FONT_FILES = {
+    simplified_chinese: "site_simplified_chinese.ttf",
+    traditional_chinese: "site_traditional_chinese.ttf",
+    japanese: "site_japanese.ttf",
+    korean: "site_korean.ttf",
+    thai: "site_thai.ttf",
+  };
+  const LANG_FONT_FAMILIES = {
+    simplified_chinese: "NotoSansSC",
+    traditional_chinese: "NotoSansTC",
+    japanese: "NotoSansJP",
+    korean: "NotoSansKR",
+    thai: "NotoSansThai",
+  };
+
+  let activeLang = null;
+  let langFontReady = Promise.resolve();
+
+  // Called by app.js before the first render: which language the cards are in.
+  function useLanguage(lang) {
+    if (lang === activeLang) return langFontReady;
+    activeLang = lang;
+    const file = LANG_FONT_FILES[lang];
+    const family = LANG_FONT_FAMILIES[lang];
+    if (!file || !family || !global.FontFace) {
+      langFontReady = Promise.resolve();
+      return langFontReady;
+    }
+    langFontReady = ensureFonts().then(() => {
+      const face = new FontFace(family, `url("${ASSET_ROOT}fonts/${file}")`);
+      return face.load().then((loaded) => {
+        document.fonts.add(loaded);
+        return document.fonts.ready;
+      }).catch(() => {});
+    });
+    return langFontReady;
+  }
+
   function loadImage(url) {
     if (!url) return Promise.resolve(null);
     if (imageCache.has(url)) return imageCache.get(url);
@@ -53,7 +95,11 @@
   }
 
   function font(size, weight) {
-    return `${weight ? weight + " " : ""}${size}px "Amrys", "NotoSans", sans-serif`;
+    const languageFamily = LANG_FONT_FAMILIES[activeLang];
+    const families = languageFamily
+      ? `"${languageFamily}", "Amrys", "NotoSans", sans-serif`
+      : '"Amrys", "NotoSans", sans-serif';
+    return `${weight ? weight + " " : ""}${size}px ${families}`;
   }
 
   // The PIL renderer positions text as `cy - th // 2` with the default "la"
@@ -141,6 +187,27 @@
     return lines;
   }
 
+  // Split a word into pieces no wider than ``maxWidth``, breaking between
+  // characters but never inside a combining sequence.  CJK text has no spaces,
+  // so a whole sentence arrives as one word wider than the description band;
+  // without this it is drawn on a single line and spills out of the frame (see
+  // ``_fit_word`` in fates/render/draw.py, which the PIL renderer uses).
+  function fitWord(ctx, word, maxWidth) {
+    if (ctx.measureText(word).width <= maxWidth) return [word];
+    const pieces = [];
+    let current = "";
+    for (const ch of word) {
+      if (current && ctx.measureText(current + ch).width > maxWidth) {
+        pieces.push(current);
+        current = ch;
+      } else {
+        current += ch;
+      }
+    }
+    if (current) pieces.push(current);
+    return pieces.length ? pieces : [word];
+  }
+
   function wrapRich(ctx, richLines, maxWidth) {
     const wrapped = [];
     const spaceWidth = ctx.measureText(" ").width;
@@ -148,16 +215,19 @@
       let line = [];
       let width = 0;
       for (const word of words) {
-        const wordWidth = ctx.measureText(word.text).width;
-        const extra = line.length ? spaceWidth + wordWidth : wordWidth;
-        if (line.length && width + extra > maxWidth) {
-          wrapped.push(line);
-          line = [];
-          width = 0;
+        const pieces = fitWord(ctx, word.text, maxWidth);
+        for (const piece of pieces) {
+          const pieceWidth = ctx.measureText(piece).width;
+          const extra = line.length ? spaceWidth + pieceWidth : pieceWidth;
+          if (line.length && width + extra > maxWidth) {
+            wrapped.push(line);
+            line = [];
+            width = 0;
+          }
+          if (line.length) width += spaceWidth;
+          line.push({ text: piece, kw: word.kw });
+          width += pieceWidth;
         }
-        if (line.length) width += spaceWidth;
-        line.push(word);
-        width += wordWidth;
       }
       wrapped.push(line);
     }
@@ -274,6 +344,7 @@
     const quality = options.quality || "md";
     const scale = options.scale || 1;
     await ensureFonts();
+    await useLanguage(options.lang || activeLang);
 
     const frameStem = card.frame || "tex_ui_card_front_alb_a";
     // ``options.illustration`` swaps the artwork (the limited pack edition of
@@ -466,6 +537,7 @@
     H,
     renderCard,
     ensureFonts,
+    useLanguage,
     parseRichLines,
     substituteValues,
   };

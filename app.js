@@ -16,6 +16,7 @@
     german: "Deutsch", spanish: "Español", italian: "Italiano",
     polish: "Polski", brazilian: "Português (BR)", japanese: "日本語",
     korean: "한국어", turkish: "Türkçe", thai: "ไทย",
+    simplified_chinese: "简体中文", traditional_chinese: "繁體中文",
   };
 
   const RARITY_RANK = { Common: 0, Rare: 1, Epic: 2, Legendary: 3 };
@@ -25,7 +26,37 @@
     it: "italian", pl: "polish", pt: "brazilian", br: "brazilian",
     ja: "japanese", jp: "japanese", ko: "korean", kr: "korean",
     tr: "turkish", th: "thai",
+    // The game spells the two Chinese languages with a space, so the ids carry
+    // underscores; both bare and locale-style spellings are accepted here.
+    zh: "simplified_chinese", cn: "simplified_chinese",
+    zh_cn: "simplified_chinese", "zh-cn": "simplified_chinese",
+    zh_tw: "traditional_chinese", "zh-tw": "traditional_chinese",
+    tw: "traditional_chinese", hk: "traditional_chinese",
   };
+
+  // The ids are not BCP-47 tags, but `localeCompare` wants one and throws a
+  // RangeError otherwise, which kills every sorted list (filters and card
+  // names).  `brazilian` is nine letters — over the eight-letter limit — and the
+  // Chinese ids carry underscores; the remaining ids already are valid tags.
+  const LANG_LOCALES = {
+    simplified_chinese: "zh-Hans",
+    traditional_chinese: "zh-Hant",
+    brazilian: "pt-BR",
+  };
+
+  function locale() {
+    return LANG_LOCALES[LANG] || LANG;
+  }
+
+  // Sorting must never take the page down: an id we failed to map falls back to
+  // the default collation instead of throwing.
+  function cmpText(a, b) {
+    try {
+      return a.localeCompare(b, locale());
+    } catch (error) {
+      return a.localeCompare(b);
+    }
+  }
 
   const FACTION_ICON = {
     faction_academy: "spr_ui_menu_icon_faction_academy.png",
@@ -309,18 +340,18 @@
     };
     const types = uniq(pool.map((card) => card.type))
       .sort((a, b) => typeRank(a) - typeRank(b) ||
-        label(I18N.types, a).localeCompare(label(I18N.types, b), LANG));
+        cmpText(label(I18N.types, a), label(I18N.types, b)));
     const factions = uniq(pool.map((card) => card.faction))
-      .sort((a, b) => label(I18N.factions, a).localeCompare(label(I18N.factions, b), LANG));
+      .sort((a, b) => cmpText(label(I18N.factions, a), label(I18N.factions, b)));
     const schools = uniq(pool.flatMap((card) => card.schools || []))
-      .sort((a, b) => label(I18N.schools, a).localeCompare(label(I18N.schools, b), LANG));
+      .sort((a, b) => cmpText(label(I18N.schools, a), label(I18N.schools, b)));
     const rarities = uniq(pool.map((card) => card.rarity))
       .sort((a, b) => (RARITY_RANK[a] || 0) - (RARITY_RANK[b] || 0));
     const subtypes = uniq(pool.map((card) => card.subtype))
-      .sort((a, b) => label(I18N.subtypes, a).localeCompare(label(I18N.subtypes, b), LANG));
+      .sort((a, b) => cmpText(label(I18N.subtypes, a), label(I18N.subtypes, b)));
     const keywordName = (id) => (I18N.keywords[id] && I18N.keywords[id].name) || id;
     const keywords = uniq(pool.flatMap((card) => card.keywords || []))
-      .sort((a, b) => keywordName(a).localeCompare(keywordName(b), LANG));
+      .sort((a, b) => cmpText(keywordName(a), keywordName(b)));
     const costs = uniq(pool.map((card) => card.cost)).sort((a, b) => a - b);
     const costOptions = costs.map((value) => [String(value), String(value)]);
     if (costs.some((value) => value >= 7)) costOptions.push(["7+", "7+"]);
@@ -494,7 +525,7 @@
   }
 
   function nameCmp(a, b) {
-    return cardName(a).localeCompare(cardName(b), LANG);
+    return cmpText(cardName(a), cardName(b));
   }
 
   function compareCards(a, b) {
@@ -525,7 +556,7 @@
     const card = ENTRY_BY_SLUG[canvas.dataset.tile];
     if (!card) return;
     CardRender.renderCard(canvas, card, TEXTS, I18N,
-      { quality: "md", scale: 0.4 }).catch(() => {});
+      { quality: "md", scale: 0.4, lang: LANG }).catch(() => {});
   }
 
   function observeTiles() {
@@ -726,6 +757,7 @@
     let showLimited = false;
     const drawCard = () => CardRender.renderCard(canvas, card, TEXTS, I18N, {
       quality: "md",
+      lang: LANG,
       illustration: showLimited ? card.illustration_limited : "",
     });
     await drawCard();
@@ -742,7 +774,7 @@
 
     document.querySelectorAll("canvas[data-related]").forEach(async (relatedCanvas) => {
       const related = entryBySlug(relatedCanvas.dataset.related);
-      if (related) await CardRender.renderCard(relatedCanvas, related, TEXTS, I18N, { quality: "md" });
+      if (related) await CardRender.renderCard(relatedCanvas, related, TEXTS, I18N, { quality: "md", lang: LANG });
     });
 
     const download = document.getElementById("download");
@@ -768,7 +800,7 @@
           return;
         }
         const offscreen = document.createElement("canvas");
-        await CardRender.renderCard(offscreen, card, TEXTS, I18N, { quality: "hd", scale: 2 });
+        await CardRender.renderCard(offscreen, card, TEXTS, I18N, { quality: "hd", scale: 2, lang: LANG });
         offscreen.toBlob((blob) => {
           if (!blob) return;
           const link = document.createElement("a");

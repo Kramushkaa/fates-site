@@ -1,0 +1,196 @@
+{
+  "access": {
+    "rotation": "轮换中",
+    "special": "特殊获取",
+    "unavailable": "已退出"
+  },
+  "editions": {
+    "card_edition_set_01_origin": "起源",
+    "card_edition_set_base": "Base",
+    "card_edition_set_inprogress": "未发布"
+  },
+  "factions": {
+    "faction_academy": "学院",
+    "faction_haven": "圣堂",
+    "faction_inferno": "地狱",
+    "faction_necropolis": "墓园",
+    "faction_neutral": "中立",
+    "faction_stronghold": "据点",
+    "faction_sylvan": "密林"
+  },
+  "keywords": {
+    "attack_twice_keyword": {
+      "desc": "可以攻击两次。",
+      "name": "双重攻击"
+    },
+    "battle_cry_keyword": {
+      "desc": "打出时触发以下效果。",
+      "name": "部署"
+    },
+    "cleave_keyword": {
+      "desc": "攻击还会对相邻实体造成伤害。",
+      "name": "范围攻击"
+    },
+    "death_rattle_keyword": {
+      "desc": "该实体死亡时，触发以下效果。",
+      "name": "死亡"
+    },
+    "extra_attack_keyword": {
+      "desc": "可以攻击两次。",
+      "name": "双重攻击"
+    },
+    "fly_keyword": {
+      "desc": "没有飞行或远程的角色无法对其进行攻击。",
+      "name": "飞行"
+    },
+    "holy_shield_keyword": {
+      "desc": "吸收下一次伤害。",
+      "name": "圣盾"
+    },
+    "immune_to_retaliation_keyword": {
+      "desc": "该角色攻击时，目标无法反击。",
+      "name": "不触发反击"
+    },
+    "lifeleech_keyword": {
+      "desc": "恢复与造成伤害相等的生命值。",
+      "name": "生命吸取"
+    },
+    "onkill_keyword": {
+      "desc": "在该角色摧毁一个单位时触发。",
+      "name": "消灭"
+    },
+    "ranged_keyword": {
+      "desc": "攻击后不会受到反击。可以攻击拥有飞行的角色。",
+      "name": "远程"
+    },
+    "resurrection_keyword": {
+      "desc": "",
+      "name": "Resurrection"
+    },
+    "spell_immune_keyword": {
+      "desc": "免疫所有法术效果和伤害，无论源自友方或敌方。",
+      "name": "法术免疫"
+    },
+    "stealth_keyword": {
+      "desc": "无法被法术和效果指定为目标，也无法被攻击。\n当单位攻击或受到伤害时，或回合结束时，此效果将被移除。",
+      "name": "隐形"
+    },
+    "stun_touch_keyword": {
+      "desc": "被眩晕的角色无法攻击、反击或被激活，直到回合结束。",
+      "name": "眩晕"
+    },
+    "taunt_keyword": {
+      "desc": "敌方角色必须先攻击拥有守护的角色。",
+      "name": "守护"
+    }
+  },
+  "language": "simplified_chinese",
+  "rarities": {
+    "Common": "普通",
+    "Epic": "史诗",
+    "Legendary": "传奇",
+    "Rare": "稀有"
+  },
+  "schools": {
+    "air": "气系",
+    "darkness": "暗系",
+    "earth": "土",
+    "fire": "火系",
+    "light": "光系",
+    "neutral": "威能",
+    "primal": "源力",
+    "water": "Water"
+  },
+  "states": {
+    "": "",
+    "FTUE": "未发布",
+    "FirstRelease": "首次上线",
+    "LimitedSupply": "限定",
+    "NonPack": "未发布",
+    "Removed": "已退出",
+    "Token": "衍生物",
+    "UpcomingSet": "未发布"
+  },
+  "strings": {
+    "all": "全部",
+    "arrived": "新增",
+    "balance_changes": "平衡性调整",
+    "cards": "卡牌",
+    "catalog": "目录",
+    "changes": "变更",
+    "description": "说明",
+    "download_png": "下载 PNG",
+    "durability": "耐久",
+    "edition": "系列",
+    "faction": "阵营",
+    "featured": "精选",
+    "filters": "筛选",
+    "first_release": "首次上线",
+    "game_update": "游戏更新",
+    "in_rotation": "轮换中",
+    "initial_release": "首次发布",
+    "keywords": "关键词",
+    "language": "语言",
+    "left": "移出",
+    "limited": "限定",
+    "limited_art": "限定卡面",
+    "lore": "背景故事",
+    "no_cards": "未找到卡牌",
+    "not_released": "未发布",
+    "observed": "已观测到",
+    "page": "页",
+    "payday": "金币产出",
+    "period": "版本 / 周",
+    "related": "相关卡牌",
+    "release": "版本",
+    "reset": "重置",
+    "restored": "回归",
+    "rotated_out": "已退出",
+    "rotation_history": "轮换历史",
+    "rotation_stale": "轮换数据可能已过时",
+    "rotation_week": "每周轮换",
+    "school": "魔法流派",
+    "search": "搜索卡牌",
+    "show_empty_releases": "显示没有平衡性改动的版本",
+    "site_title": "Might & Magic Fates — 卡牌图鉴",
+    "skills": "英雄技能",
+    "sort": "排序",
+    "sort_attack": "攻击",
+    "sort_cost": "费用",
+    "sort_health": "生命",
+    "sort_name": "名称",
+    "sort_rarity": "稀有度",
+    "sort_release": "版本",
+    "special_access": "特殊获取",
+    "standard_art": "标准卡面",
+    "subtype": "子类型",
+    "timeline": "时间线",
+    "token": "衍生物",
+    "type": "类型",
+    "unreleased_arrived": "已出现在数据中，暂不可获得",
+    "week": "周"
+  },
+  "subtypes": {
+    "unit_angel": "天使",
+    "unit_beast": "野兽",
+    "unit_construct": "构造物",
+    "unit_demon": "恶魔",
+    "unit_djinn": "精怪",
+    "unit_dragon": "龙",
+    "unit_elemental": "元素体",
+    "unit_elf": "精灵",
+    "unit_human": "人类",
+    "unit_orc": "兽人",
+    "unit_spirit": "灵体",
+    "unit_undead": "亡灵",
+    "unit_vampire": "吸血鬼",
+    "unit_wizard": "巫师"
+  },
+  "types": {
+    "artifact": "宝物",
+    "building": "建筑",
+    "hero": "英雄",
+    "spell": "法术",
+    "unit": "单位"
+  }
+}
