@@ -102,6 +102,14 @@
     return `${weight ? weight + " " : ""}${size}px ${families}`;
   }
 
+  // Stat digits are not localized: the game draws them with its own font, and
+  // the CJK faces carry wider digits and a much shorter ascender (1160 vs 1237
+  // units per em), which shifted and stretched the numbers.  Stats therefore
+  // stay on Amrys in every language.
+  function statFont(size) {
+    return `${size}px "Amrys", "NotoSans", sans-serif`;
+  }
+
   // The PIL renderer positions text as `cy - th // 2` with the default "la"
   // anchor, i.e. the glyph box ends up shifted down by the gap between the
   // font ascender and the tallest glyph.  Reproduce that to stay identical.
@@ -112,9 +120,9 @@
     return y - glyphHeight / 2 + ascentFont;
   }
 
-  function drawOutlined(ctx, text, x, y, size, color, outline) {
+  function drawOutlined(ctx, text, x, y, size, color, outline, fontSpec) {
     if (text === null || text === undefined || text === "") return;
-    ctx.font = font(size);
+    ctx.font = fontSpec || font(size);
     ctx.textAlign = "center";
     ctx.textBaseline = "alphabetic";
     const metrics = ctx.measureText(String(text));
@@ -448,21 +456,25 @@
     if (card.type !== "hero" && card.type !== "hero_skills") {
       if (card.cost !== null && card.cost !== undefined) {
         drawOutlined(ctx, card.cost, LAYOUT.cost.x,
-          LAYOUT.cost.y + LAYOUT.cost.text_offset_y, LAYOUT.cost.font_size, statColor);
+          LAYOUT.cost.y + LAYOUT.cost.text_offset_y, LAYOUT.cost.font_size,
+          statColor, undefined, statFont(LAYOUT.cost.font_size));
       }
       if (card.payday !== null && card.payday !== undefined) {
         drawOutlined(ctx, "+" + card.payday,
           LAYOUT.payday.x + LAYOUT.payday.text_offset_x,
-          LAYOUT.payday.y + LAYOUT.payday.text_offset_y, LAYOUT.payday.font_size, statColor);
+          LAYOUT.payday.y + LAYOUT.payday.text_offset_y, LAYOUT.payday.font_size,
+          statColor, undefined, statFont(LAYOUT.payday.font_size));
       }
     }
     if (icons.attack && card.attack !== null && card.attack !== undefined) {
       drawOutlined(ctx, card.attack, LAYOUT.attack.x,
-        LAYOUT.attack.y + LAYOUT.attack.text_offset_y, LAYOUT.attack.font_size, statColor);
+        LAYOUT.attack.y + LAYOUT.attack.text_offset_y, LAYOUT.attack.font_size,
+        statColor, undefined, statFont(LAYOUT.attack.font_size));
     }
     if (healthValue !== null) {
       drawOutlined(ctx, healthValue, LAYOUT.health.x,
-        LAYOUT.health.y + LAYOUT.health.text_offset_y, LAYOUT.health.font_size, statColor);
+        LAYOUT.health.y + LAYOUT.health.text_offset_y, LAYOUT.health.font_size,
+        statColor, undefined, statFont(LAYOUT.health.font_size));
     }
 
     // Name (uppercase, shrink to fit).

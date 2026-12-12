@@ -19,6 +19,15 @@
     simplified_chinese: "简体中文", traditional_chinese: "繁體中文",
   };
 
+  // Windows has no flag emoji (Segoe UI Emoji ships the regional indicators but
+  // cannot pair them), so the picker draws the shipped twemoji sprite instead.
+  const LANG_FLAGS = {
+    english: "gb", russian: "ru", french: "fr", german: "de",
+    spanish: "es", italian: "it", polish: "pl", brazilian: "br",
+    japanese: "jp", korean: "kr", turkish: "tr", thai: "th",
+    simplified_chinese: "cn", traditional_chinese: "tw",
+  };
+
   const RARITY_RANK = { Common: 0, Rare: 1, Epic: 2, Legendary: 3 };
 
   const LANG_ALIASES = {
@@ -205,6 +214,14 @@
 
   // ===== header =====
 
+  // A flag marks the language it stands for; the select itself cannot show one,
+  // so the picker draws the flag of the current language next to the control.
+  function flagSvg(lang, title) {
+    const name = LANG_FLAGS[lang];
+    if (!name) return "";
+    return `<svg class="lang-flag" role="img" aria-label="${esc(title)}"><use href="${esc(ROOT)}flags.svg#flag-${esc(name)}"></use></svg>`;
+  }
+
   function buildHeader(active) {
     const options = (META.languages || [LANG]).map((lang) =>
       `<option value="${esc(lang)}"${lang === LANG ? " selected" : ""}>${esc(LANG_NAMES[lang] || lang)}</option>`
@@ -218,13 +235,19 @@
         <a href="${esc(href("timeline.html"))}" class="${active === "timeline" ? "active" : ""}">${esc(t("timeline"))}</a>
       </nav>
       <label class="lang-picker">
-        <span aria-hidden="true">🌐</span>
+        ${flagSvg(LANG, t("language"))}
         <select id="lang-select" aria-label="${esc(t("language"))}">${options}</select>
       </label>`;
     // The header must live outside #app, otherwise page rendering wipes it.
     APP.parentNode.insertBefore(header, APP);
-    header.querySelector("#lang-select").addEventListener("change", (event) => {
+    const picker = header.querySelector("#lang-select");
+    const flag = header.querySelector(".lang-flag use");
+    picker.addEventListener("change", (event) => {
       const lang = event.target.value;
+      // Swap the flag in place so the picker reacts before the reload starts.
+      if (flag && LANG_FLAGS[lang]) {
+        flag.setAttribute("href", `${ROOT}flags.svg#flag-${LANG_FLAGS[lang]}`);
+      }
       localStorage.setItem("fates_lang", lang);
       const url = new URL(location.href);
       url.searchParams.set("lang", lang);

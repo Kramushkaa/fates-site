@@ -81,7 +81,13 @@ a:hover { text-decoration: underline; }
 .nav a:hover { background: var(--panel); color: var(--text); text-decoration: none; }
 .nav a.active { background: var(--panel-2); color: var(--gold-2); }
 .lang-picker { display: flex; align-items: center; gap: 6px; }
-.lang-picker span { opacity: 0.7; font-size: 15px; }
+.lang-picker .lang-flag {
+  width: 20px;
+  height: 20px;
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px var(--border);
+  flex: none;
+}
 .lang-picker select {
   background: transparent;
   border-color: transparent;
