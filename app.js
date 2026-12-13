@@ -389,14 +389,35 @@
     </label>`;
   }
 
-  function groupedSelectHtml(id, title, groups) {
-    const body = groups.map(([groupTitle, items]) => items.length
-      ? `<optgroup label="${esc(groupTitle)}">${items.map(([value, text]) =>
-          `<option value="${esc(value)}">${esc(text)}</option>`).join("")}</optgroup>`
-      : "").join("");
-    return `<label class="field"><span>${esc(title)}</span>
-      <select data-filter="${esc(id)}"><option value="">${esc(t("all"))}</option>${body}</select>
-    </label>`;
+  // Releases and weekly rotations are two views of the same history, so the
+  // period filter lists them as one chronology instead of two optgroups.
+  // A native <select> cannot colour or icon an option, so the kind stays in
+  // the label: "Релиз 8.0.1567 — 2026-11-24" vs "Неделя 2026-11-24".
+  function periodOptions(pool) {
+    const releaseByVersion = {};
+    (META.releases || []).forEach((release) => { releaseByVersion[release.version] = release; });
+    const entries = uniq(pool.map((card) => card.first_release))
+      .filter((version) => releaseByVersion[version])
+      .map((version) => {
+        const release = releaseByVersion[version];
+        return {
+          kind: "release",
+          date: String(release.date || ""),
+          value: `release:${version}`,
+          text: `${t("release")} ${version} — ${release.date}`,
+        };
+      });
+    (META.rotation_weeks || []).forEach((week) => {
+      entries.push({
+        kind: "week",
+        date: String(week),
+        value: `week:${week}`,
+        text: `${t("week")} ${week}`,
+      });
+    });
+    // Oldest first; a release precedes the week that starts on the same day.
+    return entries.sort((a, b) => a.date.localeCompare(b.date)
+      || (a.kind === b.kind ? 0 : a.kind === "release" ? -1 : 1));
   }
 
   function iconRow(group, values, icons, labels) {
@@ -454,13 +475,7 @@
     const costOptions = costs.map((value) => [String(value), String(value)]);
     if (costs.some((value) => value >= 7)) costOptions.push(["7+", "7+"]);
     const paydays = uniq(pool.map((card) => card.payday)).sort((a, b) => a - b);
-    const releaseByVersion = {};
-    (META.releases || []).forEach((release) => { releaseByVersion[release.version] = release; });
-    const releases = uniq(pool.map((card) => card.first_release))
-      .filter((version) => releaseByVersion[version])
-      .sort((a, b) => String(releaseByVersion[a].date).localeCompare(String(releaseByVersion[b].date)))
-      .map((version) => [`release:${version}`, releaseByVersion[version].date]);
-    const weeks = (META.rotation_weeks || []).map((week) => [`week:${week}`, week]);
+    const period = periodOptions(pool);
 
     return `
       <h2>${esc(t("filters"))}</h2>
@@ -478,7 +493,7 @@
         ${selectHtml("cost", t("sort_cost"), costOptions)}
         ${selectHtml("payday", t("payday"), paydays.map((value) => [String(value), "+" + value]))}
       </div>
-      ${groupedSelectHtml("period", t("period"), [[t("release"), releases], [t("week"), weeks]])}
+      ${selectHtml("period", t("period"), period.map((entry) => [entry.value, entry.text]))}
       <button type="button" id="reset" class="ghost">${esc(t("reset"))}</button>`;
   }
 
