@@ -214,17 +214,21 @@
 
   // ===== header =====
 
-  // A flag marks the language it stands for; the select itself cannot show one,
-  // so the picker draws the flag of the current language next to the control.
-  function flagSvg(lang, title) {
+  // A flag marks the language it stands for.  A native <select> cannot show an
+  // image per option (the popup is drawn by the OS), so the picker is a small
+  // listbox that follows the site style instead.
+  function flagSvg(lang) {
     const name = LANG_FLAGS[lang];
     if (!name) return "";
-    return `<svg class="lang-flag" role="img" aria-label="${esc(title)}"><use href="${esc(ROOT)}flags.svg#flag-${esc(name)}"></use></svg>`;
+    return `<svg class="lang-flag" aria-hidden="true"><use href="${esc(ROOT)}flags.svg#flag-${esc(name)}"></use></svg>`;
   }
 
   function buildHeader(active) {
-    const options = (META.languages || [LANG]).map((lang) =>
-      `<option value="${esc(lang)}"${lang === LANG ? " selected" : ""}>${esc(LANG_NAMES[lang] || lang)}</option>`
+    const languages = META.languages || [LANG];
+    const items = languages.map((lang) => `
+          <li class="lang-option${lang === LANG ? " active" : ""}" role="option"
+              tabindex="-1" data-lang="${esc(lang)}"
+              aria-selected="${lang === LANG}">${flagSvg(lang)}<span>${esc(LANG_NAMES[lang] || lang)}</span></li>`
     ).join("");
     const header = document.createElement("header");
     header.className = "topbar";
@@ -234,24 +238,95 @@
         <a href="${esc(href("index.html"))}" class="${active === "catalog" ? "active" : ""}">${esc(t("catalog"))}</a>
         <a href="${esc(href("timeline.html"))}" class="${active === "timeline" ? "active" : ""}">${esc(t("timeline"))}</a>
       </nav>
-      <label class="lang-picker">
-        ${flagSvg(LANG, t("language"))}
-        <select id="lang-select" aria-label="${esc(t("language"))}">${options}</select>
-      </label>`;
+      <div class="lang-picker">
+        <button type="button" class="lang-button" aria-haspopup="listbox"
+                aria-expanded="false" aria-label="${esc(t("language"))}">
+          ${flagSvg(LANG)}
+          <span class="lang-name">${esc(LANG_NAMES[LANG] || LANG)}</span>
+          <svg class="lang-caret" aria-hidden="true" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg>
+        </button>
+        <ul class="lang-menu" role="listbox" aria-label="${esc(t("language"))}" hidden>${items}
+        </ul>
+      </div>`;
     // The header must live outside #app, otherwise page rendering wipes it.
     APP.parentNode.insertBefore(header, APP);
-    const picker = header.querySelector("#lang-select");
-    const flag = header.querySelector(".lang-flag use");
-    picker.addEventListener("change", (event) => {
-      const lang = event.target.value;
-      // Swap the flag in place so the picker reacts before the reload starts.
-      if (flag && LANG_FLAGS[lang]) {
-        flag.setAttribute("href", `${ROOT}flags.svg#flag-${LANG_FLAGS[lang]}`);
-      }
+
+    const picker = header.querySelector(".lang-picker");
+    const button = picker.querySelector(".lang-button");
+    const menu = picker.querySelector(".lang-menu");
+    const options = () => Array.from(menu.querySelectorAll(".lang-option"));
+
+    function openMenu() {
+      menu.hidden = false;
+      button.setAttribute("aria-expanded", "true");
+      const list = options();
+      const active = list.findIndex((item) => item.classList.contains("active"));
+      const target = list[active >= 0 ? active : 0] || button;
+      // Focusing would scroll the current language to the very edge, hiding the
+      // start of the list; centre it instead so both ends stay reachable.
+      target.focus({ preventScroll: true });
+      menu.scrollTop = Math.max(0, target.offsetTop
+        - (menu.clientHeight - target.offsetHeight) / 2);
+    }
+
+    function closeMenu(returnFocus) {
+      menu.hidden = true;
+      button.setAttribute("aria-expanded", "false");
+      if (returnFocus) button.focus();
+    }
+
+    function choose(lang) {
       localStorage.setItem("fates_lang", lang);
       const url = new URL(location.href);
       url.searchParams.set("lang", lang);
       location.href = url.toString();
+    }
+
+    button.addEventListener("click", (event) => {
+      event.stopPropagation();
+      if (menu.hidden) openMenu(); else closeMenu(true);
+    });
+    menu.addEventListener("click", (event) => {
+      const item = event.target.closest(".lang-option");
+      if (item) choose(item.dataset.lang);
+    });
+    document.addEventListener("click", (event) => {
+      if (!picker.contains(event.target)) closeMenu(false);
+    });
+    // Tabbing away must not leave the menu open behind the next control.
+    picker.addEventListener("focusout", (event) => {
+      if (!picker.contains(event.relatedTarget)) closeMenu(false);
+    });
+
+    picker.addEventListener("keydown", (event) => {
+      const list = options();
+      const current = list.indexOf(document.activeElement);
+      if (event.key === "Escape") {
+        closeMenu(true);
+      } else if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+        event.preventDefault();
+        if (menu.hidden) { openMenu(); return; }
+        const step = event.key === "ArrowDown" ? 1 : -1;
+        const next = list[(current + step + list.length) % list.length];
+        next.focus({ preventScroll: true });
+        next.scrollIntoView({ block: "nearest" });
+      } else if (event.key === "Home" || event.key === "End") {
+        if (menu.hidden) return;
+        event.preventDefault();
+        const next = list[event.key === "Home" ? 0 : list.length - 1];
+        next.focus({ preventScroll: true });
+        next.scrollIntoView({ block: "nearest" });
+      } else if (event.key === "Enter" || event.key === " ") {
+        const item = document.activeElement
+          && document.activeElement.closest(".lang-option");
+        if (item) {
+          event.preventDefault();
+          choose(item.dataset.lang);
+        } else if (menu.hidden) {
+          event.preventDefault();
+          openMenu();
+        }
+      }
     });
   }
 
