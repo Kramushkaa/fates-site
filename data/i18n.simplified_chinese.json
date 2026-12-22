@@ -15,6 +15,7 @@
     "faction_inferno": "地狱",
     "faction_necropolis": "墓园",
     "faction_neutral": "中立",
+    "faction_sanctuary": "Sanctuary",
     "faction_stronghold": "据点",
     "faction_sylvan": "密林"
   },
@@ -23,57 +24,25 @@
       "desc": "可以攻击两次。",
       "name": "双重攻击"
     },
-    "battle_cry_keyword": {
-      "desc": "打出时触发以下效果。",
-      "name": "部署"
-    },
     "cleave_keyword": {
       "desc": "攻击还会对相邻实体造成伤害。",
       "name": "范围攻击"
-    },
-    "death_rattle_keyword": {
-      "desc": "该实体死亡时，触发以下效果。",
-      "name": "死亡"
-    },
-    "extra_attack_keyword": {
-      "desc": "可以攻击两次。",
-      "name": "双重攻击"
     },
     "fly_keyword": {
       "desc": "没有飞行或远程的角色无法对其进行攻击。",
       "name": "飞行"
     },
-    "holy_shield_keyword": {
-      "desc": "吸收下一次伤害。",
-      "name": "圣盾"
-    },
-    "immune_to_retaliation_keyword": {
-      "desc": "该角色攻击时，目标无法反击。",
-      "name": "不触发反击"
-    },
     "lifeleech_keyword": {
       "desc": "恢复与造成伤害相等的生命值。",
       "name": "生命吸取"
-    },
-    "onkill_keyword": {
-      "desc": "在该角色摧毁一个单位时触发。",
-      "name": "消灭"
     },
     "ranged_keyword": {
       "desc": "攻击后不会受到反击。可以攻击拥有飞行的角色。",
       "name": "远程"
     },
-    "resurrection_keyword": {
-      "desc": "",
-      "name": "Resurrection"
-    },
     "spell_immune_keyword": {
       "desc": "免疫所有法术效果和伤害，无论源自友方或敌方。",
       "name": "法术免疫"
-    },
-    "stealth_keyword": {
-      "desc": "无法被法术和效果指定为目标，也无法被攻击。\n当单位攻击或受到伤害时，或回合结束时，此效果将被移除。",
-      "name": "隐形"
     },
     "stun_touch_keyword": {
       "desc": "被眩晕的角色无法攻击、反击或被激活，直到回合结束。",
@@ -99,7 +68,7 @@
     "light": "光系",
     "neutral": "威能",
     "primal": "源力",
-    "water": "Water"
+    "water": "水系"
   },
   "states": {
     "": "",
@@ -180,6 +149,7 @@
     "unit_elemental": "元素体",
     "unit_elf": "精灵",
     "unit_human": "人类",
+    "unit_naga": "纳迦",
     "unit_orc": "兽人",
     "unit_spirit": "灵体",
     "unit_undead": "亡灵",

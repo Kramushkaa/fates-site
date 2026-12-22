@@ -15,6 +15,7 @@
     "faction_inferno": "Inferno",
     "faction_necropolis": "Nekropolia",
     "faction_neutral": "Neutralni",
+    "faction_sanctuary": "Sanctuary",
     "faction_stronghold": "Twierdza",
     "faction_sylvan": "Sylwan"
   },
@@ -23,57 +24,25 @@
       "desc": "Może atakować dwa razy.",
       "name": "Podwójny atak"
     },
-    "battle_cry_keyword": {
-      "desc": "Po zagraniu aktywujesz następujący efekt.",
-      "name": "Rozmieszczenie"
-    },
     "cleave_keyword": {
       "desc": "Ataki zadają obrażenia również sąsiadującym bytom.",
       "name": "Rozpłatanie"
-    },
-    "death_rattle_keyword": {
-      "desc": "Gdy ten byt umrze, wywołujesz następujący efekt.",
-      "name": "Śmierć"
-    },
-    "extra_attack_keyword": {
-      "desc": "Może atakować dwa razy.",
-      "name": "Podwójny atak"
     },
     "fly_keyword": {
       "desc": "Brak możliwości zaatakowania przez postacie bez umiejętności Lot lub Atak z dystansu.",
       "name": "Lot"
     },
-    "holy_shield_keyword": {
-      "desc": "Pochłania następne zadane obrażenia.",
-      "name": "Święta Tarcza"
-    },
-    "immune_to_retaliation_keyword": {
-      "desc": "Kiedy ta postać atakuje, cel nie może odpowiedzieć kontratakiem.",
-      "name": "Odporność na kontratak"
-    },
     "lifeleech_keyword": {
       "desc": "Przywraca zdrowie równe zadanym obrażeniom.",
       "name": "Wysysanie życia"
-    },
-    "onkill_keyword": {
-      "desc": "Aktywuje się, gdy ta postać zniszczy istotę.",
-      "name": "Uśmierć"
     },
     "ranged_keyword": {
       "desc": "Może atakować bez narażania się na kontratak. Może atakować postacie z umiejętnością Lot.",
       "name": "Atak z dystansu"
     },
-    "resurrection_keyword": {
-      "desc": "",
-      "name": "Resurrection"
-    },
     "spell_immune_keyword": {
       "desc": "Odporność na wszystkie efekty zaklęć i obrażenia niezależnie od tego, czy podchodzą od sojuszników czy wrogów.",
       "name": "Odporność na zaklęcia"
-    },
-    "stealth_keyword": {
-      "desc": "Tej jednostki nie można zaatakować za pomocą czarów i efektów.\nEfekt jest usuwany, gdy jednostka zaatakuje lub odniesie obrażenia, lub gdy tura się zakończy.",
-      "name": "Ukrycie"
     },
     "stun_touch_keyword": {
       "desc": "Do końca rundy ogłuszone postacie nie mogą atakować, kontratakować ani zostać aktywowane.",
@@ -99,7 +68,7 @@
     "light": "Szkoła Światła",
     "neutral": "Potęga",
     "primal": "Szkoła Główna",
-    "water": "Water"
+    "water": "Woda"
   },
   "states": {
     "": "",
@@ -180,6 +149,7 @@
     "unit_elemental": "Żywiołak",
     "unit_elf": "Elf",
     "unit_human": "Człowiek",
+    "unit_naga": "Naga",
     "unit_orc": "Ork",
     "unit_spirit": "Duch",
     "unit_undead": "Nieumarły",

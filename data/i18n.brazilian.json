@@ -15,6 +15,7 @@
     "faction_inferno": "Inferno",
     "faction_necropolis": "Necrópole",
     "faction_neutral": "Neutra",
+    "faction_sanctuary": "Sanctuary",
     "faction_stronghold": "Fortaleza",
     "faction_sylvan": "Silvestre"
   },
@@ -23,57 +24,25 @@
       "desc": "Pode atacar duas vezes.",
       "name": "Ataque Duplo"
     },
-    "battle_cry_keyword": {
-      "desc": "Acione o seguinte efeito ao ser jogada.",
-      "name": "Posicionar"
-    },
     "cleave_keyword": {
       "desc": "Os ataques também causam dano a entidades adjacentes.",
       "name": "Fender"
-    },
-    "death_rattle_keyword": {
-      "desc": "Acione o seguinte efeito quando esta entidade morrer.",
-      "name": "Morte"
-    },
-    "extra_attack_keyword": {
-      "desc": "Pode atacar duas vezes.",
-      "name": "Ataque Duplo"
     },
     "fly_keyword": {
       "desc": "Não pode ser atacado por personagens sem Voo ou Longo Alcance.",
       "name": "Voo"
     },
-    "holy_shield_keyword": {
-      "desc": "Absorva a próxima ocorrência de dano.",
-      "name": "Escudo Sagrado"
-    },
-    "immune_to_retaliation_keyword": {
-      "desc": "Quando esse personagem ataca, o alvo não pode revidar.",
-      "name": "Imune a Retaliação"
-    },
     "lifeleech_keyword": {
       "desc": "Restaure Vida em quantidade equivalente ao dano causado.",
       "name": "Dreno de Vida"
-    },
-    "onkill_keyword": {
-      "desc": "Ativa quando este personagem destrói uma criatura.",
-      "name": "Massacrar"
     },
     "ranged_keyword": {
       "desc": "Pode atacar sem sofrer retaliação. Pode atacar personagens com Voo.",
       "name": "Longo Alcance"
     },
-    "resurrection_keyword": {
-      "desc": "",
-      "name": "Resurrection"
-    },
     "spell_immune_keyword": {
       "desc": "Imune a todos os efeitos e danos de feitiços, sejam conjurados por aliados ou inimigos.",
       "name": "Imune a feitiços"
-    },
-    "stealth_keyword": {
-      "desc": "Não pode ser alvo de feitiços e efeitos, e não pode ser atacado.\nRemovido quando a unidade ataca ou recebe dano, ou quando o turno termina.",
-      "name": "Furtividade"
     },
     "stun_touch_keyword": {
       "desc": "Personagens Atordoados não podem atacar, retaliar ou ser ativados até o final da rodada.",
@@ -99,7 +68,7 @@
     "light": "Luz",
     "neutral": "Poder",
     "primal": "Primordial",
-    "water": "Water"
+    "water": "Água"
   },
   "states": {
     "": "",
@@ -180,6 +149,7 @@
     "unit_elemental": "Elemental",
     "unit_elf": "Elfo",
     "unit_human": "Humano",
+    "unit_naga": "Naga",
     "unit_orc": "Orc",
     "unit_spirit": "Espírito",
     "unit_undead": "Morto-vivo",

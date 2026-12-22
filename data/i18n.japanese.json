@@ -15,6 +15,7 @@
     "faction_inferno": "インフェルノ",
     "faction_necropolis": "ネクロポリス",
     "faction_neutral": "中立",
+    "faction_sanctuary": "Sanctuary",
     "faction_stronghold": "ストロングホールド",
     "faction_sylvan": "シルヴァン"
   },
@@ -23,57 +24,25 @@
       "desc": "2回攻撃可能。",
       "name": "ダブルアタック"
     },
-    "battle_cry_keyword": {
-      "desc": "プレイすると次の効果を発動。",
-      "name": "配備"
-    },
     "cleave_keyword": {
       "desc": "攻撃すると近くの対象にもダメージを与える。",
       "name": "クリーブ"
-    },
-    "death_rattle_keyword": {
-      "desc": "この対象が倒れると次の効果を発動。",
-      "name": "死"
-    },
-    "extra_attack_keyword": {
-      "desc": "2回攻撃可能。",
-      "name": "ダブルアタック"
     },
     "fly_keyword": {
       "desc": "飛行または遠距離を持たないキャラクターからは攻撃されない。",
       "name": "飛行"
     },
-    "holy_shield_keyword": {
-      "desc": "次回のダメージを吸収する。",
-      "name": "ホーリーシールド"
-    },
-    "immune_to_retaliation_keyword": {
-      "desc": "このキャラクターが攻撃した場合、ターゲットは反撃できない。",
-      "name": "反撃無効"
-    },
     "lifeleech_keyword": {
       "desc": "与えたダメージと同量のライフを回復する。",
       "name": "ライフリーチ"
-    },
-    "onkill_keyword": {
-      "desc": "このキャラクターがクリーチャーを倒したときに発動。",
-      "name": "スレイ"
     },
     "ranged_keyword": {
       "desc": "反撃を受けずに攻撃できる。飛行するキャラクターを攻撃できる。",
       "name": "遠距離"
     },
-    "resurrection_keyword": {
-      "desc": "",
-      "name": "Resurrection"
-    },
     "spell_immune_keyword": {
       "desc": "味方や敵が発動したすべての呪文効果とダメージを受けない。",
       "name": "呪文無効"
-    },
-    "stealth_keyword": {
-      "desc": "呪文や効果の対象にならず、攻撃もされない。\nユニットが攻撃する、ダメージを受ける、またはターンが終了すると解除される。",
-      "name": "ステルス"
     },
     "stun_touch_keyword": {
       "desc": "スタンされたキャラクターはラウンド終了時まで攻撃、反撃、発動できない。",
@@ -99,7 +68,7 @@
     "light": "光",
     "neutral": "力",
     "primal": "原初",
-    "water": "Water"
+    "water": "水"
   },
   "states": {
     "": "",
@@ -180,6 +149,7 @@
     "unit_elemental": "精霊",
     "unit_elf": "エルフ",
     "unit_human": "人間",
+    "unit_naga": "ナーガ",
     "unit_orc": "オーク",
     "unit_spirit": "精神",
     "unit_undead": "アンデッド",

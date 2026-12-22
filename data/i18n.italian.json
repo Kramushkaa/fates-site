@@ -15,6 +15,7 @@
     "faction_inferno": "Inferno",
     "faction_necropolis": "Necropoli",
     "faction_neutral": "Neutrale",
+    "faction_sanctuary": "Sanctuary",
     "faction_stronghold": "Roccaforte",
     "faction_sylvan": "Silvestre"
   },
@@ -23,57 +24,25 @@
       "desc": "Può attaccare due volte.",
       "name": "Doppio attacco"
     },
-    "battle_cry_keyword": {
-      "desc": "Quando viene giocata, innesca il seguente effetto.",
-      "name": "Schieramento"
-    },
     "cleave_keyword": {
       "desc": "Gli attacchi danneggiano anche le entità adiacenti.",
       "name": "Spacca"
-    },
-    "death_rattle_keyword": {
-      "desc": "Quando questa entità muore, innesca il seguente effetto.",
-      "name": "Morte"
-    },
-    "extra_attack_keyword": {
-      "desc": "Può attaccare due volte.",
-      "name": "Doppio attacco"
     },
     "fly_keyword": {
       "desc": "Non può essere attaccato da personaggi senza Volare o A distanza.",
       "name": "Volare"
     },
-    "holy_shield_keyword": {
-      "desc": "Assorbi il danno successivo.",
-      "name": "Scudo sacro"
-    },
-    "immune_to_retaliation_keyword": {
-      "desc": "Quando questo personaggio attacca, il bersaglio non può contrattaccare.",
-      "name": "Immune alle ritorsioni"
-    },
     "lifeleech_keyword": {
       "desc": "Ripristina la Salute in quantità pari al danno inflitto.",
       "name": "Sanguisuga vitale"
-    },
-    "onkill_keyword": {
-      "desc": "Si attiva quando questo personaggio distrugge una creatura.",
-      "name": "Uccidi"
     },
     "ranged_keyword": {
       "desc": "Può attaccare senza subire ritorsioni. Può attaccare i personaggi con Volare.",
       "name": "A distanza"
     },
-    "resurrection_keyword": {
-      "desc": "",
-      "name": "Resurrection"
-    },
     "spell_immune_keyword": {
       "desc": "Immune a tutti gli effetti e danni degli incantesimi, lanciati dagli alleati o dai nemici.",
       "name": "Immune agli incantesimi"
-    },
-    "stealth_keyword": {
-      "desc": "Non bersagliabile da magie ed effetti e non può essere attaccato.\nRimosso quando l'unità attacca o subisce danni, oppure alla fine del turno.",
-      "name": "Furtività"
     },
     "stun_touch_keyword": {
       "desc": "I personaggi storditi non possono attaccare, contrattaccare o essere attivati fino alla fine del round.",
@@ -99,7 +68,7 @@
     "light": "Luce",
     "neutral": "Potenza",
     "primal": "Primitiva",
-    "water": "Water"
+    "water": "Acqua"
   },
   "states": {
     "": "",
@@ -180,6 +149,7 @@
     "unit_elemental": "Elementale",
     "unit_elf": "Elfo",
     "unit_human": "Umano",
+    "unit_naga": "Naga",
     "unit_orc": "Orco",
     "unit_spirit": "Spirito",
     "unit_undead": "Non morto",

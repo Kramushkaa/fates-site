@@ -15,6 +15,7 @@
     "faction_inferno": "Cehennem",
     "faction_necropolis": "Nekropol",
     "faction_neutral": "Tarafsız",
+    "faction_sanctuary": "Sanctuary",
     "faction_stronghold": "Kale",
     "faction_sylvan": "Sylvan"
   },
@@ -23,57 +24,25 @@
       "desc": "İki kez saldırabilir.",
       "name": "Çifte Saldırı"
     },
-    "battle_cry_keyword": {
-      "desc": "Kullanıldığında aşağıdaki etkiyi tetikle.",
-      "name": "Yerleştirme"
-    },
     "cleave_keyword": {
       "desc": "Saldırılar aynı zamanda bitişik varlıklara da hasar verir.",
       "name": "Yarma"
-    },
-    "death_rattle_keyword": {
-      "desc": "Bu varlık öldüğünde aşağıdaki etkiyi tetikle.",
-      "name": "Ölüm"
-    },
-    "extra_attack_keyword": {
-      "desc": "İki kez saldırabilir.",
-      "name": "Çifte Saldırı"
     },
     "fly_keyword": {
       "desc": "Uçma veya Menzilli özelliklerine sahip olmayan karakterler tarafından saldırıya uğrayamaz.",
       "name": "Uçma"
     },
-    "holy_shield_keyword": {
-      "desc": "Bir sonraki hasarı soğur.",
-      "name": "Kutsal Kalkan"
-    },
-    "immune_to_retaliation_keyword": {
-      "desc": "Bu karakter saldırdığında hedef misilleme yapamaz.",
-      "name": "Misillemeye Karşı Bağışık"
-    },
     "lifeleech_keyword": {
       "desc": "Verilen hasara eşit miktarda Can geri kazan.",
       "name": "Yaşam Emme"
-    },
-    "onkill_keyword": {
-      "desc": "Bu karakter bir yaratığı yok ettiğinde tetiklenir.",
-      "name": "Öldürme"
     },
     "ranged_keyword": {
       "desc": "Misillemeye uğramaksızın saldırabilir. Uçma yeteneğine sahip karakterlere saldırabilir.",
       "name": "Menzilli"
     },
-    "resurrection_keyword": {
-      "desc": "",
-      "name": "Resurrection"
-    },
     "spell_immune_keyword": {
       "desc": "Müttefiklerin veya düşmanların tarafından yapıldığı fark etmeksizin tüm büyü etkilerine ve hasarlarına karşı bağışıktır.",
       "name": "Büyüye Karşı Bağışık"
-    },
-    "stealth_keyword": {
-      "desc": "Büyüler ve etkilerle hedef alınamaz ve saldırıya uğrayamaz.\nBirim saldırdığında veya hasar aldığında ya da tur sona erdiğinde kaldırılır.",
-      "name": "Gizlenme"
     },
     "stun_touch_keyword": {
       "desc": "Sersemlemiş karakterler tur sonuna kadar saldıramaz, misilleme yapamaz veya etkinleştirilemez.",
@@ -99,7 +68,7 @@
     "light": "Işık",
     "neutral": "Kudret",
     "primal": "Asal",
-    "water": "Water"
+    "water": "Su"
   },
   "states": {
     "": "",
@@ -180,6 +149,7 @@
     "unit_elemental": "Elementsel",
     "unit_elf": "Elf",
     "unit_human": "İnsan",
+    "unit_naga": "Naga",
     "unit_orc": "Ork",
     "unit_spirit": "Ruh",
     "unit_undead": "Yaşayan Ölü",
