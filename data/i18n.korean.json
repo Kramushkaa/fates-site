@@ -94,6 +94,14 @@
     }
   },
   "language": "korean",
+  "limited_sets": {
+    "chinese_new_year27": "Lunar Flames",
+    "halloween26": "할로윈 핏빛 달",
+    "pop26": "페르시아의 왕자",
+    "thanksgiving26": "추수감사절 황금 수확",
+    "winter27": "Winter's Wrath",
+    "xmas26": "홀리데이 팩 축제"
+  },
   "rarities": {
     "Common": "일반",
     "Epic": "영웅",
@@ -172,6 +180,7 @@
     "sort_rarity": "희귀도",
     "sort_release": "릴리스",
     "special_access": "특별 획득",
+    "special_packs": "특별 팩",
     "standard_art": "기본 아트",
     "subtype": "하위 유형",
     "timeline": "타임라인",

@@ -26,7 +26,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -76,7 +76,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -126,7 +126,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -227,7 +227,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -277,7 +277,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -327,7 +327,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -378,7 +378,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -428,7 +428,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -478,7 +478,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -528,7 +528,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -588,7 +588,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -643,7 +643,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -738,7 +738,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -790,7 +790,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -838,7 +838,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -893,7 +893,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -941,7 +941,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -991,7 +991,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -1039,7 +1039,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -1092,7 +1092,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -1142,7 +1142,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -1193,7 +1193,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -1283,7 +1283,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -1379,7 +1379,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -1434,7 +1434,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -1486,7 +1486,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -1536,7 +1536,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -1584,7 +1584,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -1634,7 +1634,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -1684,7 +1684,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -1785,7 +1785,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -1835,7 +1835,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -1885,7 +1885,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -1933,7 +1933,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -1981,7 +1981,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -2031,7 +2031,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -2082,7 +2082,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -2181,7 +2181,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -2231,7 +2231,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -2323,7 +2323,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -2418,7 +2418,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -2514,7 +2514,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -2562,7 +2562,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -2612,7 +2612,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -2660,7 +2660,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -2707,7 +2707,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -2760,7 +2760,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -2854,7 +2854,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -2902,7 +2902,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -2952,7 +2952,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -3009,7 +3009,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -3103,7 +3103,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -3154,7 +3154,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -3209,7 +3209,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -3260,7 +3260,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -3308,7 +3308,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -3358,7 +3358,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -3454,7 +3454,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -3544,7 +3544,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -3594,7 +3594,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -3642,7 +3642,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -3734,7 +3734,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -3785,7 +3785,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -3837,7 +3837,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -3885,7 +3885,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -3935,7 +3935,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -4032,7 +4032,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -4082,7 +4082,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -4132,7 +4132,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -4185,7 +4185,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -4237,7 +4237,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -4285,7 +4285,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -4381,7 +4381,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -4429,7 +4429,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -4565,7 +4565,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -4612,7 +4612,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -4660,7 +4660,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -4708,7 +4708,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -4758,7 +4758,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -4808,7 +4808,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -4858,7 +4858,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -4908,7 +4908,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -5002,7 +5002,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -5050,7 +5050,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -5101,7 +5101,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -5149,7 +5149,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -5197,7 +5197,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -5291,7 +5291,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -5341,7 +5341,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -5389,7 +5389,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -5440,7 +5440,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -5488,7 +5488,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -5540,7 +5540,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -5588,7 +5588,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -5640,7 +5640,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -5688,7 +5688,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -5738,7 +5738,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -5788,7 +5788,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -5882,7 +5882,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -5932,7 +5932,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -5980,7 +5980,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -6032,7 +6032,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -6082,7 +6082,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -6132,7 +6132,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -6230,7 +6230,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -6280,7 +6280,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -6328,7 +6328,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -6389,7 +6389,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -6481,7 +6481,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -6529,7 +6529,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -6577,7 +6577,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -6627,7 +6627,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -6679,7 +6679,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -6727,7 +6727,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -6817,7 +6817,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -6923,7 +6923,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -7017,7 +7017,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -7065,7 +7065,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -7115,7 +7115,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -7204,7 +7204,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -7254,7 +7254,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -7302,7 +7302,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -7398,7 +7398,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -7449,7 +7449,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -7499,7 +7499,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -7554,7 +7554,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -7604,7 +7604,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -7654,7 +7654,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -7704,7 +7704,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -7754,7 +7754,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -7804,7 +7804,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -7854,7 +7854,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -7905,7 +7905,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -7953,7 +7953,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -8005,7 +8005,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -8053,7 +8053,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -8105,7 +8105,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -8157,7 +8157,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -8210,7 +8210,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -8258,7 +8258,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -8356,7 +8356,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -8404,7 +8404,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -8454,7 +8454,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -8541,7 +8541,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -8589,7 +8589,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -8637,7 +8637,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -8689,7 +8689,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -8785,7 +8785,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -8835,7 +8835,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -8883,7 +8883,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -8933,7 +8933,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -8985,7 +8985,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -9033,7 +9033,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -9081,7 +9081,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -9142,7 +9142,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -9239,7 +9239,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -9289,7 +9289,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -9340,7 +9340,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -9390,7 +9390,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -9440,7 +9440,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -9532,7 +9532,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -9584,7 +9584,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -9680,7 +9680,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -9731,7 +9731,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -9781,7 +9781,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -9829,7 +9829,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -9877,7 +9877,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -10023,7 +10023,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -10073,7 +10073,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -10213,7 +10213,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -10263,7 +10263,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -10361,7 +10361,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -10411,7 +10411,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -10461,7 +10461,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -10509,7 +10509,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -10647,7 +10647,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -10695,7 +10695,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -10748,7 +10748,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -10805,10 +10805,8 @@
         "removed": false,
         "state": ""
       },
-      "rotation_since": "2026-12-07",
-      "rotation_weeks": [
-        "2026-12-07"
-      ],
+      "rotation_since": "",
+      "rotation_weeks": [],
       "school": "",
       "schools": [],
       "skills": [],
@@ -10850,7 +10848,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -10900,7 +10898,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -10951,7 +10949,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -11001,7 +10999,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -11049,7 +11047,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -11097,7 +11095,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -11147,7 +11145,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -11202,7 +11200,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -11252,7 +11250,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -11304,7 +11302,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -11354,7 +11352,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -11404,7 +11402,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -11455,7 +11453,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -11551,7 +11549,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -11602,7 +11600,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -11652,7 +11650,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -11702,7 +11700,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -11752,7 +11750,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -11806,7 +11804,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -11854,7 +11852,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -11946,7 +11944,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -11996,7 +11994,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -12048,7 +12046,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -12239,7 +12237,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -12291,7 +12289,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -12339,7 +12337,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -12387,7 +12385,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -12437,7 +12435,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -12485,7 +12483,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -12535,7 +12533,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -12585,7 +12583,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -12635,7 +12633,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -12731,7 +12729,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -12779,7 +12777,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -12827,7 +12825,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -12929,7 +12927,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -12979,7 +12977,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -13030,7 +13028,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -13078,7 +13076,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -13126,7 +13124,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -13176,7 +13174,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -13231,7 +13229,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -13283,7 +13281,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -13331,7 +13329,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -13383,7 +13381,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -13474,7 +13472,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -13524,7 +13522,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -13574,7 +13572,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -13664,7 +13662,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -13712,7 +13710,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -13764,7 +13762,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -13814,7 +13812,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -13862,7 +13860,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -13914,7 +13912,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -13964,7 +13962,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -14012,7 +14010,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -14062,7 +14060,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -14114,7 +14112,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -14164,7 +14162,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -14302,7 +14300,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -14352,7 +14350,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -14402,7 +14400,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -14543,7 +14541,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -14593,7 +14591,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -14641,7 +14639,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -14689,7 +14687,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -14737,7 +14735,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -14789,7 +14787,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -14842,7 +14840,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -14894,7 +14892,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -15075,7 +15073,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -15125,7 +15123,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -15215,7 +15213,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -15263,7 +15261,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -15311,7 +15309,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -15361,7 +15359,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -15585,7 +15583,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -15677,7 +15675,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -15729,7 +15727,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -15819,7 +15817,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -15871,7 +15869,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -15919,7 +15917,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -16016,7 +16014,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -16066,7 +16064,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -16114,7 +16112,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -16164,7 +16162,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -16214,7 +16212,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -16264,7 +16262,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -16361,7 +16359,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -16448,7 +16446,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -16498,7 +16496,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -16546,7 +16544,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -16596,7 +16594,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -16646,7 +16644,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -16694,7 +16692,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -16742,7 +16740,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -16834,7 +16832,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -16888,7 +16886,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -16934,7 +16932,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -16982,7 +16980,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -17079,7 +17077,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -17175,7 +17173,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -17228,7 +17226,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -17278,7 +17276,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -17377,7 +17375,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -17429,7 +17427,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -17479,7 +17477,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -17527,7 +17525,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -17575,7 +17573,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -17673,7 +17671,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -17721,7 +17719,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -17819,7 +17817,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -17874,7 +17872,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -17924,7 +17922,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -18064,7 +18062,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -18156,7 +18154,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -18210,7 +18208,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -18260,7 +18258,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -18310,7 +18308,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -18402,7 +18400,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -18452,7 +18450,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -18544,7 +18542,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -18642,7 +18640,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -18692,7 +18690,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -18742,7 +18740,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -18790,7 +18788,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -18838,7 +18836,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -18888,7 +18886,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -18939,7 +18937,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -18987,7 +18985,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -19037,7 +19035,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -19134,7 +19132,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -19228,7 +19226,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -19276,7 +19274,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -19326,7 +19324,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -19376,7 +19374,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -19428,7 +19426,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -19478,7 +19476,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -19526,7 +19524,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -19574,7 +19572,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -19625,7 +19623,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -19675,7 +19673,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -19775,7 +19773,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -19826,7 +19824,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -19876,7 +19874,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -19928,7 +19926,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -20018,7 +20016,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -20067,7 +20065,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -20165,7 +20163,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -20215,7 +20213,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -20263,7 +20261,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -20315,7 +20313,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -20493,7 +20491,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -20541,7 +20539,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -20591,7 +20589,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -20643,7 +20641,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -20693,7 +20691,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -20743,7 +20741,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -20793,7 +20791,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -20887,7 +20885,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -20937,7 +20935,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -20988,7 +20986,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -21036,7 +21034,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -21086,7 +21084,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -21134,7 +21132,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -21184,7 +21182,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -21232,7 +21230,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -21282,7 +21280,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -21369,7 +21367,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -21419,7 +21417,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -21467,7 +21465,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -21515,7 +21513,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -21565,7 +21563,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -21613,7 +21611,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -21661,7 +21659,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -21711,7 +21709,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -21761,7 +21759,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -21813,7 +21811,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -21863,7 +21861,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -21959,7 +21957,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -22010,7 +22008,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -22063,7 +22061,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -22113,7 +22111,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -22163,7 +22161,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -22213,7 +22211,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -22261,7 +22259,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -22311,7 +22309,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -22361,7 +22359,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -22413,7 +22411,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -22463,7 +22461,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -22511,7 +22509,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -22561,7 +22559,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -22611,7 +22609,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -22661,7 +22659,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -22709,7 +22707,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -22759,7 +22757,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -22809,7 +22807,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -22901,7 +22899,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -22954,7 +22952,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -23004,7 +23002,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -23100,7 +23098,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -23150,7 +23148,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -23200,7 +23198,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -23290,7 +23288,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -23340,7 +23338,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -23393,7 +23391,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -23448,7 +23446,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -23497,7 +23495,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -23592,7 +23590,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -23640,7 +23638,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -23690,7 +23688,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -23740,7 +23738,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -23788,7 +23786,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -23838,7 +23836,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -23888,7 +23886,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -23936,7 +23934,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -23986,7 +23984,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -24034,7 +24032,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -24087,7 +24085,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -24135,7 +24133,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -24189,7 +24187,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -24239,7 +24237,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -24287,7 +24285,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -24385,7 +24383,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -24479,7 +24477,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -24527,7 +24525,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -24577,7 +24575,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -24677,7 +24675,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -24725,7 +24723,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -24773,7 +24771,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -24865,7 +24863,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -24916,7 +24914,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -24968,7 +24966,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -25022,7 +25020,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -25070,7 +25068,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -25118,7 +25116,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -25169,7 +25167,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -25219,7 +25217,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -25270,7 +25268,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -25320,7 +25318,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -25416,7 +25414,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -25556,7 +25554,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -25655,7 +25653,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -25705,7 +25703,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -25755,7 +25753,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -25805,7 +25803,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -25855,7 +25853,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -25905,7 +25903,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -25955,7 +25953,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26010,7 +26008,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26058,7 +26056,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26108,7 +26106,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26158,7 +26156,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26210,7 +26208,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26262,7 +26260,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26310,7 +26308,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26362,7 +26360,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26413,7 +26411,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26461,7 +26459,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26511,7 +26509,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26559,7 +26557,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26609,7 +26607,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26660,7 +26658,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26708,7 +26706,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26758,7 +26756,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26808,7 +26806,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26856,7 +26854,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26904,7 +26902,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -26954,7 +26952,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -27005,7 +27003,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -27055,7 +27053,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -27105,7 +27103,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -27157,7 +27155,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,
@@ -27210,7 +27208,7 @@
       "removed_since": "",
       "rotation": {
         "access": "rotation",
-        "featured": false,
+        "featured": true,
         "in_rotation": true,
         "remaining_supply": null,
         "removed": false,

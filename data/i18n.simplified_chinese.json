@@ -94,6 +94,14 @@
     }
   },
   "language": "simplified_chinese",
+  "limited_sets": {
+    "chinese_new_year27": "Lunar Flames",
+    "halloween26": "万圣血月",
+    "pop26": "波斯王子",
+    "thanksgiving26": "感恩节金色丰收",
+    "winter27": "Winter's Wrath",
+    "xmas26": "节日卡包盛会"
+  },
   "rarities": {
     "Common": "普通",
     "Epic": "史诗",
@@ -172,6 +180,7 @@
     "sort_rarity": "稀有度",
     "sort_release": "版本",
     "special_access": "特殊获取",
+    "special_packs": "特殊卡包",
     "standard_art": "标准卡面",
     "subtype": "子类型",
     "timeline": "时间线",

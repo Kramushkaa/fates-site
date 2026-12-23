@@ -913,8 +913,11 @@
         "card.unit.zefiria_windchaser.name"
       ],
       "left": [],
-      "limited": {
-        "card.hero.nur.name": 725
+      "limited": [
+        "card.hero.nur.name"
+      ],
+      "limited_sets": {
+        "card.hero.nur.name": "thanksgiving26"
       },
       "observed_at": "2026-11-27",
       "released_editions": [
@@ -1851,8 +1854,11 @@
         "card.unit.zefiria_windchaser.name"
       ],
       "left": [],
-      "limited": {
-        "card.hero.nur.name": 638
+      "limited": [
+        "card.hero.nur.name"
+      ],
+      "limited_sets": {
+        "card.hero.nur.name": "thanksgiving26"
       },
       "observed_at": "2026-11-27",
       "released_editions": [
@@ -1870,8 +1876,7 @@
         "card.spell.neutral.the_last_stand.name",
         "card.unit.arcane_sharpshooter.name",
         "card.unit.pao_scout.name",
-        "card.unit.pao_veteran.name",
-        "card.unit.sargon.name"
+        "card.unit.pao_veteran.name"
       ],
       "date": "2026-12-07",
       "detected_at": "2026-12-07",
@@ -2243,7 +2248,6 @@
         "card.unit.rotting_mummy.name",
         "card.unit.rotting_zombie.name",
         "card.unit.sandalphon_lord_of_power.name",
-        "card.unit.sargon.name",
         "card.unit.scattershot_marksman.name",
         "card.unit.scholar.name",
         "card.unit.sellsword_thug.name",
@@ -2802,8 +2806,11 @@
         "card.unit.zefiria_windchaser.name"
       ],
       "left": [],
-      "limited": {
-        "card.unit.sargon.name": 863
+      "limited": [
+        "card.unit.sargon.name"
+      ],
+      "limited_sets": {
+        "card.unit.sargon.name": "pop26"
       },
       "observed_at": "2026-12-07T14:06:48",
       "released_editions": [
@@ -3821,13 +3828,16 @@
         "card.unit.yukiko_seeker_of_honor.name",
         "card.unit.zefiria_windchaser.name"
       ],
-      "left": [
-        "card.unit.sargon.name"
+      "left": [],
+      "limited": [
+        "card.unit.abyssal_lord.name",
+        "card.unit.ghost_dragon.name",
+        "card.unit.glyph_carved_golem.name"
       ],
-      "limited": {
-        "card.unit.abyssal_lord.name": 682,
-        "card.unit.ghost_dragon.name": 711,
-        "card.unit.glyph_carved_golem.name": 683
+      "limited_sets": {
+        "card.unit.abyssal_lord.name": "xmas26",
+        "card.unit.ghost_dragon.name": "xmas26",
+        "card.unit.glyph_carved_golem.name": "xmas26"
       },
       "observed_at": "2026-12-22T14:35:54",
       "released_editions": [
@@ -4925,7 +4935,8 @@
         "card.unit.zefiria_windchaser.name"
       ],
       "left": [],
-      "limited": {},
+      "limited": [],
+      "limited_sets": {},
       "observed_at": "2026-12-22T17:59:28",
       "released_editions": [
         "card_edition_set_01_origin"

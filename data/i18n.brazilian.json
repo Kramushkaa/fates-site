@@ -94,6 +94,14 @@
     }
   },
   "language": "brazilian",
+  "limited_sets": {
+    "chinese_new_year27": "Lunar Flames",
+    "halloween26": "Lua de Sangue do Dia das Bruxas",
+    "pop26": "Príncipe da Pérsia",
+    "thanksgiving26": "Colheita Dourada de Ação de Graças",
+    "winter27": "Winter's Wrath",
+    "xmas26": "Festival de Pacotes de Festas"
+  },
   "rarities": {
     "Common": "Comum",
     "Epic": "Épica",
@@ -172,6 +180,7 @@
     "sort_rarity": "Raridade",
     "sort_release": "Versão",
     "special_access": "Acesso especial",
+    "special_packs": "Pacotes especiais",
     "standard_art": "Arte padrão",
     "subtype": "Subtipo",
     "timeline": "Linha do tempo",

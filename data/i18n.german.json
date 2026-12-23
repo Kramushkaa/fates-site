@@ -94,6 +94,14 @@
     }
   },
   "language": "german",
+  "limited_sets": {
+    "chinese_new_year27": "Lunar Flames",
+    "halloween26": "Halloween-Blutmond",
+    "pop26": "Prinz von Persien",
+    "thanksgiving26": "Goldenes Erntedankfest",
+    "winter27": "Winter's Wrath",
+    "xmas26": "Feiertagspaketfest"
+  },
   "rarities": {
     "Common": "Gewöhnlich",
     "Epic": "Episch",
@@ -172,6 +180,7 @@
     "sort_rarity": "Seltenheit",
     "sort_release": "Release",
     "special_access": "Sonderzugang",
+    "special_packs": "Sonderpakete",
     "standard_art": "Standardgrafik",
     "subtype": "Untertyp",
     "timeline": "Zeitlinie",
