@@ -94,14 +94,6 @@
     }
   },
   "language": "french",
-  "limited_sets": {
-    "chinese_new_year27": "Lunar Flames",
-    "halloween26": "Halloween : Lune sanglante",
-    "pop26": "Prince of Persia",
-    "thanksgiving26": "Moisson d'or pour Thanksgiving",
-    "winter27": "Winter's Wrath",
-    "xmas26": "Avalanche de packs des fêtes"
-  },
   "rarities": {
     "Common": "Ordinaire",
     "Epic": "Épique",
@@ -180,7 +172,6 @@
     "sort_rarity": "Rareté",
     "sort_release": "Version",
     "special_access": "Accès spécial",
-    "special_packs": "Packs spéciaux",
     "standard_art": "Art standard",
     "subtype": "Sous-type",
     "timeline": "Chronologie",

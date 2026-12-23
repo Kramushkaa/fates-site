@@ -94,14 +94,6 @@
     }
   },
   "language": "italian",
-  "limited_sets": {
-    "chinese_new_year27": "Lunar Flames",
-    "halloween26": "Luna di sangue di Halloween",
-    "pop26": "Principe di Persia",
-    "thanksgiving26": "Raccolto d'oro del Ringraziamento",
-    "winter27": "Winter's Wrath",
-    "xmas26": "Pacchetti festivi"
-  },
   "rarities": {
     "Common": "Comune",
     "Epic": "Epica",
@@ -180,7 +172,6 @@
     "sort_rarity": "Rarità",
     "sort_release": "Versione",
     "special_access": "Accesso speciale",
-    "special_packs": "Pacchetti speciali",
     "standard_art": "Arte standard",
     "subtype": "Sottotipo",
     "timeline": "Cronologia",

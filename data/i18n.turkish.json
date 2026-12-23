@@ -94,14 +94,6 @@
     }
   },
   "language": "turkish",
-  "limited_sets": {
-    "chinese_new_year27": "Lunar Flames",
-    "halloween26": "Cadılar Bayramı Kanlı Ay",
-    "pop26": "Pers Prensi",
-    "thanksgiving26": "Şükran Günü Altın Hasadı",
-    "winter27": "Winter's Wrath",
-    "xmas26": "Tatil Paketi Festivali"
-  },
   "rarities": {
     "Common": "Yaygın",
     "Epic": "Destansı",
@@ -180,7 +172,6 @@
     "sort_rarity": "Nadirlik",
     "sort_release": "Sürüm",
     "special_access": "Özel erişim",
-    "special_packs": "Özel paketler",
     "standard_art": "Standart görsel",
     "subtype": "Alt tür",
     "timeline": "Zaman çizelgesi",

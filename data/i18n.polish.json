@@ -94,14 +94,6 @@
     }
   },
   "language": "polish",
-  "limited_sets": {
-    "chinese_new_year27": "Lunar Flames",
-    "halloween26": "Halloweenowy Krwawy Księżyc",
-    "pop26": "Książę Persji",
-    "thanksgiving26": "Święto Dziękczynienia – Złote Żniwa",
-    "winter27": "Winter's Wrath",
-    "xmas26": "Świąteczny festiwal pakietów"
-  },
   "rarities": {
     "Common": "Pospolita",
     "Epic": "Epicka",
@@ -180,7 +172,6 @@
     "sort_rarity": "Rzadkość",
     "sort_release": "Wydanie",
     "special_access": "Dostęp specjalny",
-    "special_packs": "Specjalne paczki",
     "standard_art": "Standardowa grafika",
     "subtype": "Podtyp",
     "timeline": "Oś czasu",

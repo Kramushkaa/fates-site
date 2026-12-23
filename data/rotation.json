@@ -916,9 +916,6 @@
       "limited": [
         "card.hero.nur.name"
       ],
-      "limited_sets": {
-        "card.hero.nur.name": "thanksgiving26"
-      },
       "observed_at": "2026-11-27",
       "released_editions": [
         "card_edition_set_01_origin"
@@ -1857,9 +1854,6 @@
       "limited": [
         "card.hero.nur.name"
       ],
-      "limited_sets": {
-        "card.hero.nur.name": "thanksgiving26"
-      },
       "observed_at": "2026-11-27",
       "released_editions": [
         "card_edition_set_01_origin"
@@ -2809,9 +2803,6 @@
       "limited": [
         "card.unit.sargon.name"
       ],
-      "limited_sets": {
-        "card.unit.sargon.name": "pop26"
-      },
       "observed_at": "2026-12-07T14:06:48",
       "released_editions": [
         "card_edition_set_01_origin"
@@ -3834,11 +3825,6 @@
         "card.unit.ghost_dragon.name",
         "card.unit.glyph_carved_golem.name"
       ],
-      "limited_sets": {
-        "card.unit.abyssal_lord.name": "xmas26",
-        "card.unit.ghost_dragon.name": "xmas26",
-        "card.unit.glyph_carved_golem.name": "xmas26"
-      },
       "observed_at": "2026-12-22T14:35:54",
       "released_editions": [
         "card_edition_set_01_origin"
@@ -4936,7 +4922,6 @@
       ],
       "left": [],
       "limited": [],
-      "limited_sets": {},
       "observed_at": "2026-12-22T17:59:28",
       "released_editions": [
         "card_edition_set_01_origin"

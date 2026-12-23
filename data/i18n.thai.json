@@ -94,14 +94,6 @@
     }
   },
   "language": "thai",
-  "limited_sets": {
-    "chinese_new_year27": "Lunar Flames",
-    "halloween26": "จันทราโลหิตฮาโลวีน",
-    "pop26": "เจ้าชายแห่งเปอร์เซีย",
-    "thanksgiving26": "เทศกาลเก็บเกี่ยวสีทองวันขอบคุณพระเจ้า",
-    "winter27": "Winter's Wrath",
-    "xmas26": "Holiday Packfest"
-  },
   "rarities": {
     "Common": "ทั่วไป",
     "Epic": "อลังการ",
@@ -180,7 +172,6 @@
     "sort_rarity": "ความหายาก",
     "sort_release": "รีลีส",
     "special_access": "เข้าถึงพิเศษ",
-    "special_packs": "แพ็กพิเศษ",
     "standard_art": "ภาพมาตรฐาน",
     "subtype": "ประเภทย่อย",
     "timeline": "ไทม์ไลน์",

@@ -94,14 +94,6 @@
     }
   },
   "language": "english",
-  "limited_sets": {
-    "chinese_new_year27": "Lunar Flames",
-    "halloween26": "Halloween Blood Moon",
-    "pop26": "Prince of Persia",
-    "thanksgiving26": "Thanksgiving Golden Harvest",
-    "winter27": "Winter's Wrath",
-    "xmas26": "Holiday Packfest"
-  },
   "rarities": {
     "Common": "Common",
     "Epic": "Epic",
@@ -180,7 +172,6 @@
     "sort_rarity": "Rarity",
     "sort_release": "Release",
     "special_access": "Special access",
-    "special_packs": "Special packs",
     "standard_art": "Standard art",
     "subtype": "Subtype",
     "timeline": "Timeline",
