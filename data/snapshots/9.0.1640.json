@@ -6621,7 +6621,15 @@
         {
           "field": "desc",
           "new": "Destroy target friendly creature.\nDraw 2 cards.",
-          "old": "Destroy target friendly creature to draw 2 cards."
+          "new_i18n": {
+            "english": "Destroy target friendly creature.\nDraw 2 cards.",
+            "russian": "Уничтожает выбранное союзное существо.\nВы берете 2 карты."
+          },
+          "old": "Destroy target friendly creature to draw 2 cards.",
+          "old_i18n": {
+            "english": "Destroy target friendly creature to draw 2 cards.",
+            "russian": "Вы уничтожаете выбранное союзное существо и берете 2 карты."
+          }
         }
       ],
       "name_key": "card.spell.dark.soulreaver.name"

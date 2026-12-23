@@ -5738,7 +5738,35 @@
         {
           "field": "desc",
           "new": "Give Immune to Spells to target character this round.\nDraw 1 card.",
-          "old": "Give Immune to Spells to target character until end of round."
+          "new_i18n": {
+            "brazilian": "Conceda Imune a feitiços ao personagem-alvo nesta rodada.\nCompre 1 carta.",
+            "english": "Give Immune to Spells to target character this round.\nDraw 1 card.",
+            "french": "Donne Immunité contre les sorts au personnage ciblé jusqu'à la fin de la manche.\nPiochez 1 carte.",
+            "german": "Verleiht dem Zielcharakter in dieser Runde Immun gegen Zauber.\nZiehe 1 Karte.",
+            "italian": "Conferisci Immune agli incantesimi al personaggio bersaglio per questo round.\nPesca 1 carta.",
+            "japanese": "対象のキャラクターにこのラウンド中呪文無効を付与する。\nカードを1枚引く。",
+            "korean": "이번 라운드 동안 대상 캐릭터에게 주문 면역을 부여합니다.\n카드 1장을 뽑습니다.",
+            "polish": "Do końca rundy przyznajesz wybranej postaci odporność na zaklęcia.\nDobierasz 1 kartę.",
+            "russian": "Дает выбранному персонажу иммунитет к заклинаниям до конца раунда.\nВы берете 1 карту.",
+            "spanish": "Proporciona Inmunidad a hechizos al personaje objetivo en esta ronda.\nRoba 1 carta.",
+            "thai": "มอบต้านทานคาถาให้ตัวละครเป้าหมายในรอบนี้\nจั่วการ์ด 1 ใบ",
+            "turkish": "Hedef karaktere bu tur için Büyülere Karşı Bağışıklık ver.\n1 kart çek."
+          },
+          "old": "Give Immune to Spells to target character until end of round.",
+          "old_i18n": {
+            "brazilian": "Conceda Imune a feitiços ao personagem-alvo até o final da rodada.",
+            "english": "Give Immune to Spells to target character until end of round.",
+            "french": "Donne Immunité contre les sorts au personnage ciblé jusqu'à la fin de la manche.",
+            "german": "Verleiht dem Zielcharakter Immunität gegen Zauber bis zum Ende der Runde.",
+            "italian": "Conferisci Immune agli incantesimi al personaggio bersaglio fino alla fine del round.",
+            "japanese": "ラウンド終了時まで、ターゲットキャラクターに呪文無効を与える。",
+            "korean": "라운드 종료 시까지 대상 캐릭터에게 주문 면역을 부여합니다.",
+            "polish": "Do końca rundy przyznajesz wybranej postaci odporność na zaklęcia.",
+            "russian": "Дает выбранному персонажу иммунитет к заклинаниям до конца раунда.",
+            "spanish": "Proporciona Inmunidad a hechizos al personaje objetivo hasta el final de la ronda.",
+            "thai": "มอบต้านทานคาถาให้กับตัวละครเป้าหมายจนถึงจบรอบ",
+            "turkish": "Tur sonuna kadar hedef karaktere Büyülere Karşı Bağışık ver."
+          }
         }
       ],
       "name_key": "card.spell.prime.arcane_armor.name"
@@ -5783,7 +5811,35 @@
         {
           "field": "desc",
           "new": "Deploy: Give +2 Health to adjacent Elemental creatures.",
-          "old": "Deploy: Restore 3 Health to Adjacent Elemental creatures."
+          "new_i18n": {
+            "brazilian": "Posicionar: Conceda +2 de Vida às criaturas Elementais adjacentes.",
+            "english": "Deploy: Give +2 Health to adjacent Elemental creatures.",
+            "french": "Déploiement : Donne +2 Santé aux créatures élémentaires adjacentes.",
+            "german": "Einsatz: Verleiht angrenzenden Elementarkreaturen +2 Lebenspunkte.",
+            "italian": "Schieramento: Conferisci +2 Salute alle creature elementali adiacenti.",
+            "japanese": "配備：隣接するエレメンタルクリーチャーのライフが2増加する。",
+            "korean": "배치: 인접한 정령 생물에게 생명력을 +2 부여합니다.",
+            "polish": "Rozmieszczenie: przyznajesz +2 pkt. zdrowia sąsiadującym żywiołakom.",
+            "russian": "Размещение: дает +2 к здоровью соседним элементалям.",
+            "spanish": "Despliegue: Proporciona +2 de salud a las criaturas elementales cercanas.",
+            "thai": "วางพล: มอบพลังชีวิต +2 ให้กับสิ่งมีชีวิตธาตุที่อยู่ติดกัน",
+            "turkish": "Yerleştirme: Bitişiğindeki Elementsel yaratıklara +2 Can ver."
+          },
+          "old": "Deploy: Restore 3 Health to Adjacent Elemental creatures.",
+          "old_i18n": {
+            "brazilian": "Posicionar: Restaure 3 de Vida de criaturas Elementais adjacentes.",
+            "english": "Deploy: Restore 3 Health to Adjacent Elemental creatures.",
+            "french": "Déploiement : Soigne 3 points de vie aux créatures élémentaires adjacentes.",
+            "german": "Einsatz: Angrenzende Elementarkreaturen stellen 3 Lebenspunkte wieder her.",
+            "italian": "Schieramento: ripristina 3 Salute alle creature elementali adiacenti.",
+            "japanese": "配備：隣接するエレメンタルクリーチャーのライフを3回復する。",
+            "korean": "배치: 인접한 정령 생물의 생명력을 3 회복합니다.",
+            "polish": "Rozmieszczenie: przywracasz 3 pkt. zdrowia sąsiadującym żywiołakom.",
+            "russian": "Размещение: восстанавливает 3 ед. здоровья соседним элементалям.",
+            "spanish": "Despliegue: Restaura 3 de salud a las criaturas cercanas.",
+            "thai": "วางพล: ฟื้นฟูพลังชีวิต 3 หน่วยให้กับสิ่งมีชีวิตธาตุที่อยู่ติดกัน",
+            "turkish": "Yerleştirme: Yakındaki Elementsel yaratığa 3 Can geri kazandır."
+          }
         }
       ],
       "name_key": "card.unit.dryad.name"

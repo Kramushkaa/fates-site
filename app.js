@@ -755,8 +755,31 @@
     return esc(changeValue(field, value));
   }
 
+  // Text changes carry per-language old/new strings.  Use the current
+  // language when it changed; otherwise fall back to English (if English
+  // changed) or hide the row when only other languages were touched.
+  function localizedTextField(change) {
+    const field = change.field;
+    if (field !== "desc" && field !== "name") return change;
+    const oldMap = change.old_i18n || {};
+    const newMap = change.new_i18n || {};
+    if (Object.prototype.hasOwnProperty.call(oldMap, LANG)
+        && Object.prototype.hasOwnProperty.call(newMap, LANG)) {
+      return Object.assign({}, change, {
+        old: oldMap[LANG],
+        new: newMap[LANG],
+      });
+    }
+    if (change.old === change.new) return null;
+    return change;
+  }
+
+  function localizedFields(fields) {
+    return (fields || []).map(localizedTextField).filter(Boolean);
+  }
+
   function renderChangeList(fields) {
-    return fields.map((change) => {
+    return localizedFields(fields).map((change) => {
       const field = change.field;
       if (field === "desc" || field === "name") {
         return `<div class="change-row text-change">
@@ -800,7 +823,10 @@
     const changes = [];
     (RELEASES || []).forEach((release) => {
       const change = (release.changes || []).find((item) => item.name_key === card.name_key);
-      if (change) changes.push({ release, fields: change.fields });
+      if (change) {
+        const fields = localizedFields(change.fields);
+        if (fields.length) changes.push({ release, fields });
+      }
     });
 
     const rotationEvents = (ROTATION.entries || []).filter((event) =>
@@ -969,7 +995,11 @@
   }
 
   function releaseEvent(release) {
-    const changeItems = (release.changes || []).map((change) => `
+    const visibleChanges = (release.changes || []).map((change) => {
+      const fields = localizedFields(change.fields);
+      return fields.length ? Object.assign({}, change, { fields }) : null;
+    }).filter(Boolean);
+    const changeItems = visibleChanges.map((change) => `
       <li>
         <div class="change-card">${cardLink(change.name_key)}</div>
         ${renderChangeList(change.fields)}
@@ -984,7 +1014,7 @@
         <h3>${esc(t("game_update"))} ${esc(release.version)} ${buildNote}</h3>
         <div class="event-meta">
           <span>${release.card_count} ${esc(t("cards"))}</span>
-          <span>${release.change_count} ${esc(t("changes"))}</span>
+          <span>${visibleChanges.length} ${esc(t("changes"))}</span>
           ${release.removed.length ? `<span class="bad-text">−${release.removed.length}</span>` : ""}
           ${availabilityNote}
         </div>
