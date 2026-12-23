@@ -920,13 +920,7 @@
       "released_editions": [
         "card_edition_set_01_origin"
       ],
-      "removed": [
-        "card.building.soul_spire.name",
-        "card.spell.dark.a_life_for_a_life.name",
-        "card.unit.minotaur_brute.name",
-        "card.unit.sargon.name",
-        "card.unit.warden_inquisitor.name"
-      ],
+      "removed": [],
       "removed_added": [],
       "restored": [],
       "revision": 1,
@@ -4936,37 +4930,7 @@
       "released_editions": [
         "card_edition_set_01_origin"
       ],
-      "removed": [
-        "card.artifact.helmet_of_the_naga_lord.name",
-        "card.building.hidden_temple.name",
-        "card.building.holy_lighthouse.name",
-        "card.building.kabuki_dojo.name",
-        "card.building.mass_grave.name",
-        "card.spell.air.storm_arrows.name",
-        "card.spell.dark.bone_to_bone.name",
-        "card.spell.light.cleanse.name",
-        "card.spell.neutral.reserves.name",
-        "card.spell.prime.soul_syphon.name",
-        "card.spell.water.clashing_tides.name",
-        "card.spell.water.focused_mind.name",
-        "card.unit.coral_priestess.name",
-        "card.unit.fire_goat.name",
-        "card.unit.hatching_breeder.name",
-        "card.unit.honor_bound_kami.name",
-        "card.unit.kabuki_sentry.name",
-        "card.unit.kabuki_tei.name",
-        "card.unit.madcap_imp.name",
-        "card.unit.naga_tide_master.name",
-        "card.unit.naga_warrior.name",
-        "card.unit.okane_no_okane.name",
-        "card.unit.shalan_voice_of_the_lotus.name",
-        "card.unit.shanriya_guard.name",
-        "card.unit.shinje_warrior.name",
-        "card.unit.shinobi_blackmailer.name",
-        "card.unit.shinobi_gunshi.name",
-        "card.unit.shinobi_whisperer.name",
-        "card.unit.venerable_kappa.name"
-      ],
+      "removed": [],
       "removed_added": [],
       "restored": [],
       "revision": 1,

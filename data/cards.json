@@ -1036,7 +1036,7 @@
       "payday": 2,
       "rarity": "Rare",
       "related": [],
-      "removed_since": "2026-11-24",
+      "removed_since": "",
       "rotation": {
         "access": "rotation",
         "featured": false,
@@ -1238,14 +1238,14 @@
       "payday": 2,
       "rarity": "Epic",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -1736,14 +1736,14 @@
           "slug": "unit_skeleton"
         }
       ],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -2134,14 +2134,14 @@
           "slug": "unit_skeleton"
         }
       ],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -2276,14 +2276,14 @@
       "payday": 2,
       "rarity": "Rare",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -2807,14 +2807,14 @@
       "payday": 2,
       "rarity": "Rare",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -3689,14 +3689,14 @@
       "payday": 2,
       "rarity": "Common",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -4334,14 +4334,14 @@
       "payday": 2,
       "rarity": "Common",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -4518,14 +4518,14 @@
       "payday": 2,
       "rarity": "Rare",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -7351,14 +7351,14 @@
       "payday": 1,
       "rarity": "Rare",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -8307,14 +8307,14 @@
       "payday": 2,
       "rarity": "Common",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -9487,14 +9487,14 @@
       "payday": 2,
       "rarity": "Epic",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -10796,7 +10796,7 @@
       "payday": 2,
       "rarity": "Legendary",
       "related": [],
-      "removed_since": "2026-11-24",
+      "removed_since": "",
       "rotation": {
         "access": "special",
         "featured": false,
@@ -11899,14 +11899,14 @@
       "payday": 2,
       "rarity": "Rare",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -12093,14 +12093,14 @@
       "payday": 2,
       "rarity": "Epic",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -12192,14 +12192,14 @@
           "slug": "unit_vindicator"
         }
       ],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -12875,14 +12875,14 @@
       "payday": 2,
       "rarity": "Rare",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -13619,14 +13619,14 @@
       "payday": 2,
       "rarity": "Rare",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -14980,14 +14980,14 @@
       "payday": 1,
       "rarity": "Common",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -15406,14 +15406,14 @@
       "payday": 2,
       "rarity": "Common",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -15536,14 +15536,14 @@
       "payday": 3,
       "rarity": "Legendary",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -15774,14 +15774,14 @@
       "payday": 2,
       "rarity": "Common",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -16787,14 +16787,14 @@
       "payday": 2,
       "rarity": "Rare",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -16831,7 +16831,7 @@
       "payday": 2,
       "rarity": "Common",
       "related": [],
-      "removed_since": "2026-11-24",
+      "removed_since": "",
       "rotation": {
         "access": "rotation",
         "featured": false,
@@ -17328,14 +17328,14 @@
           "slug": "unit_breeder_larva"
         }
       ],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -18499,14 +18499,14 @@
       "payday": 2,
       "rarity": "Common",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -19181,14 +19181,14 @@
       "payday": 2,
       "rarity": "Legendary",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -19973,14 +19973,14 @@
       "payday": 2,
       "rarity": "Legendary",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -20015,7 +20015,7 @@
       "payday": 2,
       "rarity": "Common",
       "related": [],
-      "removed_since": "2026-11-24",
+      "removed_since": "",
       "rotation": {
         "access": "rotation",
         "featured": false,
@@ -20362,14 +20362,14 @@
       "payday": 2,
       "rarity": "Rare",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -22608,7 +22608,7 @@
       "payday": 2,
       "rarity": "Legendary",
       "related": [],
-      "removed_since": "2026-11-24",
+      "removed_since": "",
       "rotation": {
         "access": "rotation",
         "featured": false,
@@ -24434,14 +24434,14 @@
       "payday": 2,
       "rarity": "Common",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -25369,14 +25369,14 @@
       "payday": 2,
       "rarity": "Rare",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
@@ -25605,14 +25605,14 @@
       "payday": 2,
       "rarity": "Common",
       "related": [],
-      "removed_since": "2026-12-22",
+      "removed_since": "",
       "rotation": {
         "access": "unavailable",
         "featured": false,
         "in_rotation": false,
         "remaining_supply": null,
-        "removed": true,
-        "state": "Removed"
+        "removed": false,
+        "state": "UpcomingSet"
       },
       "rotation_since": "",
       "rotation_weeks": [],
