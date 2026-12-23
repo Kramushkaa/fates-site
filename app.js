@@ -76,6 +76,7 @@
     faction_inferno: "spr_ui_menu_icon_faction_inferno.png",
     faction_necropolis: "spr_ui_menu_icon_faction_necro.png",
     faction_neutral: "spr_ui_menu_icon_faction_neutral.png",
+    faction_sanctuary: "spr_ui_menu_icon_faction_sanctuary.png",
     faction_stronghold: "spr_ui_menu_icon_faction_stronghold.png",
     faction_sylvan: "spr_ui_menu_icon_faction_sylvan.png",
   };
