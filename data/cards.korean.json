@@ -1,6 +1,5 @@
 {
   "texts": {
-    "A wave of supernatural cold sweeps across the battlefield, freezing courage as surely as it freezes flesh.": "",
     "Amulet of Health": "",
     "Arcane Bracelet": "",
     "At the end of the round, Shelve 2. You may only play 2 cards per round while this is in play.": "",
@@ -8,9 +7,7 @@
     "At the start of the fight, give +1 Health to a random friendly creature.": "",
     "Clashing tides": "",
     "Cold Fear": "",
-    "Creatures with 2 Atk or below cannot attack this round.": "",
     "Deal 1 damage to target entity.": "",
-    "Deal 2 damage to all Creatures": "",
     "Deal 2 damage to target creature. Deal 2 damage again if the target is a Demon or an Undead.": "",
     "Deploy: Banish target opponent creature that cost 3 or less. Summon a copy of it.": "",
     "Discard your hand, draw as many cards.": "",
@@ -32,7 +29,6 @@
     "Target creature gains 'Luck: Deal 3 extra damages.' until end of round.<br>Draw 1 card.": "",
     "Twilight": "",
     "Visions": "",
-    "When opposing currents collide, even the strongest warriors are dragged beneath the fury of the waters.": "",
     "Word of Light": "",
     "card.artifact.amulet_of_necromancy.desc": "언데드 생물을 소환할 때마다 그 생물의 공격력이 +2 증가합니다.",
     "card.artifact.amulet_of_necromancy.lore": "사령술사가 선호하는 음울한 부적입니다. 오래전에 사라진 영혼의 희미한 메아리를 속삭여 착용자와 죽음 사이의 유대를 강화합니다.",
@@ -697,7 +693,7 @@
     "card.unit.acamas_champion_of_the_bloodhorn.desc": "[k]배치:[/k] 아군 캐릭터가 두 번에 걸쳐 즉시 [k]격분[/k]합니다.",
     "card.unit.acamas_champion_of_the_bloodhorn.lore": "최초로 만들어진 사이클롭스 중 하나인 아카마스는 그 어떤 사슬로도 막을 수 없는 분노로 전사들을 전장에 몰아넣습니다.\n\"고통은 승리의 북소리다.\"",
     "card.unit.acamas_champion_of_the_bloodhorn.name": "블러드혼의 챔피언, 아카마스",
-    "card.unit.adventure.wretched_ghoul_02.desc": "[k]타격: 기절[/k]",
+    "card.unit.adventure.wretched_ghoul_03.desc": "[k]주문 면역[/k]",
     "card.unit.adventure.wretched_ghoul_04.desc": "[k]가르기[/k]",
     "card.unit.agyn_mercenary.desc": "라운드 종료 시, 사용하지 않은 금 하나당 +1/+1을 얻습니다.",
     "card.unit.agyn_mercenary.lore": "아긴 반도의 사막 전투에서 단련된 이 전사들은 돈을 위해 싸우지만, 결코 명예는 버리지 않습니다.\n\"돈도 좋지만, 복수가 더 달콤하지.\"",

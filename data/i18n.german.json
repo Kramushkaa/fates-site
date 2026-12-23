@@ -24,33 +24,73 @@
       "desc": "Kann zweimal angreifen.",
       "name": "Doppelangriff"
     },
+    "battle_cry_keyword": {
+      "desc": "Löse beim Spielen folgenden Effekt aus.",
+      "name": "Einsetzen"
+    },
     "cleave_keyword": {
       "desc": "Angriffe beschädigen auch angrenzende Einheiten.",
       "name": "Flächenschlag"
+    },
+    "death_rattle_keyword": {
+      "desc": "Löse den folgenden Effekt aus, wenn diese Einheit stirbt.",
+      "name": "Tod"
     },
     "fly_keyword": {
       "desc": "Kann nicht von Charakteren angegriffen werden, die nicht die Fähigkeiten Fliegen oder Fernkampf besitzen.",
       "name": "Fliegen"
     },
+    "fragile_keyword": {
+      "desc": "Diese Karte wird zerstört, wenn sie angreift, durch einen Angriff Schaden erleidet oder am Ende der Runde.",
+      "name": "Zerbrechlich"
+    },
+    "holy_shield_keyword": {
+      "desc": "Absorbiere den nächsten Schaden.",
+      "name": "Heiliger Schild"
+    },
+    "immune_to_retaliation_keyword": {
+      "desc": "Wenn dieser Charakter angreift, kann das Ziel sich nicht wehren.",
+      "name": "Immun gegen Vergeltung"
+    },
     "lifeleech_keyword": {
       "desc": "Die Lebenspunkte werden um den verursachten Schaden wiederhergestellt.",
       "name": "Lebensraub"
+    },
+    "onkill_keyword": {
+      "desc": "Wird ausgelöst, wenn dieser Charakter eine Kreatur zerstört.",
+      "name": "Töten"
     },
     "ranged_keyword": {
       "desc": "Kann angreifen, ohne Vergeltung zu befürchten. Kann Charaktere mit Fliegen angreifen.",
       "name": "Fernkampf"
     },
+    "resurrection_keyword": {
+      "desc": "",
+      "name": "Resurrection"
+    },
     "spell_immune_keyword": {
       "desc": "Immun gegen alle Zaubereffekte und Schadensarten, egal ob sie von Verbündeten oder Gegnern gewirkt werden.",
       "name": "Immun gegen Zauber"
+    },
+    "stealth_keyword": {
+      "desc": "Kann nicht von Zaubern und Effekten anvisiert werden und ist nicht angreifbar.\nWird entfernt, wenn die Einheit angreift oder Schaden erleidet oder wenn der Zug endet.",
+      "name": "Tarnung"
     },
     "stun_touch_keyword": {
       "desc": "Betäubte Charaktere können bis zum Ende der Runde weder angreifen, sich wehren noch aktiviert werden.",
       "name": "Betäuben"
     },
+    "surge_keyword": {
+      "desc": "Kann während der Kampfphase aus der Hand gespielt werden.",
+      "name": "Aufbruch"
+    },
     "taunt_keyword": {
       "desc": "Gegnerische Charaktere müssen zuerst Charaktere mit Beschützer angreifen.",
       "name": "Beschützer"
+    },
+    "unstoppable_keyword": {
+      "desc": "Kann beim Angreifen die Effekte von Beschützern ignorieren.",
+      "name": "Unaufhaltsam"
     }
   },
   "language": "german",

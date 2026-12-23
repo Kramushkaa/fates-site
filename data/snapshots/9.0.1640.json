@@ -1,78 +1,48 @@
 {
   "added": [
     "card.artifact.evercold_icicle.name",
-    "card.artifact.helmet_of_the_naga_lord.name",
-    "card.artifact.libram_of_last_rites.name",
     "card.artifact.necklace_of_tears.name",
     "card.artifact.silksword_of_the_kirin.name",
-    "card.building.hidden_temple.name",
-    "card.building.holy_lighthouse.name",
-    "card.building.kabuki_dojo.name",
     "card.building.kensei_dojo.name",
-    "card.building.mass_grave.name",
     "card.building.underwater_fortress.name",
     "card.hero.daimyo_hiroshi.name",
-    "card.spell.air.storm_arrows.name",
-    "card.spell.dark.bone_to_bone.name",
-    "card.spell.light.cleanse.name",
-    "card.spell.neutral.reserves.name",
-    "card.spell.prime.soul_syphon.name",
     "card.spell.water.avalanche.name",
     "card.spell.water.blizzard.name",
-    "card.spell.water.clashing_tides.name",
     "card.spell.water.cold_fear.name",
-    "card.spell.water.focused_mind.name",
     "card.spell.water.ice_splinters.name",
     "card.spell.water.ink_warrior.name",
     "card.spell.water.summon_ice_wall.name",
     "card.spell.water.typhoon.name",
     "card.spell.water.whirlpool.name",
     "card.unit.coral_ohyaku.name",
-    "card.unit.coral_priestess.name",
-    "card.unit.fire_goat.name",
     "card.unit.greater_kirin.name",
-    "card.unit.hatching_breeder.name",
-    "card.unit.honor_bound_kami.name",
     "card.unit.kabuki_illusionist.name",
     "card.unit.kabuki_infiltrator.name",
     "card.unit.kabuki_seductress.name",
-    "card.unit.kabuki_sentry.name",
-    "card.unit.kabuki_tei.name",
     "card.unit.kaiko_invoker_of_the_depths.name",
     "card.unit.kappa.name",
     "card.unit.kensei.name",
     "card.unit.kirin.name",
-    "card.unit.madcap_imp.name",
     "card.unit.mizu_kami.name",
-    "card.unit.naga_tide_master.name",
-    "card.unit.naga_warrior.name",
     "card.unit.naga_yokujin.name",
-    "card.unit.okane_no_okane.name",
     "card.unit.sayama_champion.name",
     "card.unit.sayama_dune_prowler.name",
     "card.unit.sayama_spy.name",
     "card.unit.sayama_stalker.name",
     "card.unit.sayama_warden.name",
-    "card.unit.shalan_voice_of_the_lotus.name",
-    "card.unit.shanriya_guard.name",
     "card.unit.shanriya_priestess.name",
     "card.unit.shark_bodyguard.name",
-    "card.unit.shinje_warrior.name",
-    "card.unit.shinobi_blackmailer.name",
-    "card.unit.shinobi_gunshi.name",
     "card.unit.shinobi_thief.name",
-    "card.unit.shinobi_whisperer.name",
     "card.unit.silver_bowl_spirit.name",
     "card.unit.stream_singer.name",
     "card.unit.unmei_kami.name",
     "card.unit.ushio_naga.name",
-    "card.unit.venerable_kappa.name",
     "card.unit.wanizame.name",
     "card.unit.waterfall_guardians.name",
     "card.unit.yuki_onna.name",
     "card.unit.yukiko_seeker_of_honor.name"
   ],
-  "availability_known": false,
+  "availability_known": true,
   "build": "build_27453005_2026_12_22",
   "cards": {
     "Amulet of Health": {
@@ -96,28 +66,6 @@
       "name": "Arcane Bracelet",
       "payday": 2,
       "rarity": "Legendary"
-    },
-    "Clashing tides": {
-      "attack": null,
-      "cost": 5,
-      "desc": "Deal 2 damage to all Creatures",
-      "durability": null,
-      "health": null,
-      "keywords": [],
-      "name": "Clashing tides",
-      "payday": 2,
-      "rarity": "Common"
-    },
-    "Cold Fear": {
-      "attack": null,
-      "cost": 3,
-      "desc": "Creatures with 2 Atk or below cannot attack this round.",
-      "durability": null,
-      "health": null,
-      "keywords": [],
-      "name": "Cold Fear",
-      "payday": 2,
-      "rarity": "Common"
     },
     "Heal": {
       "attack": null,
@@ -158,7 +106,9 @@
       "desc": "Deploy: Banish target opponent creature that cost 3 or less. Summon a copy of it.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Mermaid",
       "payday": 2,
       "rarity": "Rare"
@@ -191,7 +141,10 @@
       "desc": "Immune to Retaliation, Double Attack",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "immune_to_retaliation_keyword",
+        "attack_twice_keyword"
+      ],
       "name": "Sea Elf Pirate",
       "payday": 1,
       "rarity": "Common"
@@ -202,7 +155,9 @@
       "desc": "Immune to Spells\nOn Kill: Gain +X/+X, with X being the creature's base Health.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "onkill_keyword"
+      ],
       "name": "Sea Monster",
       "payday": 2,
       "rarity": "Epic"
@@ -411,7 +366,9 @@
       "desc": "Deploy: Stun all friendly creatures.\nWhenever a creature is summoned, Stun it.",
       "durability": 8,
       "health": null,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Evercold Icicle",
       "payday": 2,
       "rarity": "Epic"
@@ -752,7 +709,9 @@
       "desc": "Fly\nActivate: Add a random Wizard to your Shelve.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Crimson Tower",
       "payday": 2,
       "rarity": "Rare"
@@ -763,7 +722,9 @@
       "desc": "Deploy & Activate: Give Stealth to all friendly creatures.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Dream Forest",
       "payday": 2,
       "rarity": "Legendary"
@@ -862,7 +823,9 @@
       "desc": "Surge\nAdjacent characters have +2 Attack.\nActivate: Recall this card.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "surge_keyword"
+      ],
       "name": "Hidden Temple",
       "payday": 2,
       "rarity": "Rare"
@@ -895,7 +858,9 @@
       "desc": "Deploy: Draw 1 creature with Surge.\nActivate: Your creatures cost 2 less this round.",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Kabuki Dojo",
       "payday": 2,
       "rarity": "Legendary"
@@ -928,7 +893,9 @@
       "desc": "Activate: Summon a Skeleton.\nDeath: Summon 3 Skeletons.",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "death_rattle_keyword"
+      ],
       "name": "Mass Grave",
       "payday": 2,
       "rarity": "Common"
@@ -1005,7 +972,9 @@
       "desc": "Deploy & Activate: Create 1 Forgotten Spell in your hand.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Stele of House Anima",
       "payday": 2,
       "rarity": "Rare"
@@ -1016,7 +985,9 @@
       "desc": "Fly\nActivate: Deal 1 damage to target creature. Then chain to two other creatures, dealing 2 and 3 damage.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Storm Terrace",
       "payday": 2,
       "rarity": "Legendary"
@@ -1137,7 +1108,9 @@
       "desc": "Immune to Retaliation",
       "durability": null,
       "health": 24,
-      "keywords": [],
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
       "name": "Agrael",
       "payday": null,
       "rarity": "Legendary"
@@ -1148,7 +1121,9 @@
       "desc": "Ranged",
       "durability": null,
       "health": 24,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Anastasya",
       "payday": null,
       "rarity": "Legendary"
@@ -1159,7 +1134,10 @@
       "desc": "Immune to Retaliation\nUnstoppable",
       "durability": null,
       "health": 24,
-      "keywords": [],
+      "keywords": [
+        "immune_to_retaliation_keyword",
+        "unstoppable_keyword"
+      ],
       "name": "Daimyo Hiroshi",
       "payday": null,
       "rarity": "Legendary"
@@ -1170,7 +1148,9 @@
       "desc": "Lifeleech",
       "durability": null,
       "health": 20,
-      "keywords": [],
+      "keywords": [
+        "lifeleech_keyword"
+      ],
       "name": "Giovanni",
       "payday": null,
       "rarity": "Legendary"
@@ -1181,7 +1161,9 @@
       "desc": "Ranged",
       "durability": null,
       "health": 20,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Jezebeth",
       "payday": null,
       "rarity": "Legendary"
@@ -1192,7 +1174,9 @@
       "desc": "Ranged",
       "durability": null,
       "health": 24,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Nur",
       "payday": null,
       "rarity": "Legendary"
@@ -1203,7 +1187,9 @@
       "desc": "Ranged",
       "durability": null,
       "health": 24,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Ossir",
       "payday": null,
       "rarity": "Legendary"
@@ -1214,7 +1200,9 @@
       "desc": "Immune to Retaliation",
       "durability": null,
       "health": 24,
-      "keywords": [],
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
       "name": "Sandor",
       "payday": null,
       "rarity": "Legendary"
@@ -1225,7 +1213,9 @@
       "desc": "Immune to Retaliation",
       "durability": null,
       "health": 24,
-      "keywords": [],
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
       "name": "Slava Griffin",
       "payday": null,
       "rarity": "Legendary"
@@ -1269,7 +1259,9 @@
       "desc": "Return target creature to its owner's hand.",
       "durability": null,
       "health": null,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Cyclone",
       "payday": 2,
       "rarity": "Common"
@@ -1302,7 +1294,9 @@
       "desc": "Give Double Attack to target creature.",
       "durability": null,
       "health": null,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Lightning Speed",
       "payday": 2,
       "rarity": "Epic"
@@ -2006,7 +2000,9 @@
       "desc": "Summon a Legionnaire.\nIf your Hero is level 3 or more, Summon a Vindicator instead.",
       "durability": null,
       "health": null,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Reserves",
       "payday": 2,
       "rarity": "Common"
@@ -2039,7 +2035,9 @@
       "desc": "Gain 1 XP.",
       "durability": null,
       "health": null,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Stone of Enlightenment",
       "payday": 1,
       "rarity": "Common"
@@ -2193,7 +2191,9 @@
       "desc": "Recall all creatures, artifacts and buildings.",
       "durability": null,
       "health": null,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Avalanche",
       "payday": 2,
       "rarity": "Legendary"
@@ -2204,7 +2204,9 @@
       "desc": "Deal 3 damage to all enemy characters.",
       "durability": null,
       "health": null,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Blizzard",
       "payday": 2,
       "rarity": "Epic"
@@ -2215,7 +2217,9 @@
       "desc": "Recall target enemy creature, then adjacent characters deal damage to each other.",
       "durability": null,
       "health": null,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Clashing Tides",
       "payday": 2,
       "rarity": "Common"
@@ -2226,7 +2230,9 @@
       "desc": "Give -1 Attack to all creatures in your opponent's hand.",
       "durability": null,
       "health": null,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Cold Fear",
       "payday": 2,
       "rarity": "Common"
@@ -2237,7 +2243,9 @@
       "desc": "Target Creature gains Unstoppable this round.",
       "durability": null,
       "health": null,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Focused Mind",
       "payday": 2,
       "rarity": "Rare"
@@ -2259,7 +2267,9 @@
       "desc": "Create in your hand a 1/1 copy of target creature, and reduce its cost by 2.",
       "durability": null,
       "health": null,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Ink Warrior",
       "payday": 2,
       "rarity": "Rare"
@@ -2270,7 +2280,9 @@
       "desc": "Summon 3 Ice Wall with Protector and Fragile that can't attack.",
       "durability": null,
       "health": null,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Summon Ice Wall",
       "payday": 2,
       "rarity": "Rare"
@@ -2281,7 +2293,9 @@
       "desc": "Give -2 Attack enemy creatures this round.\nCosts 1 less for each friendly Naga on the field.",
       "durability": null,
       "health": null,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Typhoon",
       "payday": 2,
       "rarity": "Rare"
@@ -2292,7 +2306,9 @@
       "desc": "Recall target friendly creature.",
       "durability": null,
       "health": null,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Whirlpool",
       "payday": 2,
       "rarity": "Common"
@@ -2314,7 +2330,10 @@
       "desc": "Protector\nDeploy: Destroy all enemy buildings.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Abyssal Worm",
       "payday": 2,
       "rarity": "Epic"
@@ -2347,7 +2366,9 @@
       "desc": "Death: Shelve 3 cards.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "death_rattle_keyword"
+      ],
       "name": "Akane, Caller of Memories",
       "payday": 2,
       "rarity": "Legendary"
@@ -2358,7 +2379,10 @@
       "desc": "Fly\nDeploy: Give +2/+2 to all friendly creatures.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Anael, Angel of Redemption",
       "payday": 2,
       "rarity": "Legendary"
@@ -2369,7 +2393,9 @@
       "desc": "Death: Gain 1 XP.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "death_rattle_keyword"
+      ],
       "name": "Ancestral Champion",
       "payday": 1,
       "rarity": "Common"
@@ -2380,7 +2406,9 @@
       "desc": "Protector\nDeploy: Give Protector to target friendly creature.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword"
+      ],
       "name": "Ancient Treant",
       "payday": 2,
       "rarity": "Rare"
@@ -2391,7 +2419,10 @@
       "desc": "Fly\nDeploy: Gain the Initiative.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Angel Commander",
       "payday": 2,
       "rarity": "Epic"
@@ -2413,7 +2444,10 @@
       "desc": "Fly\nDeploy: Restore 1 Health to your Hero for each creature in your Graveyard.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Angel of Mourning",
       "payday": 2,
       "rarity": "Epic"
@@ -2424,7 +2458,9 @@
       "desc": "Deploy: Give +1/+1 to target friendly creature.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Angel of Salvation",
       "payday": 2,
       "rarity": "Rare"
@@ -2435,7 +2471,10 @@
       "desc": "Fly\nDeploy: Give Holy Shield to your Hero.",
       "durability": null,
       "health": 7,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Angel Protector",
       "payday": 2,
       "rarity": "Epic"
@@ -2457,7 +2496,9 @@
       "desc": "Ranged",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Arcane Archer",
       "payday": 2,
       "rarity": "Common"
@@ -2468,7 +2509,9 @@
       "desc": "Fly\nAt the start of the fight phase, create 1 Forgotten Spell in your hand.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Arcane Eagle",
       "payday": 2,
       "rarity": "Rare"
@@ -2479,7 +2522,9 @@
       "desc": "Deploy: Banish target opponent creature.",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Arcane Keeper",
       "payday": 2,
       "rarity": "Epic"
@@ -2490,7 +2535,9 @@
       "desc": "Stealth\nWhenever you cast a spell, give -1 Attack to a random enemy creature.",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "stealth_keyword"
+      ],
       "name": "Arcane Shade",
       "payday": 2,
       "rarity": "Rare"
@@ -2501,7 +2548,9 @@
       "desc": "Ranged\nStrike: Create 1 Forgotten Spell in your hand.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Arcane Sharpshooter",
       "payday": 2,
       "rarity": "Common"
@@ -2512,7 +2561,10 @@
       "desc": "Ranged\nCleave",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword",
+        "cleave_keyword"
+      ],
       "name": "Archlich",
       "payday": 2,
       "rarity": "Rare"
@@ -2523,7 +2575,9 @@
       "desc": "Deploy: Summon the 2 creatures with the highest cost from your Graveyard.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Atropos, Weaver of the Dead",
       "payday": 2,
       "rarity": "Legendary"
@@ -2534,7 +2588,9 @@
       "desc": "Deploy: Stun a random enemy creature.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Banshee",
       "payday": 2,
       "rarity": "Epic"
@@ -2578,7 +2634,9 @@
       "desc": "Immune to spells",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "spell_immune_keyword"
+      ],
       "name": "Blackskull Crusher",
       "payday": 2,
       "rarity": "Common"
@@ -2589,7 +2647,9 @@
       "desc": "Double Attack",
       "durability": null,
       "health": 9,
-      "keywords": [],
+      "keywords": [
+        "attack_twice_keyword"
+      ],
       "name": "Blackskull Cyclops",
       "payday": 2,
       "rarity": "Epic"
@@ -2600,7 +2660,9 @@
       "desc": "Ranged",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Blackskull Goblin",
       "payday": 2,
       "rarity": "Common"
@@ -2611,7 +2673,9 @@
       "desc": "Double Attack\nIf your Hero is level 3 or more, has +3 Attack.",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "attack_twice_keyword"
+      ],
       "name": "Blackskull Shredder",
       "payday": 2,
       "rarity": "Common"
@@ -2622,7 +2686,9 @@
       "desc": "Fly\nDeploy: If a friendly creature died in the previous round, gain +3 Attack.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Blackskull Vulture Rider",
       "payday": 2,
       "rarity": "Rare"
@@ -2655,7 +2721,9 @@
       "desc": "Cleave",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "cleave_keyword"
+      ],
       "name": "Blade Master",
       "payday": 2,
       "rarity": "Common"
@@ -2721,7 +2789,9 @@
       "desc": "Fly\nEnrage: Gain +2/+2",
       "durability": null,
       "health": 8,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Blood-Frenzied Wyvern",
       "payday": 2,
       "rarity": "Rare"
@@ -2732,7 +2802,9 @@
       "desc": "Death: Reduce the cost of a random Vampire in your hand by 2.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "death_rattle_keyword"
+      ],
       "name": "Blood Ritualist",
       "payday": 2,
       "rarity": "Common"
@@ -2798,7 +2870,9 @@
       "desc": "Death: Friendly Orcs gain Attack equal to this creature's Attack.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "death_rattle_keyword"
+      ],
       "name": "Bone Ancestor",
       "payday": 2,
       "rarity": "Epic"
@@ -2809,7 +2883,9 @@
       "desc": "Deploy: Summon 2 Skeletons.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Bone Setter",
       "payday": 2,
       "rarity": "Rare"
@@ -2820,7 +2896,9 @@
       "desc": "Lifeleech",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "lifeleech_keyword"
+      ],
       "name": "Bramble Beast",
       "payday": 2,
       "rarity": "Common"
@@ -2831,7 +2909,9 @@
       "desc": "Death: Deal 1 damage to a random enemy entity.",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "death_rattle_keyword"
+      ],
       "name": "Breeder Larva",
       "payday": 2,
       "rarity": "Common"
@@ -2864,7 +2944,9 @@
       "desc": "Deploy: Deal 2 damage to a random enemy entity.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Bursting Fire Elemental",
       "payday": 2,
       "rarity": "Common"
@@ -2875,7 +2957,9 @@
       "desc": "Deploy: Give +1 charge to each friendly artifact on the board.",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Cabir Master",
       "payday": 2,
       "rarity": "Common"
@@ -2886,7 +2970,9 @@
       "desc": "Death: Create 2 Forgotten Spells in your hand.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "death_rattle_keyword"
+      ],
       "name": "Captive Djinn",
       "payday": 2,
       "rarity": "Common"
@@ -2897,7 +2983,9 @@
       "desc": "Ranged\nStrike: Destroy target if it is a building.",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Catapult",
       "payday": 2,
       "rarity": "Common"
@@ -2908,7 +2996,10 @@
       "desc": "Fly\nHoly Shield",
       "durability": null,
       "health": 8,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword",
+        "holy_shield_keyword"
+      ],
       "name": "Celestial",
       "payday": 2,
       "rarity": "Epic"
@@ -2919,7 +3010,9 @@
       "desc": "Ranged\nFlanking: Draw 1 Beast and give it +1/+1.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Centaur Archer",
       "payday": 2,
       "rarity": "Common"
@@ -2930,7 +3023,9 @@
       "desc": "Ranged\nEnrage: Reduce by 1 the cost of Beasts in your hand.",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Centaur Marauder",
       "payday": 2,
       "rarity": "Common"
@@ -2941,7 +3036,10 @@
       "desc": "Ranged\nDeploy: Deal 4 damage to a random enemy creature.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Centaur Sharpshooter",
       "payday": 2,
       "rarity": "Rare"
@@ -2952,7 +3050,10 @@
       "desc": "Immune to retaliation\nCleave",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "cleave_keyword",
+        "immune_to_retaliation_keyword"
+      ],
       "name": "Cerberus",
       "payday": 2,
       "rarity": "Rare"
@@ -2963,7 +3064,9 @@
       "desc": "Deploy: Shelve 2 spells cards. Deal 3 damage to your Hero.",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Chaos Seer",
       "payday": 2,
       "rarity": "Rare"
@@ -2996,7 +3099,9 @@
       "desc": "Deploy: Stun target creature.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Coral Ohyaku",
       "payday": 2,
       "rarity": "Rare"
@@ -3018,7 +3123,9 @@
       "desc": "Death: Summon 2 random 2-cost Undead.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "death_rattle_keyword"
+      ],
       "name": "Corpse Harvester",
       "payday": 2,
       "rarity": "Common"
@@ -3029,7 +3136,9 @@
       "desc": "Ranged\nAdjacent Beasts have +1 Attack.",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Crimson Apprentice",
       "payday": 2,
       "rarity": "Common"
@@ -3051,7 +3160,9 @@
       "desc": "Deploy: Give +1/+1 to adjacent characters.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Crusader Commander",
       "payday": 2,
       "rarity": "Common"
@@ -3062,7 +3173,9 @@
       "desc": "Deploy: Gain the Initiative.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Crusader Sergeant",
       "payday": 2,
       "rarity": "Common"
@@ -3117,7 +3230,9 @@
       "desc": "Deploy: Destroy target creature with 3 or less Attack.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Dark Assassin",
       "payday": 1,
       "rarity": "Rare"
@@ -3139,7 +3254,9 @@
       "desc": "Protector",
       "durability": null,
       "health": 7,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword"
+      ],
       "name": "Dark Wood Treant",
       "payday": 2,
       "rarity": "Common"
@@ -3150,7 +3267,9 @@
       "desc": "Deploy: Add 1 Firebolt to your hand.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Darkflame Fanatic",
       "payday": 2,
       "rarity": "Rare"
@@ -3161,7 +3280,9 @@
       "desc": "Death: Stun a random enemy character.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "death_rattle_keyword"
+      ],
       "name": "Decay Spitter",
       "payday": 2,
       "rarity": "Common"
@@ -3183,7 +3304,9 @@
       "desc": "Fly\nAt the end of the round, inflict 1 damage to both Heroes for each creature on the board.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Dhamiria, Caller of Madness",
       "payday": 2,
       "rarity": "Legendary"
@@ -3205,7 +3328,9 @@
       "desc": "Fly",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Djinn",
       "payday": 2,
       "rarity": "Common"
@@ -3216,7 +3341,9 @@
       "desc": "Fly\nSpellpower +1",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Djinn Catalyst",
       "payday": 2,
       "rarity": "Common"
@@ -3227,7 +3354,9 @@
       "desc": "Fly\nYour Air spells cost 1 less to play.",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Djinn Cloudshaper",
       "payday": 2,
       "rarity": "Rare"
@@ -3238,7 +3367,10 @@
       "desc": "Fly\nDeploy: Gain 1 XP.",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Djinn Mentor",
       "payday": 2,
       "rarity": "Rare"
@@ -3249,7 +3381,9 @@
       "desc": "Death: Deal 3 damage to the enemy Hero.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "death_rattle_keyword"
+      ],
       "name": "Doom Bringer",
       "payday": 2,
       "rarity": "Epic"
@@ -3260,7 +3394,9 @@
       "desc": "Protector\nWhenever your opponent casts a spell, Shelve 1 card.",
       "durability": null,
       "health": 7,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword"
+      ],
       "name": "Dragon Golem",
       "payday": 2,
       "rarity": "Common"
@@ -3282,7 +3418,9 @@
       "desc": "Ranged\nStrike: Shelve 1 Earth spell.",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Druid",
       "payday": 2,
       "rarity": "Common"
@@ -3337,7 +3475,10 @@
       "desc": "Protector\nDeploy: Gain +1/+1 for each friendly artifact on the board.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Elite Squire",
       "payday": 2,
       "rarity": "Common"
@@ -3370,7 +3511,9 @@
       "desc": "Ranged\nEnrage: Gain +2/+2",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Enraged Cyclops",
       "payday": 2,
       "rarity": "Rare"
@@ -3381,7 +3524,9 @@
       "desc": "Deploy: Can't attack this round.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Enslaved Harpy",
       "payday": 2,
       "rarity": "Common"
@@ -3403,7 +3548,9 @@
       "desc": "Death: This creature is revived Stunned, or Banish it if it already died this round.",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "resurrection_keyword"
+      ],
       "name": "Eternal Archon",
       "payday": 2,
       "rarity": "Epic"
@@ -3425,7 +3572,10 @@
       "desc": "Ranged\nDeploy: Deal 2 damage to target entity.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Expert Marksman",
       "payday": 1,
       "rarity": "Common"
@@ -3447,7 +3597,10 @@
       "desc": "Ranged\nDeploy: Shelve 1 Fire spell card from your Graveyard.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Fate Bender",
       "payday": 1,
       "rarity": "Common"
@@ -3480,7 +3633,9 @@
       "desc": "Cleave",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "cleave_keyword"
+      ],
       "name": "Fire Hound",
       "payday": 2,
       "rarity": "Common"
@@ -3502,7 +3657,9 @@
       "desc": "Fly\nAfter each combat turn, restore 1 Health to itself.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Forest Wyvern",
       "payday": 2,
       "rarity": "Epic"
@@ -3524,7 +3681,9 @@
       "desc": "Protector",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword"
+      ],
       "name": "Gargoyle",
       "payday": 2,
       "rarity": "Common"
@@ -3535,7 +3694,10 @@
       "desc": "Fly\nStrike: Stun",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "stun_touch_keyword",
+        "fly_keyword"
+      ],
       "name": "Ghost Dragon",
       "payday": 2,
       "rarity": "Epic"
@@ -3546,7 +3708,9 @@
       "desc": "Protector",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword"
+      ],
       "name": "Giant Turtle",
       "payday": 2,
       "rarity": "Common"
@@ -3557,7 +3721,9 @@
       "desc": "Deploy: Gain +2/+2 for each spell card of a different school in your Graveyard.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Glyph-carved Golem",
       "payday": 2,
       "rarity": "Epic"
@@ -3568,7 +3734,9 @@
       "desc": "Deploy: Give +1 Attack to adjacent Orcs.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Goblin Mentor",
       "payday": 2,
       "rarity": "Common"
@@ -3579,7 +3747,9 @@
       "desc": "Ranged\nDeploy: Draw 1 card.",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Goblin Scout",
       "payday": 2,
       "rarity": "Common"
@@ -3590,7 +3760,10 @@
       "desc": "Fly\nDeploy: Restore 3 Health to friendly characters.",
       "durability": null,
       "health": 12,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Light Dragon",
       "payday": 2,
       "rarity": "Epic"
@@ -3612,7 +3785,9 @@
       "desc": "Fly\nAfter each combat turn, gain +1 Attack until end of round.",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Greater Air Elemental",
       "payday": 2,
       "rarity": "Rare"
@@ -3623,7 +3798,9 @@
       "desc": "Protector\nAt the end of round, restore all of its Health.",
       "durability": null,
       "health": 9,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword"
+      ],
       "name": "Greater Earth Elemental",
       "payday": 2,
       "rarity": "Rare"
@@ -3634,7 +3811,9 @@
       "desc": "Immune to Retaliation",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
       "name": "Greater Fire Elemental",
       "payday": 2,
       "rarity": "Rare"
@@ -3645,7 +3824,9 @@
       "desc": "Strike: Stun\nCosts 1 less each time an enemy character is Stunned.",
       "durability": null,
       "health": 7,
-      "keywords": [],
+      "keywords": [
+        "stun_touch_keyword"
+      ],
       "name": "Greater Kirin",
       "payday": 2,
       "rarity": "Rare"
@@ -3667,7 +3848,9 @@
       "desc": "Fly\nFlanking: Give +2 Attack to other friendly characters until end of round.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Griffin Captain",
       "payday": 2,
       "rarity": "Rare"
@@ -3678,7 +3861,9 @@
       "desc": "Ranged",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Griffin Crossbowman",
       "payday": 2,
       "rarity": "Common"
@@ -3689,7 +3874,10 @@
       "desc": "Fly\nDeploy: Give +2 Health to adjacent characters.",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Griffin Knight",
       "payday": 2,
       "rarity": "Rare"
@@ -3700,7 +3888,9 @@
       "desc": "Deploy: Destroy target enemy creature.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Grim Reaper",
       "payday": 2,
       "rarity": "Epic"
@@ -3722,7 +3912,9 @@
       "desc": "Ranged\nFlanking: Gain +3 Attack",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Guerilla Master",
       "payday": 2,
       "rarity": "Common"
@@ -3733,7 +3925,10 @@
       "desc": "Fly\nDeploy: Give +1/+1 to other friendly Flying creatures.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Gust Harpy",
       "payday": 2,
       "rarity": "Common"
@@ -3744,7 +3939,9 @@
       "desc": "Deploy: Add 5 random 1-cost spells to your hand.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Hakeem, Seeker of Mysteries",
       "payday": 2,
       "rarity": "Legendary"
@@ -3755,7 +3952,9 @@
       "desc": "Ranged\nDeploy: Deal 3 damage to a random enemy creature.\nSlay:Return this card to your hand.",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Hasafah, the Unseen Arrow",
       "payday": 2,
       "rarity": "Legendary"
@@ -3777,7 +3976,9 @@
       "desc": "Deploy: Restore 3 Health to target character.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Healing Sister",
       "payday": 2,
       "rarity": "Common"
@@ -3788,7 +3989,9 @@
       "desc": "Cleave",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "cleave_keyword"
+      ],
       "name": "Hell Hound",
       "payday": 2,
       "rarity": "Common"
@@ -3799,7 +4002,9 @@
       "desc": "Death: Deal 1 damage to all entities.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "death_rattle_keyword"
+      ],
       "name": "Hellfire Bloater",
       "payday": 2,
       "rarity": "Common"
@@ -3832,7 +4037,10 @@
       "desc": "Protector\nHoly Shield",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword",
+        "holy_shield_keyword"
+      ],
       "name": "Holy Praetorian",
       "payday": 1,
       "rarity": "Common"
@@ -3843,7 +4051,9 @@
       "desc": "Deploy: Give Holy Shield to target character.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Holy Priest",
       "payday": 2,
       "rarity": "Common"
@@ -3876,7 +4086,9 @@
       "desc": "Ranged",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Hunter",
       "payday": 2,
       "rarity": "Common"
@@ -3909,7 +4121,9 @@
       "desc": "Deploy: Increase by 1 the cost of a random spell in opponent's hand.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Imp",
       "payday": 2,
       "rarity": "Common"
@@ -3931,7 +4145,10 @@
       "desc": "Fly\nImmune to Retaliation",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword",
+        "immune_to_retaliation_keyword"
+      ],
       "name": "Imperial Griffin",
       "payday": 2,
       "rarity": "Common"
@@ -3942,7 +4159,9 @@
       "desc": "Protector",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword"
+      ],
       "name": "Imperial Guard",
       "payday": 3,
       "rarity": "Rare"
@@ -3953,7 +4172,9 @@
       "desc": "Fly\nBefore attacking, gain +1/+1 for each spell cards in your hand, then Banish those cards.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Insatiable Djinn",
       "payday": 2,
       "rarity": "Rare"
@@ -3975,7 +4196,9 @@
       "desc": "Deploy: Destroy a random enemy building.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Juggernaut",
       "payday": 2,
       "rarity": "Common"
@@ -3986,7 +4209,10 @@
       "desc": "Surge\nDeploy: Summon a Fragile copy of target friendly creature. Recall the target.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "surge_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Kabuki Illusionist",
       "payday": 2,
       "rarity": "Common"
@@ -3997,7 +4223,10 @@
       "desc": "Surge\nUnstoppable",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "surge_keyword",
+        "unstoppable_keyword"
+      ],
       "name": "Kabuki Infiltrator",
       "payday": 2,
       "rarity": "Rare"
@@ -4008,7 +4237,10 @@
       "desc": "Surge\nDeploy: Reduce target creature's Attack by 2 this round.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "surge_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Kabuki Seductress",
       "payday": 2,
       "rarity": "Common"
@@ -4019,7 +4251,9 @@
       "desc": "Deploy: Shelve a creature with Surge.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Kabuki Sentry",
       "payday": 2,
       "rarity": "Common"
@@ -4041,7 +4275,9 @@
       "desc": "Deploy: Summon 4 Waterfall Guardians.\nCosts 1 less each time a card is Recalled.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Kaiko, Invoker of the Depths",
       "payday": 3,
       "rarity": "Legendary"
@@ -4063,7 +4299,10 @@
       "desc": "Double Attack\nImmune to Retaliation",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "attack_twice_keyword",
+        "immune_to_retaliation_keyword"
+      ],
       "name": "Kensei",
       "payday": 2,
       "rarity": "Rare"
@@ -4074,7 +4313,9 @@
       "desc": "Surge",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "surge_keyword"
+      ],
       "name": "Kirin",
       "payday": 2,
       "rarity": "Common"
@@ -4085,7 +4326,10 @@
       "desc": "Deploy & Death: Destroy the enemy entity with the lowest cost.",
       "durability": null,
       "health": 7,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword",
+        "death_rattle_keyword"
+      ],
       "name": "Kraken",
       "payday": 2,
       "rarity": "Legendary"
@@ -4107,7 +4351,9 @@
       "desc": "Fly",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Lamasu",
       "payday": 2,
       "rarity": "Common"
@@ -4118,7 +4364,9 @@
       "desc": "Cleave",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "cleave_keyword"
+      ],
       "name": "Landsknecht",
       "payday": 1,
       "rarity": "Rare"
@@ -4140,7 +4388,10 @@
       "desc": "Fly\nDeploy: Summon 2 copies of itself.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Lava Spawn",
       "payday": 2,
       "rarity": "Rare"
@@ -4162,7 +4413,9 @@
       "desc": "Fly",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Lesser Air Elemental",
       "payday": 2,
       "rarity": "Common"
@@ -4184,7 +4437,9 @@
       "desc": "Deploy: Restore 1 Health to adjacent characters.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Lesser Light Elemental",
       "payday": 2,
       "rarity": "Common"
@@ -4206,7 +4461,9 @@
       "desc": "Deploy: Shelve 1 card.",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Librarian",
       "payday": 1,
       "rarity": "Common"
@@ -4217,7 +4474,9 @@
       "desc": "Fly",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Lingering Ghost",
       "payday": 2,
       "rarity": "Common"
@@ -4228,7 +4487,9 @@
       "desc": "Death: This creature is revived next round.\nDeploy: Gains +1 Attack for each time a friendly Living Nightmare died this game.",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "death_rattle_keyword"
+      ],
       "name": "Living Nightmare",
       "payday": 2,
       "rarity": "Common"
@@ -4239,7 +4500,10 @@
       "desc": "Ranged\nCleave",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "cleave_keyword",
+        "ranged_keyword"
+      ],
       "name": "Lizardman",
       "payday": 2,
       "rarity": "Common"
@@ -4250,7 +4514,9 @@
       "desc": "Fly",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Loyal Griffin",
       "payday": 2,
       "rarity": "Common"
@@ -4272,7 +4538,9 @@
       "desc": "Deploy: Add a random spell to your hand.",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Magic Peddler",
       "payday": 2,
       "rarity": "Common"
@@ -4283,7 +4551,9 @@
       "desc": "Death: Shelve a Construct.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "death_rattle_keyword"
+      ],
       "name": "Makeshift Golem",
       "payday": 2,
       "rarity": "Rare"
@@ -4294,7 +4564,9 @@
       "desc": "Deploy: Prime spells in your hand cost 0 until end of round.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Manastorm Titan",
       "payday": 2,
       "rarity": "Epic"
@@ -4316,7 +4588,10 @@
       "desc": "Ranged\nDouble Attack",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword",
+        "attack_twice_keyword"
+      ],
       "name": "Master Hunter",
       "payday": 2,
       "rarity": "Common"
@@ -4349,7 +4624,9 @@
       "desc": "Ranged\nFlanking: Gain +2 Attack for this attack.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Mercenary Archer",
       "payday": 1,
       "rarity": "Common"
@@ -4360,7 +4637,9 @@
       "desc": "Deploy: Stun your Hero.",
       "durability": null,
       "health": 7,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Minotaur Brute",
       "payday": 2,
       "rarity": "Common"
@@ -4371,7 +4650,9 @@
       "desc": "Deploy: Recall Target creature, artifact or building.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Mizu-Kami",
       "payday": 2,
       "rarity": "Rare"
@@ -4393,7 +4674,9 @@
       "desc": "Fly\nAt the end of the round, double this creature's Attack and Health.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Moon Phoenix",
       "payday": 2,
       "rarity": "Legendary"
@@ -4415,7 +4698,9 @@
       "desc": "Protector\nAt end of round, fully heal all friendly creatures with Protector.",
       "durability": null,
       "health": 7,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword"
+      ],
       "name": "Mother Treant",
       "payday": 2,
       "rarity": "Epic"
@@ -4448,7 +4733,10 @@
       "desc": "Stealth\nRanged",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword",
+        "stealth_keyword"
+      ],
       "name": "Mystic Hunter",
       "payday": 2,
       "rarity": "Common"
@@ -4459,7 +4747,9 @@
       "desc": "Deploy: Shelve a Water spell.\nYour Water Spells cost 1 less.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Naga Tide Master",
       "payday": 1,
       "rarity": "Common"
@@ -4470,7 +4760,9 @@
       "desc": "Unstoppable",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "unstoppable_keyword"
+      ],
       "name": "Naga Warrior",
       "payday": 2,
       "rarity": "Common"
@@ -4481,7 +4773,10 @@
       "desc": "Ranged\nDeploy: Deal 2 damage to target enemy creature.",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Naga Yokujin",
       "payday": 2,
       "rarity": "Common"
@@ -4492,7 +4787,9 @@
       "desc": "Double Attack\nWhenever a spell is cast, gain +1 Attack.",
       "durability": null,
       "health": 8,
-      "keywords": [],
+      "keywords": [
+        "attack_twice_keyword"
+      ],
       "name": "Namtaru Channeler",
       "payday": 2,
       "rarity": "Rare"
@@ -4503,7 +4800,9 @@
       "desc": "Deploy: Give +1 Health to friendly characters.",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Nature Elemental",
       "payday": 2,
       "rarity": "Common"
@@ -4514,7 +4813,9 @@
       "desc": "Deploy: Summon a random creature from your Graveyard that costs 2 or less.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Necromancer Apprentice",
       "payday": 2,
       "rarity": "Common"
@@ -4536,7 +4837,9 @@
       "desc": "Ranged",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Neophyte Lich",
       "payday": 2,
       "rarity": "Common"
@@ -4558,7 +4861,9 @@
       "desc": "Deploy: Dispel target creature.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Arcanomancer",
       "payday": 2,
       "rarity": "Rare"
@@ -4569,7 +4874,9 @@
       "desc": "Lifeleech",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "lifeleech_keyword"
+      ],
       "name": "Newborn Vampire",
       "payday": 2,
       "rarity": "Common"
@@ -4591,7 +4898,10 @@
       "desc": "Protector\nImmune to Spells",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword",
+        "spell_immune_keyword"
+      ],
       "name": "Obsidian Gargoyle",
       "payday": 2,
       "rarity": "Common"
@@ -4613,7 +4923,9 @@
       "desc": "Deploy: Destroy target enemy artifact.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Osmotic Breeder",
       "payday": 2,
       "rarity": "Common"
@@ -4624,7 +4936,9 @@
       "desc": "Cleave",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "cleave_keyword"
+      ],
       "name": "Panther Warrior",
       "payday": 1,
       "rarity": "Rare"
@@ -4635,7 +4949,9 @@
       "desc": "Stealth",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "stealth_keyword"
+      ],
       "name": "Pao Scout",
       "payday": 2,
       "rarity": "Common"
@@ -4646,7 +4962,9 @@
       "desc": "Stealth\nAt start of round, summon a Pao Scout.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "stealth_keyword"
+      ],
       "name": "Pao Veteran",
       "payday": 2,
       "rarity": "Common"
@@ -4679,7 +4997,10 @@
       "desc": "Fly\nDeath: This creature is revived Stunned, or Banish it if it already died this round.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword",
+        "resurrection_keyword"
+      ],
       "name": "Phoenix",
       "payday": 1,
       "rarity": "Epic"
@@ -4701,7 +5022,10 @@
       "desc": "Fly\nImmune to Retaliation",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword",
+        "immune_to_retaliation_keyword"
+      ],
       "name": "Pixie",
       "payday": 2,
       "rarity": "Common"
@@ -4723,7 +5047,9 @@
       "desc": "Deploy: Give -2 Attack to a random enemy creature.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Plague Zombie",
       "payday": 2,
       "rarity": "Common"
@@ -4734,7 +5060,9 @@
       "desc": "Immune to spells\nAdjacent characters have Immune to Spells.",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "spell_immune_keyword"
+      ],
       "name": "Pristine Unicorn",
       "payday": 3,
       "rarity": "Epic"
@@ -4745,7 +5073,10 @@
       "desc": "Protector\nDeploy: Gain +1 Attack for each creature in your Graveyard.",
       "durability": null,
       "health": 8,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword",
+        "taunt_keyword"
+      ],
       "name": "Putrid Dragon",
       "payday": 2,
       "rarity": "Rare"
@@ -4778,7 +5109,9 @@
       "desc": "Deploy: Shelve 1 building card.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Raider",
       "payday": 2,
       "rarity": "Common"
@@ -4800,7 +5133,9 @@
       "desc": "Immune to Retaliation",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
       "name": "Rakshasa Raja",
       "payday": 2,
       "rarity": "Common"
@@ -4833,7 +5168,9 @@
       "desc": "Fly\nStrike: Give +1 Attack to friendly Beasts.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Pao Harpy",
       "payday": 2,
       "rarity": "Common"
@@ -4855,7 +5192,9 @@
       "desc": "Ranged\nOther friendly Ranged creatures have +1 Attack when attacking.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Ranger Tutor",
       "payday": 2,
       "rarity": "Common"
@@ -4866,7 +5205,9 @@
       "desc": "Protector",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword"
+      ],
       "name": "Ravager",
       "payday": 2,
       "rarity": "Common"
@@ -4877,7 +5218,9 @@
       "desc": "Immune to Retaliation",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
       "name": "Rogue Mercenary",
       "payday": 2,
       "rarity": "Common"
@@ -4888,7 +5231,9 @@
       "desc": "Death: Summon a Rotting Zombie.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "death_rattle_keyword"
+      ],
       "name": "Rotting Mummy",
       "payday": 2,
       "rarity": "Common"
@@ -4899,7 +5244,9 @@
       "desc": "Protector",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword"
+      ],
       "name": "Rotting Zombie",
       "payday": 1,
       "rarity": "Common"
@@ -4910,7 +5257,10 @@
       "desc": "Fly\nDeploy: Give +7/+7 to your Hero.",
       "durability": null,
       "health": 7,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword",
+        "fly_keyword"
+      ],
       "name": "Sandalphon, Lord of Power",
       "payday": 2,
       "rarity": "Legendary"
@@ -4921,7 +5271,10 @@
       "desc": "Double attack\nImmune to Retaliation\nAfter attacking, gain Fly this round.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "attack_twice_keyword",
+        "immune_to_retaliation_keyword"
+      ],
       "name": "Sargon, The Prince",
       "payday": 2,
       "rarity": "Legendary"
@@ -4932,7 +5285,9 @@
       "desc": "Double Attack\nWhevener a friendly creature is summoned during the fight phase, gain +2 Attack this round.",
       "durability": null,
       "health": 7,
-      "keywords": [],
+      "keywords": [
+        "attack_twice_keyword"
+      ],
       "name": "Sayama Champion",
       "payday": 2,
       "rarity": "Epic"
@@ -4943,7 +5298,9 @@
       "desc": "Surge\nIf this card is Recalled, it costs 3 less.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "surge_keyword"
+      ],
       "name": "Sayama Dune Prowler",
       "payday": 2,
       "rarity": "Common"
@@ -4954,7 +5311,9 @@
       "desc": "Unstoppable",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "unstoppable_keyword"
+      ],
       "name": "Sayama Spy",
       "payday": 2,
       "rarity": "Common"
@@ -4965,7 +5324,9 @@
       "desc": "Ranged\nFlanking: Draw a creature with Surge and give it +1/+1.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Sayama Stalker",
       "payday": 2,
       "rarity": "Common"
@@ -4987,7 +5348,10 @@
       "desc": "Ranged\nDouble Attack",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword",
+        "attack_twice_keyword"
+      ],
       "name": "Scattershot Marksman",
       "payday": 2,
       "rarity": "Common"
@@ -5009,7 +5373,9 @@
       "desc": "Deploy: Summon a random common weapon.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Sellsword Thug",
       "payday": 2,
       "rarity": "Common"
@@ -5020,7 +5386,10 @@
       "desc": "Immune to retaliation\nCleave",
       "durability": null,
       "health": 8,
-      "keywords": [],
+      "keywords": [
+        "immune_to_retaliation_keyword",
+        "cleave_keyword"
+      ],
       "name": "Sentinel of the ages",
       "payday": 2,
       "rarity": "Rare"
@@ -5031,7 +5400,9 @@
       "desc": "Fly\nStrike: Give -1 Attack to target character.",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Serpentfly",
       "payday": 2,
       "rarity": "Rare"
@@ -5042,7 +5413,9 @@
       "desc": "Stealth\nWhenever you deal damage to the enemy Hero, give +1 Attack to all 1-cost friendly creatures.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "stealth_keyword"
+      ],
       "name": "Shadow Breeder",
       "payday": 2,
       "rarity": "Rare"
@@ -5075,7 +5448,9 @@
       "desc": "Immune to Retaliation\nGains +1 Attack whenever an enemy character is Stunned.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
       "name": "Shanriya Guard",
       "payday": 2,
       "rarity": "Common"
@@ -5086,7 +5461,10 @@
       "desc": "Ranged\nStrike: Stun",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword",
+        "stun_touch_keyword"
+      ],
       "name": "Shanriya Priestess",
       "payday": 2,
       "rarity": "Rare"
@@ -5108,7 +5486,10 @@
       "desc": "Surge\nProtector",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "surge_keyword",
+        "taunt_keyword"
+      ],
       "name": "Shark Bodyguard",
       "payday": 2,
       "rarity": "Common"
@@ -5119,7 +5500,10 @@
       "desc": "Stealth\nRanged\nWhen attacking a Hero, gain +2 Attack.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "stealth_keyword",
+        "ranged_keyword"
+      ],
       "name": "Sharpshooter",
       "payday": 2,
       "rarity": "Rare"
@@ -5130,7 +5514,11 @@
       "desc": "Fly, Cleave\nDeploy: Gain the Initiative.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword",
+        "fly_keyword",
+        "cleave_keyword"
+      ],
       "name": "Shi-no-shi",
       "payday": 2,
       "rarity": "Legendary"
@@ -5152,7 +5540,9 @@
       "desc": "Stealth\nWhenever your opponent plays a card, steal 1 Gold from them.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "stealth_keyword"
+      ],
       "name": "Shinobi Blackmailer",
       "payday": 1,
       "rarity": "Rare"
@@ -5174,7 +5564,9 @@
       "desc": "Unstoppable\nStrike on Hero: Steal 3 gold from your opponent.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "unstoppable_keyword"
+      ],
       "name": "Shinobi Thief",
       "payday": 2,
       "rarity": "Rare"
@@ -5185,7 +5577,9 @@
       "desc": "Deploy: Give target friendly creature Unstoppable and Fragile.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Shinobi Whisperer",
       "payday": 2,
       "rarity": "Epic"
@@ -5196,7 +5590,9 @@
       "desc": "Deploy: Destroy all other creatures. Gain +1 Attack for each creature destroyed.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Siham, Spirit Severer",
       "payday": 2,
       "rarity": "Legendary"
@@ -5218,7 +5614,9 @@
       "desc": "Immune to Retaliation\nBefore Attacking, give Holy Shield to adjacent characters.",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
       "name": "Silver Unicorn",
       "payday": 3,
       "rarity": "Epic"
@@ -5240,7 +5638,9 @@
       "desc": "Fly\nSpellpower +3",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Simurgh",
       "payday": 2,
       "rarity": "Epic"
@@ -5251,7 +5651,9 @@
       "desc": "Whenever you summon an Elemental, give it +2/+1.\nDeath: Add a Dryad to your Shelve.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "death_rattle_keyword"
+      ],
       "name": "Sinithala",
       "payday": 2,
       "rarity": "Legendary"
@@ -5273,7 +5675,9 @@
       "desc": "Deploy: Summon a Skeleton. It gains +1/+1 for each Skeleton in your Graveyard.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Skeleton Master",
       "payday": 2,
       "rarity": "Rare"
@@ -5284,7 +5688,9 @@
       "desc": "Ranged",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Skeleton Spearman",
       "payday": 2,
       "rarity": "Common"
@@ -5295,7 +5701,9 @@
       "desc": "Protector\nEnrage: Gain +3 Attack until end of round.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword"
+      ],
       "name": "Sleeping Bear",
       "payday": 2,
       "rarity": "Common"
@@ -5328,7 +5736,9 @@
       "desc": "Fly\nSlay: deal 1 damage to all enemy characters.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Soul-consuming Efreet",
       "payday": 2,
       "rarity": "Epic"
@@ -5339,7 +5749,10 @@
       "desc": "Ranged\nSlay: Gain +2/+2.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword",
+        "onkill_keyword"
+      ],
       "name": "Soul-consuming Lich",
       "payday": 2,
       "rarity": "Epic"
@@ -5350,7 +5763,9 @@
       "desc": "Fly\nSlay: Shelve the targeted creature.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Soul-consuming Wraith",
       "payday": 2,
       "rarity": "Epic"
@@ -5361,7 +5776,9 @@
       "desc": "Deploy: Draw the top Spell card of opponent's graveyard.",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Spellstealer Heretic",
       "payday": 2,
       "rarity": "Common"
@@ -5394,7 +5811,9 @@
       "desc": "Fly\nAfter a spell is cast, this card returns to your hand.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Spirit-bound Djinn",
       "payday": 2,
       "rarity": "Common"
@@ -5416,7 +5835,11 @@
       "desc": "Stealth\nImmune to Retaliation\nSlay: Gain Stealth.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "stealth_keyword",
+        "onkill_keyword",
+        "immune_to_retaliation_keyword"
+      ],
       "name": "Springing Lynx",
       "payday": 2,
       "rarity": "Rare"
@@ -5427,7 +5850,11 @@
       "desc": "Fly\nImmune to Retaliation\nCleave",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "cleave_keyword",
+        "fly_keyword",
+        "immune_to_retaliation_keyword"
+      ],
       "name": "Sprite",
       "payday": 2,
       "rarity": "Rare"
@@ -5438,7 +5865,9 @@
       "desc": "Deploy: Recall target friendly creature and reduce its cost by 1.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Stream Singer",
       "payday": 2,
       "rarity": "Common"
@@ -5449,7 +5878,9 @@
       "desc": "Immune to Retaliation",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
       "name": "Succubus",
       "payday": 2,
       "rarity": "Common"
@@ -5471,7 +5902,10 @@
       "desc": "Immune to Retaliation\nStrike: Stun",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "stun_touch_keyword",
+        "immune_to_retaliation_keyword"
+      ],
       "name": "Succubus Seducer",
       "payday": 2,
       "rarity": "Rare"
@@ -5504,7 +5938,9 @@
       "desc": "Holy Shield\nAdjacent Beasts have +1 Attack.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "holy_shield_keyword"
+      ],
       "name": "Sun Deer",
       "payday": 2,
       "rarity": "Rare"
@@ -5526,7 +5962,10 @@
       "desc": "Fly\nDeploy: Deal 1 damage to all enemy entities for each friendly artifact on the board.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Surging Djinn",
       "payday": 2,
       "rarity": "Common"
@@ -5537,7 +5976,10 @@
       "desc": "Ranged\nDeploy: Deal 5 damage to a random enemy creature.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Surging Titan",
       "payday": 2,
       "rarity": "Epic"
@@ -5548,7 +5990,10 @@
       "desc": "Ranged\nCleave",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword",
+        "cleave_keyword"
+      ],
       "name": "Swelling Breeder",
       "payday": 2,
       "rarity": "Common"
@@ -5559,7 +6004,9 @@
       "desc": "Immune to Retaliation\nAfter attacking, gain Holy Shield.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
       "name": "Swift Blade",
       "payday": 2,
       "rarity": "Common"
@@ -5614,7 +6061,9 @@
       "desc": "Fly",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Thrall of Hatred",
       "payday": 2,
       "rarity": "Common"
@@ -5625,7 +6074,9 @@
       "desc": "Protector",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword"
+      ],
       "name": "Titan",
       "payday": 2,
       "rarity": "Common"
@@ -5658,7 +6109,9 @@
       "desc": "Stealth\nStuns the first creature your opponent summons each round.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "stealth_keyword"
+      ],
       "name": "Trap Master",
       "payday": 2,
       "rarity": "Common"
@@ -5702,7 +6155,9 @@
       "desc": "Protector",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword"
+      ],
       "name": "Undead Minotaur",
       "payday": 2,
       "rarity": "Common"
@@ -5713,7 +6168,9 @@
       "desc": "Immune to spells\nDeploy: Give Holy Shield to target friendly creature.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "spell_immune_keyword"
+      ],
       "name": "Unicorn",
       "payday": 3,
       "rarity": "Rare"
@@ -5724,7 +6181,9 @@
       "desc": "Immune to Spells\nBefore attacking a character, Stun it.",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "spell_immune_keyword"
+      ],
       "name": "Unmei-Kami",
       "payday": 2,
       "rarity": "Epic"
@@ -5735,7 +6194,9 @@
       "desc": "Cleave",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "cleave_keyword"
+      ],
       "name": "Ur-Khrag Enforcer",
       "payday": 2,
       "rarity": "Epic"
@@ -5746,7 +6207,9 @@
       "desc": "Deploy: Recall target friendly creature, and if you do, summon a Waterfall Guardians.",
       "durability": null,
       "health": 1,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Ushio Naga",
       "payday": 2,
       "rarity": "Common"
@@ -5757,7 +6220,9 @@
       "desc": "Deploy: Destroy target enemy creature.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Vampire Assassin",
       "payday": 1,
       "rarity": "Rare"
@@ -5768,7 +6233,10 @@
       "desc": "Protector\nLifeleech",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword",
+        "lifeleech_keyword"
+      ],
       "name": "Vampire Guard",
       "payday": 2,
       "rarity": "Common"
@@ -5779,7 +6247,11 @@
       "desc": "Fly\nLifeleech\nImmune to Retaliation",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword",
+        "immune_to_retaliation_keyword",
+        "lifeleech_keyword"
+      ],
       "name": "Vampire Knight",
       "payday": 2,
       "rarity": "Common"
@@ -5790,7 +6262,11 @@
       "desc": "Fly\nLifeleech\nImmune to Retaliation",
       "durability": null,
       "health": 7,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword",
+        "immune_to_retaliation_keyword",
+        "lifeleech_keyword"
+      ],
       "name": "Vampire Lord",
       "payday": 2,
       "rarity": "Rare"
@@ -5812,7 +6288,10 @@
       "desc": "Fly\nStrike: Stun",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "stun_touch_keyword",
+        "fly_keyword"
+      ],
       "name": "Vengeful Specter",
       "payday": 2,
       "rarity": "Common"
@@ -5889,7 +6368,9 @@
       "desc": "Protector\nDeploy: Gain +1/+1 for each adjacent Naga.",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword"
+      ],
       "name": "Wanizame",
       "payday": 2,
       "rarity": "Rare"
@@ -5911,7 +6392,9 @@
       "desc": "Protector\nCan't attack",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "taunt_keyword"
+      ],
       "name": "Warbound Cyclops",
       "payday": 2,
       "rarity": "Common"
@@ -5922,7 +6405,9 @@
       "desc": "Immune to Retaliation\nStrike: Gain +1/+1.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "immune_to_retaliation_keyword"
+      ],
       "name": "Warden Apprentice",
       "payday": 2,
       "rarity": "Common"
@@ -5944,7 +6429,9 @@
       "desc": "Fly",
       "durability": null,
       "health": 6,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword"
+      ],
       "name": "Warrior Seraph",
       "payday": 2,
       "rarity": "Rare"
@@ -5955,7 +6442,9 @@
       "desc": "Ranged\nWhenever an enemy creature is summoned during the fight phase, deal 2 damage to it.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Watchman",
       "payday": 2,
       "rarity": "Common"
@@ -5966,7 +6455,9 @@
       "desc": "Fragile",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "fragile_keyword"
+      ],
       "name": "Waterfall Guardians",
       "payday": 3,
       "rarity": "Common"
@@ -5977,7 +6468,10 @@
       "desc": "Stealth\nCleave",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "stealth_keyword",
+        "cleave_keyword"
+      ],
       "name": "White Tiger",
       "payday": 2,
       "rarity": "Common"
@@ -5999,7 +6493,9 @@
       "desc": "Deploy: Shelve 1 spell card.",
       "durability": null,
       "health": 2,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Wizard Tutor",
       "payday": 2,
       "rarity": "Common"
@@ -6010,7 +6506,9 @@
       "desc": "Deploy: Summon 2 Dire Wolf.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Wolf Guard",
       "payday": 2,
       "rarity": "Common"
@@ -6043,7 +6541,9 @@
       "desc": "Ranged\nAt the start of the fight phase, gains Stealth.\nFlanking: Gains Double Attack this round.",
       "durability": null,
       "health": 3,
-      "keywords": [],
+      "keywords": [
+        "ranged_keyword"
+      ],
       "name": "Wyngaal",
       "payday": 2,
       "rarity": "Legendary"
@@ -6054,7 +6554,10 @@
       "desc": "Fly\nRanged",
       "durability": null,
       "health": 7,
-      "keywords": [],
+      "keywords": [
+        "fly_keyword",
+        "ranged_keyword"
+      ],
       "name": "Wyvern Rider",
       "payday": 2,
       "rarity": "Rare"
@@ -6065,7 +6568,9 @@
       "desc": "Deploy: Draw a Beast.\nWhenever you summon a Beast, give it +1/+1 and Immune to Spells.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Ylthin",
       "payday": 2,
       "rarity": "Legendary"
@@ -6076,7 +6581,9 @@
       "desc": "Deploy: Stun all enemy creatures.",
       "durability": null,
       "health": 5,
-      "keywords": [],
+      "keywords": [
+        "battle_cry_keyword"
+      ],
       "name": "Yuki-Onna",
       "payday": 2,
       "rarity": "Epic"
@@ -6087,7 +6594,11 @@
       "desc": "Fly, Surge\nDeploy: Recall all other friendly creatures. Gain 1 Gold for each.",
       "durability": null,
       "health": 4,
-      "keywords": [],
+      "keywords": [
+        "surge_keyword",
+        "fly_keyword",
+        "battle_cry_keyword"
+      ],
       "name": "Yukiko, Seeker of Honor",
       "payday": 2,
       "rarity": "Legendary"
@@ -6108,2533 +6619,56 @@
     {
       "fields": [
         {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "Mermaid"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "immune_to_retaliation_keyword",
-            "extra_attack_keyword"
-          ]
-        }
-      ],
-      "name_key": "Sea Elf Pirate"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "onkill_keyword"
-          ]
-        }
-      ],
-      "name_key": "Sea Monster"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.building.crimson_tower.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.building.dream_forest.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.building.stele_of_house_anima.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.building.storm_terrace.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "immune_to_retaliation_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.hero.agrael.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.hero.anastasia.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "lifeleech_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.hero.giovanni.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.hero.jezebeth.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.hero.nur.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.hero.ossir.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "immune_to_retaliation_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.hero.sandor.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "immune_to_retaliation_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.hero.slava_griffin.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.spell.air.cyclone.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.spell.air.lightning_speed.name"
-    },
-    {
-      "fields": [
-        {
           "field": "desc",
           "new": "Destroy target friendly creature.\nDraw 2 cards.",
           "old": "Destroy target friendly creature to draw 2 cards."
         }
       ],
       "name_key": "card.spell.dark.soulreaver.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.spell.neutral.stone_of_enlightenment.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "taunt_keyword",
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.abyssal_worm.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "death_rattle_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.akane_caller_of_memories.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword",
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.anael_angel_of_redemption.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "death_rattle_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.ancestral_champion.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "taunt_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.ancient_treant.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword",
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.angel_commander.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword",
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.angel_of_mourning.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.angel_of_salvation.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword",
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.angel_protector.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.arcane_archer.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.arcane_eagle.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.arcane_keeper.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "stealth_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.arcane_shade.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.arcane_sharpshooter.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword",
-            "cleave_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.archlich.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.atropos_weaver_of_the_dead.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.banshee.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "spell_immune_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.black_skull_crusher.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "attack_twice_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.black_skull_cyclops.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.black_skull_goblin.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "attack_twice_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.black_skull_shredder.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.black_skull_vulture_rider.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "cleave_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.blade_master.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.blood_frenzied_wyvern.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "death_rattle_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.blood_ritualist.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "death_rattle_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.bone_ancestor.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.bone_setter.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "lifeleech_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.bramble_beast.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "death_rattle_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.breeder_larva.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.bursting_fire_elemental.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.cabir_master.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "death_rattle_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.captive_djinn.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.catapult.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword",
-            "holy_shield_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.celestial.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.centaur_archer.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.centaur_marauder.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword",
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.centaur_sharpshooter.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "cleave_keyword",
-            "immune_to_retaliation_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.cerberus.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.chaos_seer.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "death_rattle_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.corpse_cart.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.crimson_apprentice.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.crusader_commander.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.crusader_sergeant.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.dark_assassin.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "taunt_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.dark_wood_treant.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.darkflame_fanatic.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "death_rattle_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.decay_spitter.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.dhamiria_caller_of_madness.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.djinn.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.djinn_catalyst.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.djinn_cloudshaper.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword",
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.djinn_mentor.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "death_rattle_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.doom_bringer.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "taunt_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.dragon_golem.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.druid.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "taunt_keyword",
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.elite_squire.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.enraged_cyclops.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.enslaved_harpy.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "resurrection_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.eternal_archon.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword",
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.expert_marksman.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword",
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.fate_bender.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "cleave_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.fire_hound.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.forest_wyvern.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "taunt_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.gargoyle.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "stun_touch_keyword",
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.ghost_dragon.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "taunt_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.giant_turtle.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.glyph_carved_golem.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.goblin_mentor.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.goblin_scout.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword",
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.gold_dragon.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.greater_air_elemental.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "taunt_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.greater_earth_elemental.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "immune_to_retaliation_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.greater_fire_elemental.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.griffin_captain.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.griffin_crossbowman.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword",
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.griffin_knight.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.grim_reaper.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.guerilla_master.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword",
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.gust_harpy.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.hakeem_seeker_of_mysteries.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.hasafah_the_unseen_arrow.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.healing_sister.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "cleave_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.hell_hound.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "death_rattle_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.hellfire_bloater.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "taunt_keyword",
-            "holy_shield_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.holy_praetorian.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.holy_priest.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.hunter.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.imp.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword",
-            "immune_to_retaliation_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.imperial_griffin.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "taunt_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.imperial_guard.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.insatiable_djinn.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.juggernaut.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword",
-            "death_rattle_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.kraken.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.lamasu.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "cleave_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.landsknecht.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword",
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.lava_spawn.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.lesser_air_elemental.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.lesser_light_elemental.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.librarian.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.lingering_ghost.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "death_rattle_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.living_nightmare.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "cleave_keyword",
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.lizardman.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.loyal_griffin.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.magic_peddler.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "death_rattle_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.makeshift_golem.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.manastorm_titan.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword",
-            "attack_twice_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.master_hunter.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.mercenary_archer.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.minotaur_brute.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.moon_phoenix.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "taunt_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.mother_treant.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword",
-            "stealth_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.mystic_hunter.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "attack_twice_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.namtaru_channeler.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.nature_elemental.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.necromancer_apprentice.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.neophyte_lich.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.nethermancer.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "lifeleech_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.newborn_vampire.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "taunt_keyword",
-            "spell_immune_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.obsidian_gargoyle.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.osmotic_breeder.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "cleave_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.panther_warrior.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "stealth_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.pao_scout.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "stealth_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.pao_veteran.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword",
-            "resurrection_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.phoenix.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword",
-            "immune_to_retaliation_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.pixie.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.plague_zombie.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "spell_immune_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.pristine_unicorn.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword",
-            "taunt_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.putrid_dragon.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.raider.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "immune_to_retaliation_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.rakshasa_raja.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.ranaar_harpy.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.ranger_tutor.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "taunt_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.ravager.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "immune_to_retaliation_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.rogue_mercenary.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "death_rattle_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.rotting_mummy.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "taunt_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.rotting_zombie.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword",
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.sandalphon_lord_of_power.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "attack_twice_keyword",
-            "immune_to_retaliation_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.sargon.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword",
-            "attack_twice_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.scattershot_marksman.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.sellsword_thug.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "immune_to_retaliation_keyword",
-            "cleave_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.sentinel_of_the_ages.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.serpentfly.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "stealth_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.shadow_breeder.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "stealth_keyword",
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.sharpshooter.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword",
-            "fly_keyword",
-            "cleave_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.shi-no-shi.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.siham_spirit_severer.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "immune_to_retaliation_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.silver_unicorn.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.simurgh.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "death_rattle_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.sinithala.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.skeleton_master.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.skeleton_spearman.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "taunt_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.sleeping_bear.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.soul-consuming_efreet.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword",
-            "onkill_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.soul_consuming_lich.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.soul_consuming_wraith.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.spell_stealer_heretic.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.spirit_bound_djinn.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "stealth_keyword",
-            "onkill_keyword",
-            "immune_to_retaliation_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.springing_lynx.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "cleave_keyword",
-            "fly_keyword",
-            "immune_to_retaliation_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.sprite.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "immune_to_retaliation_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.succubus.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "stun_touch_keyword",
-            "immune_to_retaliation_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.succubus_seducer.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "holy_shield_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.sun_deer.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword",
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.surging_djinn.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword",
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.surging_titan.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword",
-            "cleave_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.swelling_breeder.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "immune_to_retaliation_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.swift_blade.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.thrall_of_hatred.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "taunt_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.titan.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "stealth_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.trap_master.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "taunt_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.undead_minotaur.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "spell_immune_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.unicorn.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "cleave_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.ur-khrag_enforcer.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.vampire_assassin.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "taunt_keyword",
-            "lifeleech_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.vampire_guard.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword",
-            "immune_to_retaliation_keyword",
-            "lifeleech_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.vampire_knight.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword",
-            "immune_to_retaliation_keyword",
-            "lifeleech_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.vampire_lord.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "stun_touch_keyword",
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.vengeful_spectre.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "taunt_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.warbound_cyclops.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "immune_to_retaliation_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.warden_apprentice.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.warrior_seraph.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.watchman.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "stealth_keyword",
-            "cleave_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.white_tiger.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.wizard_tutor.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.wolf_guard.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.wyngaal.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "fly_keyword",
-            "ranged_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.wyvern_rider.name"
-    },
-    {
-      "fields": [
-        {
-          "field": "keywords",
-          "new": [],
-          "old": [
-            "battle_cry_keyword"
-          ]
-        }
-      ],
-      "name_key": "card.unit.ylthin.name"
     }
   ],
   "date": "2026-12-22",
-  "hidden_changes": [],
+  "hidden_changes": [
+    "Sea Elf Pirate"
+  ],
   "initial": false,
-  "removed": [],
-  "rotation_week": "",
-  "unreleased_added": [],
+  "removed": [
+    "Clashing tides",
+    "Cold Fear"
+  ],
+  "rotation_week": "2026-12-22",
+  "unreleased_added": [
+    "card.artifact.helmet_of_the_naga_lord.name",
+    "card.artifact.libram_of_last_rites.name",
+    "card.building.hidden_temple.name",
+    "card.building.holy_lighthouse.name",
+    "card.building.kabuki_dojo.name",
+    "card.building.mass_grave.name",
+    "card.spell.air.storm_arrows.name",
+    "card.spell.dark.bone_to_bone.name",
+    "card.spell.light.cleanse.name",
+    "card.spell.neutral.reserves.name",
+    "card.spell.prime.soul_syphon.name",
+    "card.spell.water.clashing_tides.name",
+    "card.spell.water.focused_mind.name",
+    "card.unit.coral_priestess.name",
+    "card.unit.fire_goat.name",
+    "card.unit.hatching_breeder.name",
+    "card.unit.honor_bound_kami.name",
+    "card.unit.kabuki_sentry.name",
+    "card.unit.kabuki_tei.name",
+    "card.unit.madcap_imp.name",
+    "card.unit.naga_tide_master.name",
+    "card.unit.naga_warrior.name",
+    "card.unit.okane_no_okane.name",
+    "card.unit.shalan_voice_of_the_lotus.name",
+    "card.unit.shanriya_guard.name",
+    "card.unit.shinje_warrior.name",
+    "card.unit.shinobi_blackmailer.name",
+    "card.unit.shinobi_gunshi.name",
+    "card.unit.shinobi_whisperer.name",
+    "card.unit.venerable_kappa.name"
+  ],
   "version": "9.0.1640",
   "version_known": true
 }

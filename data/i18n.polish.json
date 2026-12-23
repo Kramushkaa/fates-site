@@ -24,33 +24,73 @@
       "desc": "Może atakować dwa razy.",
       "name": "Podwójny atak"
     },
+    "battle_cry_keyword": {
+      "desc": "Po zagraniu aktywujesz następujący efekt.",
+      "name": "Rozmieszczenie"
+    },
     "cleave_keyword": {
       "desc": "Ataki zadają obrażenia również sąsiadującym bytom.",
       "name": "Rozpłatanie"
+    },
+    "death_rattle_keyword": {
+      "desc": "Gdy ten byt umrze, wywołujesz następujący efekt.",
+      "name": "Śmierć"
     },
     "fly_keyword": {
       "desc": "Brak możliwości zaatakowania przez postacie bez umiejętności Lot lub Atak z dystansu.",
       "name": "Lot"
     },
+    "fragile_keyword": {
+      "desc": "Ta karta zostanie zniszczona, jeśli zaatakuje, odniesie obrażenia od ataku lub na koniec rundy.",
+      "name": "Kruchość"
+    },
+    "holy_shield_keyword": {
+      "desc": "Pochłania następne zadane obrażenia.",
+      "name": "Święta Tarcza"
+    },
+    "immune_to_retaliation_keyword": {
+      "desc": "Kiedy ta postać atakuje, cel nie może odpowiedzieć kontratakiem.",
+      "name": "Odporność na kontratak"
+    },
     "lifeleech_keyword": {
       "desc": "Przywraca zdrowie równe zadanym obrażeniom.",
       "name": "Wysysanie życia"
+    },
+    "onkill_keyword": {
+      "desc": "Aktywuje się, gdy ta postać zniszczy istotę.",
+      "name": "Uśmierć"
     },
     "ranged_keyword": {
       "desc": "Może atakować bez narażania się na kontratak. Może atakować postacie z umiejętnością Lot.",
       "name": "Atak z dystansu"
     },
+    "resurrection_keyword": {
+      "desc": "",
+      "name": "Resurrection"
+    },
     "spell_immune_keyword": {
       "desc": "Odporność na wszystkie efekty zaklęć i obrażenia niezależnie od tego, czy podchodzą od sojuszników czy wrogów.",
       "name": "Odporność na zaklęcia"
+    },
+    "stealth_keyword": {
+      "desc": "Tej jednostki nie można zaatakować za pomocą czarów i efektów.\nEfekt jest usuwany, gdy jednostka zaatakuje lub odniesie obrażenia, lub gdy tura się zakończy.",
+      "name": "Ukrycie"
     },
     "stun_touch_keyword": {
       "desc": "Do końca rundy ogłuszone postacie nie mogą atakować, kontratakować ani zostać aktywowane.",
       "name": "Ogłuszenie"
     },
+    "surge_keyword": {
+      "desc": "Można zagrać z ręki podczas fazy walki.",
+      "name": "Wezbranie"
+    },
     "taunt_keyword": {
       "desc": "Postacie przeciwnika muszą najpierw atakować postacie z Obrońcą.",
       "name": "Obrońca"
+    },
+    "unstoppable_keyword": {
+      "desc": "Może ignorować efekty Obrońcy podczas ataku.",
+      "name": "Niepowstrzymanie"
     }
   },
   "language": "polish",

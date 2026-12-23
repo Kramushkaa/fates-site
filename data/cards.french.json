@@ -1,6 +1,5 @@
 {
   "texts": {
-    "A wave of supernatural cold sweeps across the battlefield, freezing courage as surely as it freezes flesh.": "",
     "Amulet of Health": "",
     "Arcane Bracelet": "",
     "At the end of the round, Shelve 2. You may only play 2 cards per round while this is in play.": "",
@@ -8,9 +7,7 @@
     "At the start of the fight, give +1 Health to a random friendly creature.": "",
     "Clashing tides": "",
     "Cold Fear": "",
-    "Creatures with 2 Atk or below cannot attack this round.": "",
     "Deal 1 damage to target entity.": "",
-    "Deal 2 damage to all Creatures": "",
     "Deal 2 damage to target creature. Deal 2 damage again if the target is a Demon or an Undead.": "",
     "Deploy: Banish target opponent creature that cost 3 or less. Summon a copy of it.": "",
     "Discard your hand, draw as many cards.": "",
@@ -32,7 +29,6 @@
     "Target creature gains 'Luck: Deal 3 extra damages.' until end of round.<br>Draw 1 card.": "",
     "Twilight": "",
     "Visions": "",
-    "When opposing currents collide, even the strongest warriors are dragged beneath the fury of the waters.": "",
     "Word of Light": "",
     "card.artifact.amulet_of_necromancy.desc": "Quand vous invoquez un Mort-vivant, lui donne +2 Attaque.",
     "card.artifact.amulet_of_necromancy.lore": "Il en émane les lointains échos d'âmes disparues de longue date, qui raffermissent le lien du porteur avec la mort.",
@@ -697,7 +693,7 @@
     "card.unit.acamas_champion_of_the_bloodhorn.desc": "[k]Déploiement :[/k] Déclenche la [k]Rage[/k] des personnages alliés, deux fois.",
     "card.unit.acamas_champion_of_the_bloodhorn.lore": "Parmi les premiers Cyclopes créés, Acamas motive ses guerriers par une fureur que nulle chaîne ne pourrait contenir.\n« La douleur est le tambour de la victoire. »",
     "card.unit.acamas_champion_of_the_bloodhorn.name": "Acamas, Champion des Corne-Sang",
-    "card.unit.adventure.wretched_ghoul_02.desc": "[k]Frappe : étourdissement[/k]",
+    "card.unit.adventure.wretched_ghoul_03.desc": "[k]Immunité contre les sorts[/k]",
     "card.unit.adventure.wretched_ghoul_04.desc": "[k]Balayage[/k]",
     "card.unit.agyn_mercenary.desc": "À la fin de la manche, gagne +1/+1 par pièce d'or non dépensée.",
     "card.unit.agyn_mercenary.lore": "Forgés dans les campagnes désertiques de la Péninsule d'Agyn, ces guerriers se battent pour leur solde, mais jamais sans honneur.\n« L'or est utile. Mais la vengeance est plus rémunératrice. »",

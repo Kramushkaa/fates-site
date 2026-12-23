@@ -1,6 +1,5 @@
 {
   "texts": {
-    "A wave of supernatural cold sweeps across the battlefield, freezing courage as surely as it freezes flesh.": "",
     "Amulet of Health": "",
     "Arcane Bracelet": "",
     "At the end of the round, Shelve 2. You may only play 2 cards per round while this is in play.": "",
@@ -8,9 +7,7 @@
     "At the start of the fight, give +1 Health to a random friendly creature.": "",
     "Clashing tides": "",
     "Cold Fear": "",
-    "Creatures with 2 Atk or below cannot attack this round.": "",
     "Deal 1 damage to target entity.": "",
-    "Deal 2 damage to all Creatures": "",
     "Deal 2 damage to target creature. Deal 2 damage again if the target is a Demon or an Undead.": "",
     "Deploy: Banish target opponent creature that cost 3 or less. Summon a copy of it.": "",
     "Discard your hand, draw as many cards.": "",
@@ -32,7 +29,6 @@
     "Target creature gains 'Luck: Deal 3 extra damages.' until end of round.<br>Draw 1 card.": "",
     "Twilight": "",
     "Visions": "",
-    "When opposing currents collide, even the strongest warriors are dragged beneath the fury of the waters.": "",
     "Word of Light": "",
     "card.artifact.amulet_of_necromancy.desc": "Cuando invocas a una criatura no muerta, le proporciona +2 de ataque.",
     "card.artifact.amulet_of_necromancy.lore": "Un sombrío amuleto popular entre los nigromantes. Susurra débiles ecos de almas desaparecidas hace mucho tiempo, lo que refuerza el vínculo de su portador con la muerte.",
@@ -697,7 +693,7 @@
     "card.unit.acamas_champion_of_the_bloodhorn.desc": "[k]Despliegue:[/k] Los personajes aliados se [k]Enfurecen[/k] al instante dos veces.",
     "card.unit.acamas_champion_of_the_bloodhorn.lore": "Acamas, uno de los primeros cíclopes creados, lidera a sus guerreros a la batalla con una furia que no hay cadena capaz de contener.\n«El dolor marca el ritmo de la victoria».",
     "card.unit.acamas_champion_of_the_bloodhorn.name": "Acamas, Campeón del Sanguinocuerno",
-    "card.unit.adventure.wretched_ghoul_02.desc": "[k]Golpe: Aturdimiento[/k]",
+    "card.unit.adventure.wretched_ghoul_03.desc": "[k]Inmunidad a hechizos[/k]",
     "card.unit.adventure.wretched_ghoul_04.desc": "[k]Ensartar[/k]",
     "card.unit.agyn_mercenary.desc": "Al final de la ronda, proporciona +1/+1 por cada unidad de oro sin gastar.",
     "card.unit.agyn_mercenary.lore": "Forjados en las campañas del desierto de la península de Agyn, estos guerreros luchan por dinero, pero nunca sin honor.\n«El oro es bueno, pero la venganza compensa más».",

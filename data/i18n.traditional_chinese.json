@@ -24,33 +24,73 @@
       "desc": "可攻擊兩次。",
       "name": "雙擊"
     },
+    "battle_cry_keyword": {
+      "desc": "打出時觸發以下效果。",
+      "name": "部署"
+    },
     "cleave_keyword": {
       "desc": "攻擊時對相鄰個體造成傷害。",
       "name": "劈砍"
+    },
+    "death_rattle_keyword": {
+      "desc": "當此個體死亡時，觸發以下效果。",
+      "name": "死亡"
     },
     "fly_keyword": {
       "desc": "無法受到沒有飛行或遠程的角色攻擊。",
       "name": "飛行"
     },
+    "fragile_keyword": {
+      "desc": "此卡牌發動攻擊、受到攻擊傷害，或回合結束時，便會被摧毀。",
+      "name": "易碎"
+    },
+    "holy_shield_keyword": {
+      "desc": "吸收下一次傷害。",
+      "name": "聖盾"
+    },
+    "immune_to_retaliation_keyword": {
+      "desc": "此角色攻擊時，目標不會反擊。",
+      "name": "免疫反擊"
+    },
     "lifeleech_keyword": {
       "desc": "恢復等同造成傷害的生命值。",
       "name": "生命吸取"
+    },
+    "onkill_keyword": {
+      "desc": "當此角色摧毀一個生物時觸發。",
+      "name": "屠殺"
     },
     "ranged_keyword": {
       "desc": "攻擊時不會受到反擊。可以攻擊擁有飛行的角色。",
       "name": "遠程"
     },
+    "resurrection_keyword": {
+      "desc": "",
+      "name": "Resurrection"
+    },
     "spell_immune_keyword": {
       "desc": "免疫所有法術效果與傷害，無論是我方或敵方施放法術。",
       "name": "免疫法術"
+    },
+    "stealth_keyword": {
+      "desc": "無法被法術和效果指定為目標，也無法被攻擊。\n單位攻擊或受到傷害，或回合結束時，移除此效果。",
+      "name": "隱形"
     },
     "stun_touch_keyword": {
       "desc": "暈眩的角色無法攻擊、反擊或啟動，直到回合結束。",
       "name": "暈眩"
     },
+    "surge_keyword": {
+      "desc": "可在戰鬥階段從手牌中打出。",
+      "name": "奇襲"
+    },
     "taunt_keyword": {
       "desc": "敵方角色必須先攻擊擁有守護者的角色。",
       "name": "守護者"
+    },
+    "unstoppable_keyword": {
+      "desc": "攻擊時可無視守護者效果。",
+      "name": "攻堅"
     }
   },
   "language": "traditional_chinese",

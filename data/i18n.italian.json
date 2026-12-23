@@ -24,33 +24,73 @@
       "desc": "Può attaccare due volte.",
       "name": "Doppio attacco"
     },
+    "battle_cry_keyword": {
+      "desc": "Quando viene giocata, innesca il seguente effetto.",
+      "name": "Schieramento"
+    },
     "cleave_keyword": {
       "desc": "Gli attacchi danneggiano anche le entità adiacenti.",
       "name": "Spacca"
+    },
+    "death_rattle_keyword": {
+      "desc": "Quando questa entità muore, innesca il seguente effetto.",
+      "name": "Morte"
     },
     "fly_keyword": {
       "desc": "Non può essere attaccato da personaggi senza Volare o A distanza.",
       "name": "Volare"
     },
+    "fragile_keyword": {
+      "desc": "Questa carta verrà distrutta se attacca, se subisce danni da un attacco o alla fine del round.",
+      "name": "Fragile"
+    },
+    "holy_shield_keyword": {
+      "desc": "Assorbi il danno successivo.",
+      "name": "Scudo sacro"
+    },
+    "immune_to_retaliation_keyword": {
+      "desc": "Quando questo personaggio attacca, il bersaglio non può contrattaccare.",
+      "name": "Immune alle ritorsioni"
+    },
     "lifeleech_keyword": {
       "desc": "Ripristina la Salute in quantità pari al danno inflitto.",
       "name": "Sanguisuga vitale"
+    },
+    "onkill_keyword": {
+      "desc": "Si attiva quando questo personaggio distrugge una creatura.",
+      "name": "Uccidi"
     },
     "ranged_keyword": {
       "desc": "Può attaccare senza subire ritorsioni. Può attaccare i personaggi con Volare.",
       "name": "A distanza"
     },
+    "resurrection_keyword": {
+      "desc": "",
+      "name": "Resurrection"
+    },
     "spell_immune_keyword": {
       "desc": "Immune a tutti gli effetti e danni degli incantesimi, lanciati dagli alleati o dai nemici.",
       "name": "Immune agli incantesimi"
+    },
+    "stealth_keyword": {
+      "desc": "Non bersagliabile da magie ed effetti e non può essere attaccato.\nRimosso quando l'unità attacca o subisce danni, oppure alla fine del turno.",
+      "name": "Furtività"
     },
     "stun_touch_keyword": {
       "desc": "I personaggi storditi non possono attaccare, contrattaccare o essere attivati fino alla fine del round.",
       "name": "Stordimento"
     },
+    "surge_keyword": {
+      "desc": "Può essere giocata dalla mano durante la fase di combattimento.",
+      "name": "Picco"
+    },
     "taunt_keyword": {
       "desc": "I personaggi avversari devono prima attaccare i personaggi con Protettore.",
       "name": "Protettore"
+    },
+    "unstoppable_keyword": {
+      "desc": "Può ignorare gli effetti di Protettore quando attacca.",
+      "name": "Inarrestabile"
     }
   },
   "language": "italian",

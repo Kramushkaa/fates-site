@@ -24,33 +24,73 @@
       "desc": "Puede atacar dos veces.",
       "name": "Ataque doble"
     },
+    "battle_cry_keyword": {
+      "desc": "Activa el siguiente efecto al jugarla.",
+      "name": "Despliegue"
+    },
     "cleave_keyword": {
       "desc": "Los ataques también dañan a las entidades cercanas.",
       "name": "Ensartar"
+    },
+    "death_rattle_keyword": {
+      "desc": "Activa el siguiente efecto cuando esta entidad muere.",
+      "name": "Muerte"
     },
     "fly_keyword": {
       "desc": "Los personajes sin Vuelo o largo alcance no pueden atacarlo.",
       "name": "Vuelo"
     },
+    "fragile_keyword": {
+      "desc": "Esta carta será destruida si ataca, recibe daño de un ataque o al final de la ronda.",
+      "name": "Fragilidad"
+    },
+    "holy_shield_keyword": {
+      "desc": "Absorbe la siguiente cantidad de daño.",
+      "name": "Escudo Sagrado"
+    },
+    "immune_to_retaliation_keyword": {
+      "desc": "Cuando este personaje ataca, el objetivo no puede contraatacar.",
+      "name": "Inmune a represalias"
+    },
     "lifeleech_keyword": {
       "desc": "Restaura una cantidad de salud equivalente al daño infligido.",
       "name": "Robavidas"
+    },
+    "onkill_keyword": {
+      "desc": "Se activa cuando este personaje destruye una criatura.",
+      "name": "Asesinato"
     },
     "ranged_keyword": {
       "desc": "Puede atacar sin sufrir represalias y también atacar a personajes con Vuelo.",
       "name": "Largo alcance"
     },
+    "resurrection_keyword": {
+      "desc": "",
+      "name": "Resurrection"
+    },
     "spell_immune_keyword": {
       "desc": "Es inmune a todos los efectos y daños de los hechizos, ya sean de aliados o enemigos.",
       "name": "Inmunidad a hechizos"
+    },
+    "stealth_keyword": {
+      "desc": "Vuelve a la unidad invulnerable a los hechizos y efectos, y no la pueden atacar.\nSe elimina cuando la unidad ataca o recibe daño, o cuando finaliza el turno.",
+      "name": "Sigilo"
     },
     "stun_touch_keyword": {
       "desc": "Los personajes aturdidos no pueden atacar, contraatacar ni ser activados hasta el final de la ronda.",
       "name": "Aturdimiento"
     },
+    "surge_keyword": {
+      "desc": "Se puede jugar desde la mano durante la fase de combate.",
+      "name": "Sobrecarga"
+    },
     "taunt_keyword": {
       "desc": "Los oponentes deben atacar primero a los personajes con Protector.",
       "name": "Protector"
+    },
+    "unstoppable_keyword": {
+      "desc": "Puede ignorar los efectos de Protector al atacar.",
+      "name": "Imparable"
     }
   },
   "language": "spanish",

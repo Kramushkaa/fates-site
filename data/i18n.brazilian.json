@@ -24,33 +24,73 @@
       "desc": "Pode atacar duas vezes.",
       "name": "Ataque Duplo"
     },
+    "battle_cry_keyword": {
+      "desc": "Acione o seguinte efeito ao ser jogada.",
+      "name": "Posicionar"
+    },
     "cleave_keyword": {
       "desc": "Os ataques também causam dano a entidades adjacentes.",
       "name": "Fender"
+    },
+    "death_rattle_keyword": {
+      "desc": "Acione o seguinte efeito quando esta entidade morrer.",
+      "name": "Morte"
     },
     "fly_keyword": {
       "desc": "Não pode ser atacado por personagens sem Voo ou Longo Alcance.",
       "name": "Voo"
     },
+    "fragile_keyword": {
+      "desc": "Esta carta será destruída se atacar, receber dano de um ataque ou ao final da rodada.",
+      "name": "Frágil"
+    },
+    "holy_shield_keyword": {
+      "desc": "Absorva a próxima ocorrência de dano.",
+      "name": "Escudo Sagrado"
+    },
+    "immune_to_retaliation_keyword": {
+      "desc": "Quando esse personagem ataca, o alvo não pode revidar.",
+      "name": "Imune a Retaliação"
+    },
     "lifeleech_keyword": {
       "desc": "Restaure Vida em quantidade equivalente ao dano causado.",
       "name": "Dreno de Vida"
+    },
+    "onkill_keyword": {
+      "desc": "Ativa quando este personagem destrói uma criatura.",
+      "name": "Massacrar"
     },
     "ranged_keyword": {
       "desc": "Pode atacar sem sofrer retaliação. Pode atacar personagens com Voo.",
       "name": "Longo Alcance"
     },
+    "resurrection_keyword": {
+      "desc": "",
+      "name": "Resurrection"
+    },
     "spell_immune_keyword": {
       "desc": "Imune a todos os efeitos e danos de feitiços, sejam conjurados por aliados ou inimigos.",
       "name": "Imune a feitiços"
+    },
+    "stealth_keyword": {
+      "desc": "Não pode ser alvo de feitiços e efeitos, e não pode ser atacado.\nRemovido quando a unidade ataca ou recebe dano, ou quando o turno termina.",
+      "name": "Furtividade"
     },
     "stun_touch_keyword": {
       "desc": "Personagens Atordoados não podem atacar, retaliar ou ser ativados até o final da rodada.",
       "name": "Atordoamento"
     },
+    "surge_keyword": {
+      "desc": "Pode ser jogada da mão durante a fase de luta.",
+      "name": "Surto"
+    },
     "taunt_keyword": {
       "desc": "Os personagens adversários devem atacar primeiro os personagens com Protetor.",
       "name": "Protetor"
+    },
+    "unstoppable_keyword": {
+      "desc": "Pode ignorar efeitos de Protetor ao atacar.",
+      "name": "Irrefreável"
     }
   },
   "language": "brazilian",

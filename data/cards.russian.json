@@ -1,6 +1,5 @@
 {
   "texts": {
-    "A wave of supernatural cold sweeps across the battlefield, freezing courage as surely as it freezes flesh.": "",
     "Amulet of Health": "",
     "Arcane Bracelet": "",
     "At the end of the round, Shelve 2. You may only play 2 cards per round while this is in play.": "",
@@ -8,9 +7,7 @@
     "At the start of the fight, give +1 Health to a random friendly creature.": "",
     "Clashing tides": "",
     "Cold Fear": "",
-    "Creatures with 2 Atk or below cannot attack this round.": "",
     "Deal 1 damage to target entity.": "",
-    "Deal 2 damage to all Creatures": "",
     "Deal 2 damage to target creature. Deal 2 damage again if the target is a Demon or an Undead.": "",
     "Deploy: Banish target opponent creature that cost 3 or less. Summon a copy of it.": "",
     "Discard your hand, draw as many cards.": "",
@@ -32,7 +29,6 @@
     "Target creature gains 'Luck: Deal 3 extra damages.' until end of round.<br>Draw 1 card.": "",
     "Twilight": "",
     "Visions": "",
-    "When opposing currents collide, even the strongest warriors are dragged beneath the fury of the waters.": "",
     "Word of Light": "",
     "card.artifact.amulet_of_necromancy.desc": "Каждый раз, когда вы призываете существо-нежить, дает ему +2 к атаке.",
     "card.artifact.amulet_of_necromancy.lore": "Мрачный амулет, благодаря которому некроманты лучше слышат потусторонний шепот мертвых и повелевают магией смерти.",
@@ -697,7 +693,7 @@
     "card.unit.acamas_champion_of_the_bloodhorn.desc": "[k]Размещение:[/k] союзники мгновенно используют [k]Ярость[/k] дважды.",
     "card.unit.acamas_champion_of_the_bloodhorn.lore": "Акамас — один из перворожденных циклопов. Ярость, с которой он ведет своих воинов в бой, не могут сдержать никакие цепи.\n«Боль — это музыка победы».",
     "card.unit.acamas_champion_of_the_bloodhorn.name": "Акамас, воитель Кровавого рога",
-    "card.unit.adventure.wretched_ghoul_02.desc": "[k]Удар: оглушение[/k]",
+    "card.unit.adventure.wretched_ghoul_03.desc": "[k]Иммунитет к заклинаниям[/k]",
     "card.unit.adventure.wretched_ghoul_04.desc": "[k]Рассекающий удар[/k]",
     "card.unit.agyn_mercenary.desc": "В конце раунда получает +1/+1 за каждую ед. непотраченного золота.",
     "card.unit.agyn_mercenary.lore": "Эти воины, закаленные в пустынных войнах полуострова Агин, сражаются за деньги. Сражаются с честью.\n«Золото — это хорошо. Но возмездие — еще лучше».",

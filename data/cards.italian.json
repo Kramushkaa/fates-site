@@ -1,6 +1,5 @@
 {
   "texts": {
-    "A wave of supernatural cold sweeps across the battlefield, freezing courage as surely as it freezes flesh.": "",
     "Amulet of Health": "",
     "Arcane Bracelet": "",
     "At the end of the round, Shelve 2. You may only play 2 cards per round while this is in play.": "",
@@ -8,9 +7,7 @@
     "At the start of the fight, give +1 Health to a random friendly creature.": "",
     "Clashing tides": "",
     "Cold Fear": "",
-    "Creatures with 2 Atk or below cannot attack this round.": "",
     "Deal 1 damage to target entity.": "",
-    "Deal 2 damage to all Creatures": "",
     "Deal 2 damage to target creature. Deal 2 damage again if the target is a Demon or an Undead.": "",
     "Deploy: Banish target opponent creature that cost 3 or less. Summon a copy of it.": "",
     "Discard your hand, draw as many cards.": "",
@@ -32,7 +29,6 @@
     "Target creature gains 'Luck: Deal 3 extra damages.' until end of round.<br>Draw 1 card.": "",
     "Twilight": "",
     "Visions": "",
-    "When opposing currents collide, even the strongest warriors are dragged beneath the fury of the waters.": "",
     "Word of Light": "",
     "card.artifact.amulet_of_necromancy.desc": "Ogni volta che evochi una creatura Non morta, conferiscile +2 Attacco.",
     "card.artifact.amulet_of_necromancy.lore": "Un amuleto sinistro, prediletto dai necromanti, che sussurra deboli echi di anime ormai scomparse, rafforzando il legame di chi lo indossa con la morte.",
@@ -697,7 +693,7 @@
     "card.unit.acamas_champion_of_the_bloodhorn.desc": "[k]Schieramento:[/k] I personaggi amici ottengono [k]Furia[/k] all'istante due volte.",
     "card.unit.acamas_champion_of_the_bloodhorn.lore": "Acamas, uno dei primi ciclopi mai creati, spinge i suoi guerrieri in battaglia con una furia che nessuna catena potrebbe mai contenere.\n\"Il dolore è il battito del tamburo della vittoria.\"",
     "card.unit.acamas_champion_of_the_bloodhorn.name": "Acamas, Campione del Corno di sangue",
-    "card.unit.adventure.wretched_ghoul_02.desc": "[k]Colpo: Stordimento[/k]",
+    "card.unit.adventure.wretched_ghoul_03.desc": "[k]Immune agli incantesimi[/k]",
     "card.unit.adventure.wretched_ghoul_04.desc": "[k]Spacca[/k]",
     "card.unit.agyn_mercenary.desc": "Alla fine del round, ottieni +1/+1 per ogni unità d'oro non spesa.",
     "card.unit.agyn_mercenary.lore": "Forgiati nelle campagne desertiche della penisola di Agyn, questi guerrieri combattono per denaro, ma mai senza onore.\n\"L'oro è una cosa buona. Ma la vendetta paga di più.\"",

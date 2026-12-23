@@ -1,6 +1,5 @@
 {
   "texts": {
-    "A wave of supernatural cold sweeps across the battlefield, freezing courage as surely as it freezes flesh.": "",
     "Amulet of Health": "",
     "Arcane Bracelet": "",
     "At the end of the round, Shelve 2. You may only play 2 cards per round while this is in play.": "",
@@ -8,9 +7,7 @@
     "At the start of the fight, give +1 Health to a random friendly creature.": "",
     "Clashing tides": "",
     "Cold Fear": "",
-    "Creatures with 2 Atk or below cannot attack this round.": "",
     "Deal 1 damage to target entity.": "",
-    "Deal 2 damage to all Creatures": "",
     "Deal 2 damage to target creature. Deal 2 damage again if the target is a Demon or an Undead.": "",
     "Deploy: Banish target opponent creature that cost 3 or less. Summon a copy of it.": "",
     "Discard your hand, draw as many cards.": "",
@@ -32,7 +29,6 @@
     "Target creature gains 'Luck: Deal 3 extra damages.' until end of round.<br>Draw 1 card.": "",
     "Twilight": "",
     "Visions": "",
-    "When opposing currents collide, even the strongest warriors are dragged beneath the fury of the waters.": "",
     "Word of Light": "",
     "card.artifact.amulet_of_necromancy.desc": "アンデッドクリーチャーを召喚するたびに、そのクリーチャーに攻撃力+2を与える。",
     "card.artifact.amulet_of_necromancy.lore": "ネクロマンサーが好む陰鬱な護符。遠い昔の魂のかすかな響きをささやき、身に着ける者の死との絆を深める。",
@@ -697,7 +693,7 @@
     "card.unit.acamas_champion_of_the_bloodhorn.desc": "[k]配備：[/k]味方キャラクターが即座に[k]激昂[/k]する（2回誘発）。",
     "card.unit.acamas_champion_of_the_bloodhorn.lore": "最初に創造されたサイクロプスの一人であるアカマスは、いかなる鎖でも縛れぬ激怒をもって戦士たちを戦場へと駆り立てる。\n「痛みとは、勝利の太鼓の音だ」",
     "card.unit.acamas_champion_of_the_bloodhorn.name": "ブラッドホーンの勇者、アカマス",
-    "card.unit.adventure.wretched_ghoul_02.desc": "[k]打撃：スタン[/k]",
+    "card.unit.adventure.wretched_ghoul_03.desc": "[k]呪文無効[/k]",
     "card.unit.adventure.wretched_ghoul_04.desc": "[k]薙ぎ払い[/k]",
     "card.unit.agyn_mercenary.desc": "ラウンド終了時、未使用のゴールド1枚につき+1/+1を得る。",
     "card.unit.agyn_mercenary.lore": "アギン半島の砂漠戦で鍛え抜かれた戦士たちは、金のために戦うが名誉を捨てることはない。\n「ゴールドは悪くないが、復讐のほうが金払いがいい」",

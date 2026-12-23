@@ -1,6 +1,5 @@
 {
   "texts": {
-    "A wave of supernatural cold sweeps across the battlefield, freezing courage as surely as it freezes flesh.": "",
     "Amulet of Health": "",
     "Arcane Bracelet": "",
     "At the end of the round, Shelve 2. You may only play 2 cards per round while this is in play.": "",
@@ -8,9 +7,7 @@
     "At the start of the fight, give +1 Health to a random friendly creature.": "",
     "Clashing tides": "",
     "Cold Fear": "",
-    "Creatures with 2 Atk or below cannot attack this round.": "",
     "Deal 1 damage to target entity.": "",
-    "Deal 2 damage to all Creatures": "",
     "Deal 2 damage to target creature. Deal 2 damage again if the target is a Demon or an Undead.": "",
     "Deploy: Banish target opponent creature that cost 3 or less. Summon a copy of it.": "",
     "Discard your hand, draw as many cards.": "",
@@ -32,7 +29,6 @@
     "Target creature gains 'Luck: Deal 3 extra damages.' until end of round.<br>Draw 1 card.": "",
     "Twilight": "",
     "Visions": "",
-    "When opposing currents collide, even the strongest warriors are dragged beneath the fury of the waters.": "",
     "Word of Light": "",
     "card.artifact.amulet_of_necromancy.desc": "ทุกครั้งที่คุณเรียกสิ่งมีชีวิตอันเดดออกมา ให้พลังโจมตี +2 หน่วยแก่มัน",
     "card.artifact.amulet_of_necromancy.lore": "เครื่องรางอันน่ากลัวที่ผู้ใช้เวทแห่งความตายโปรดปราน ถ่ายทอดซึ่งเสียงสะท้อนอันเลือนรางของวิญญาณที่ล่วงลับไปนานแล้ว ทำให้ผู้สวมใส่มีความผูกพันกับความตายมากยิ่งขึ้น",
@@ -697,7 +693,7 @@
     "card.unit.acamas_champion_of_the_bloodhorn.desc": "[k]วางพล:[/k] ตัวละครฝ่ายเดียวกันจะ [k]โกรธเกรี้ยว[/k] ทันที สองครั้ง",
     "card.unit.acamas_champion_of_the_bloodhorn.lore": "อะคามัส ยักษ์ตาเดียวตนแรกๆ ที่ถูกสร้างขึ้น นำเหล่านักรบของเขาเข้าสู่สมรภูมิด้วยความเดือดดาลที่ไม่มีพันธนาการใดจะหยุดยั้งได้\n“ความเจ็บปวดคือจังหวะกลองแห่งชัยชนะ”",
     "card.unit.acamas_champion_of_the_bloodhorn.name": "อะคามัส นักรบเขาโลหิต",
-    "card.unit.adventure.wretched_ghoul_02.desc": "[k]จู่โจม: สตัน[/k]",
+    "card.unit.adventure.wretched_ghoul_03.desc": "[k]ต้านทานคาถา[/k]",
     "card.unit.adventure.wretched_ghoul_04.desc": "[k]ฟันกระจาย[/k]",
     "card.unit.agyn_mercenary.desc": "เมื่อจบรอบ จะได้รับ +1/+1 สำหรับทองคำที่ยังไม่ได้ใช้แต่ละเหรียญ",
     "card.unit.agyn_mercenary.lore": "นักรบเหล่านี้ถูกหล่อหลอมขึ้นในสงครามกลางทะเลทรายของคาบสมุทรอะกิน ต่อสู้เพื่อเงินทอง แต่ไม่เคยไร้ซึ่งเกียรติยศ\n“ทองคำนั้นดี แต่การแก้แค้นให้ผลตอบแทนที่ดีกว่า”",

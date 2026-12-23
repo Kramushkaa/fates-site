@@ -24,33 +24,73 @@
       "desc": "Can attack twice.",
       "name": "Double Attack"
     },
+    "battle_cry_keyword": {
+      "desc": "Trigger the following effect when played.",
+      "name": "Deploy"
+    },
     "cleave_keyword": {
       "desc": "Attacks also damage adjacent entities.",
       "name": "Cleave"
+    },
+    "death_rattle_keyword": {
+      "desc": "Trigger the following effect when this entity dies.",
+      "name": "Death"
     },
     "fly_keyword": {
       "desc": "Cannot be attacked by characters without Fly or Ranged.",
       "name": "Fly"
     },
+    "fragile_keyword": {
+      "desc": "This card will be destroyed if it attacks, receives damage from an attack, or at the end of the round.",
+      "name": "Fragile"
+    },
+    "holy_shield_keyword": {
+      "desc": "Absorb the next instance of damage.",
+      "name": "Holy Shield"
+    },
+    "immune_to_retaliation_keyword": {
+      "desc": "When this character attacks, the target cannot retaliate.",
+      "name": "Immune to Retaliation"
+    },
     "lifeleech_keyword": {
       "desc": "Restore Health equal to the damage inflicted.",
       "name": "Lifeleech"
+    },
+    "onkill_keyword": {
+      "desc": "Triggers when this character destroys a creature.",
+      "name": "Slay"
     },
     "ranged_keyword": {
       "desc": "Can attack without suffering from retaliation. Can attack characters with Fly.",
       "name": "Ranged"
     },
+    "resurrection_keyword": {
+      "desc": "",
+      "name": "Resurrection"
+    },
     "spell_immune_keyword": {
       "desc": "Immune to all spell effects and damages, whether cast by allies or enemies.",
       "name": "Immune to Spell"
+    },
+    "stealth_keyword": {
+      "desc": "Untargetable by spells and effects, and cannot be attacked.\nRemoved when the unit attacks or receives damage, or when the turn ends.",
+      "name": "Stealth"
     },
     "stun_touch_keyword": {
       "desc": "Stunned characters can't attack, retaliate or be activated until end of round.",
       "name": "Stun"
     },
+    "surge_keyword": {
+      "desc": "Can be played from the hand during the fight phase.",
+      "name": "Surge"
+    },
     "taunt_keyword": {
       "desc": "Opponent characters must attack characters with Protector first.",
       "name": "Protector"
+    },
+    "unstoppable_keyword": {
+      "desc": "Can ignore Protector effects when attacking.",
+      "name": "Unstoppable"
     }
   },
   "language": "english",

@@ -24,33 +24,73 @@
       "desc": "Peut attaquer deux fois.",
       "name": "Double Attaque"
     },
+    "battle_cry_keyword": {
+      "desc": "Déclenche l'effet suivant en la jouant.",
+      "name": "Déploiement"
+    },
     "cleave_keyword": {
       "desc": "Les attaques touchent aussi les entités adjacentes.",
       "name": "Balayage"
+    },
+    "death_rattle_keyword": {
+      "desc": "Déclenche l'effet suivant à la mort de cette entité.",
+      "name": "Mort"
     },
     "fly_keyword": {
       "desc": "Les créatures sans Vol ni Portée ne peuvent pas l'attaquer.",
       "name": "Vol"
     },
+    "fragile_keyword": {
+      "desc": "Cette carte est détruite si elle attaque, subit des dégâts d'une attaque, ou à la fin de la manche.",
+      "name": "Fragile"
+    },
+    "holy_shield_keyword": {
+      "desc": "Absorbe la prochaine instance de dégâts.",
+      "name": "Bouclier sacré"
+    },
+    "immune_to_retaliation_keyword": {
+      "desc": "Quand ce personnage attaque, la cible ne peut pas riposter.",
+      "name": "Immunité contre les ripostes"
+    },
     "lifeleech_keyword": {
       "desc": "Soigne autant de points de vie que de dégâts infligés.",
       "name": "Drain de vie"
+    },
+    "onkill_keyword": {
+      "desc": "Se déclenche quand ce personnage détruit une créature.",
+      "name": "Élimination"
     },
     "ranged_keyword": {
       "desc": "Peut attaquer sans subir de riposte. Peut attaquer les personnages avec Vol.",
       "name": "Portée"
     },
+    "resurrection_keyword": {
+      "desc": "",
+      "name": "Resurrection"
+    },
     "spell_immune_keyword": {
       "desc": "Immunité contre tous les dégâts et effets des sorts, alliés comme ennemis.",
       "name": "Immunité contre les sorts"
+    },
+    "stealth_keyword": {
+      "desc": "Impossible à cibler par les sorts et effets, impossible à attaquer.\nDisparaît quand l'unité attaque ou subit des dégâts, ou à la fin du tour.",
+      "name": "Furtivité"
     },
     "stun_touch_keyword": {
       "desc": "Les personnages étourdis ne peuvent pas attaquer, riposter ni être activés jusqu'à la fin de la manche.",
       "name": "Étourdissement"
     },
+    "surge_keyword": {
+      "desc": "Jouable depuis la main pendant la phase de combat.",
+      "name": "Afflux"
+    },
     "taunt_keyword": {
       "desc": "Les personnages adverses doivent d'abord attaquer les personnages avec Protecteur.",
       "name": "Protecteur"
+    },
+    "unstoppable_keyword": {
+      "desc": "Peut ignorer les effets de Protecteur en attaquant.",
+      "name": "Inarrêtable"
     }
   },
   "language": "french",

@@ -1,6 +1,5 @@
 {
   "texts": {
-    "A wave of supernatural cold sweeps across the battlefield, freezing courage as surely as it freezes flesh.": "",
     "Amulet of Health": "",
     "Arcane Bracelet": "",
     "At the end of the round, Shelve 2. You may only play 2 cards per round while this is in play.": "",
@@ -8,9 +7,7 @@
     "At the start of the fight, give +1 Health to a random friendly creature.": "",
     "Clashing tides": "",
     "Cold Fear": "",
-    "Creatures with 2 Atk or below cannot attack this round.": "",
     "Deal 1 damage to target entity.": "",
-    "Deal 2 damage to all Creatures": "",
     "Deal 2 damage to target creature. Deal 2 damage again if the target is a Demon or an Undead.": "",
     "Deploy: Banish target opponent creature that cost 3 or less. Summon a copy of it.": "",
     "Discard your hand, draw as many cards.": "",
@@ -32,7 +29,6 @@
     "Target creature gains 'Luck: Deal 3 extra damages.' until end of round.<br>Draw 1 card.": "",
     "Twilight": "",
     "Visions": "",
-    "When opposing currents collide, even the strongest warriors are dragged beneath the fury of the waters.": "",
     "Word of Light": "",
     "card.artifact.amulet_of_necromancy.desc": "每当你召唤一个亡灵单位，使其攻击力 +2。",
     "card.artifact.amulet_of_necromancy.lore": "亡灵巫师钟爱的阴森护符，回响着逝去灵魂的微弱低语，可加深佩戴者与死亡的联系。",
@@ -697,7 +693,7 @@
     "card.unit.acamas_champion_of_the_bloodhorn.desc": "[k]部署：[/k]友方角色立即拥有[k]激怒[/k]（两次）",
     "card.unit.acamas_champion_of_the_bloodhorn.lore": "阿卡玛斯是最早被创造出来的独眼巨人之一，他以任何锁链都无法束缚的狂怒，驱使麾下战士冲锋陷阵。\n“痛苦是胜利敲响的鼓点。”",
     "card.unit.acamas_champion_of_the_bloodhorn.name": "“血角勇士”阿卡玛斯",
-    "card.unit.adventure.wretched_ghoul_02.desc": "[k]打击：眩晕[/k]",
+    "card.unit.adventure.wretched_ghoul_03.desc": "[k]法术免疫[/k]",
     "card.unit.adventure.wretched_ghoul_04.desc": "[k]范围攻击[/k]",
     "card.unit.agyn_mercenary.desc": "回合结束时，每有一枚未花费的金币，获得 +1/+1。",
     "card.unit.agyn_mercenary.lore": "这些战士在阿金半岛的沙漠战役中历经千锤百炼。虽然他们为金钱而战，但也绝不会背弃荣耀。\n“黄金固然好，复仇价更高。”",

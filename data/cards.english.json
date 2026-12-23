@@ -1,6 +1,5 @@
 {
   "texts": {
-    "A wave of supernatural cold sweeps across the battlefield, freezing courage as surely as it freezes flesh.": "",
     "Amulet of Health": "",
     "Arcane Bracelet": "",
     "At the end of the round, Shelve 2. You may only play 2 cards per round while this is in play.": "",
@@ -8,9 +7,7 @@
     "At the start of the fight, give +1 Health to a random friendly creature.": "",
     "Clashing tides": "",
     "Cold Fear": "",
-    "Creatures with 2 Atk or below cannot attack this round.": "",
     "Deal 1 damage to target entity.": "",
-    "Deal 2 damage to all Creatures": "",
     "Deal 2 damage to target creature. Deal 2 damage again if the target is a Demon or an Undead.": "",
     "Deploy: Banish target opponent creature that cost 3 or less. Summon a copy of it.": "",
     "Discard your hand, draw as many cards.": "",
@@ -32,7 +29,6 @@
     "Target creature gains 'Luck: Deal 3 extra damages.' until end of round.<br>Draw 1 card.": "",
     "Twilight": "",
     "Visions": "",
-    "When opposing currents collide, even the strongest warriors are dragged beneath the fury of the waters.": "",
     "Word of Light": "",
     "card.artifact.amulet_of_necromancy.desc": "Whenever you summon an Undead creature, give it +2 Attack.",
     "card.artifact.amulet_of_necromancy.lore": "A grim amulet favored by necromancers, whispering faint echoes of souls long gone, deepening the wearer's bond with death.",
@@ -697,7 +693,7 @@
     "card.unit.acamas_champion_of_the_bloodhorn.desc": "[k]Deploy:[/k] Friendly characters instantly [k]Enrage[/k], twice.",
     "card.unit.acamas_champion_of_the_bloodhorn.lore": "One of the first cyclopes ever created, Acamas drives his warriors into battle with fury no chain could ever contain.\n“Pain is the drumbeat of victory.”",
     "card.unit.acamas_champion_of_the_bloodhorn.name": "Acamas, Champion of the Bloodhorn",
-    "card.unit.adventure.wretched_ghoul_02.desc": "[k]Strike: Stun[/k]",
+    "card.unit.adventure.wretched_ghoul_03.desc": "[k]Immune to Spells[/k]",
     "card.unit.adventure.wretched_ghoul_04.desc": "[k]Cleave[/k]",
     "card.unit.agyn_mercenary.desc": "At the end of the round, gain +1/+1 for each unspent gold.",
     "card.unit.agyn_mercenary.lore": "Forged in the desert campaigns of Agyn Peninsula, these warriors fight for coin, but never without honor.\n\"Gold is good. But vengeance pays better.\"",
