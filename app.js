@@ -755,23 +755,22 @@
     return esc(changeValue(field, value));
   }
 
-  // Text changes carry per-language old/new strings.  Use the current
-  // language when it changed; otherwise fall back to English (if English
-  // changed) or hide the row when only other languages were touched.
+  // Text changes are language-specific: a language that did not change its
+  // localization has no text diff at all.  Only non-text fields (numbers,
+  // rarity, keywords) are shared across languages.
   function localizedTextField(change) {
     const field = change.field;
     if (field !== "desc" && field !== "name") return change;
     const oldMap = change.old_i18n || {};
     const newMap = change.new_i18n || {};
-    if (Object.prototype.hasOwnProperty.call(oldMap, LANG)
-        && Object.prototype.hasOwnProperty.call(newMap, LANG)) {
-      return Object.assign({}, change, {
-        old: oldMap[LANG],
-        new: newMap[LANG],
-      });
+    if (!Object.prototype.hasOwnProperty.call(oldMap, LANG)
+        || !Object.prototype.hasOwnProperty.call(newMap, LANG)) {
+      return null;
     }
-    if (change.old === change.new) return null;
-    return change;
+    return Object.assign({}, change, {
+      old: oldMap[LANG],
+      new: newMap[LANG],
+    });
   }
 
   function localizedFields(fields) {
@@ -1065,7 +1064,9 @@
   // A build that only moved data around stays hidden until the reader asks
   // for it.
   function releaseIsSignificant(release) {
-    return (release.change_count || 0) > 0
+    const hasVisibleChanges = (release.changes || []).some((change) =>
+      localizedFields(change.fields).length > 0);
+    return hasVisibleChanges
       || (release.removed || []).length > 0;
   }
 

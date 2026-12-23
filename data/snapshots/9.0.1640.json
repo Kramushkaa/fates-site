@@ -6633,6 +6633,46 @@
         }
       ],
       "name_key": "card.spell.dark.soulreaver.name"
+    },
+    {
+      "fields": [
+        {
+          "field": "desc",
+          "new": "Double attack\nImmune to Retaliation\nAfter attacking, gain Fly this round.",
+          "new_i18n": {
+            "brazilian": "Ataque Duplo\nImune a Retaliação\nApós atacar, ganhe Voo nesta rodada.",
+            "french": "Double Attaque\nImmunité contre les ripostes\nAprès avoir attaqué, gagne Vol jusqu'à la fin de la manche.",
+            "german": "Doppelangriff\nImmun gegen Vergeltung\nNach dem Angriff erhältst du in dieser Runde Fliegen.",
+            "italian": "Doppio attacco\nImmune alle ritorsioni\nDopo aver attaccato, ottieni Volare in questo round.",
+            "japanese": "ダブルアタック\n。反撃無効。\n攻撃後、このラウンド中飛行を得る。",
+            "korean": "이중 공격\n보복 면역\n공격 후, 이번 라운드에 비행을 얻습니다.",
+            "polish": "Podwójny atak\nOdporność na kontratak\nPo ataku zyskujesz Lot w tej rundzie.",
+            "russian": "Двойная атака\nНе получает отпора\nПосле атаки получает способность Полет до конца раунда.",
+            "simplified_chinese": "双重攻击\n不触发反击\n攻击后，本回合内获得飞行。",
+            "spanish": "Ataque doble\nInmunidad a represalias\nDespués de atacar, obtienes Vuelo en esta ronda.",
+            "thai": "โจมตีสองครั้ง\nต้านทานการตอบโต้\nหลังจากโจมตี จะได้รับสถานะบินในรอบนี้",
+            "traditional_chinese": "加倍攻擊力\n免疫反擊\n攻擊後，本回合獲得飛行。",
+            "turkish": "Çifte Saldırı\nMisillemeye Karşı Bağışık\nSaldırdıktan sonra bu tur Uçma kazan."
+          },
+          "old": "Double attack\nImmune to Retaliation\nAfter attacking, gain Fly this round.",
+          "old_i18n": {
+            "brazilian": "Ataque Duplo.\nImune a Retaliação.\nApós atacar, ganhe Voo nesta rodada.",
+            "french": "Double Attaque.\nImmunité contre les ripostes.\nAprès avoir attaqué, gagne Vol jusqu'à la fin de la manche.",
+            "german": "Doppelangriff.\nImmun gegen Vergeltung.\nNach dem Angriff erhältst du in dieser Runde Fliegen.",
+            "italian": "Doppio attacco.\nImmune alle ritorsioni.\nDopo aver attaccato, ottieni Volare per questo round.",
+            "japanese": "ダブルアタック。\n反撃無効。\n攻撃後、このラウンド中飛行を得る。",
+            "korean": "이중 공격.\n보복 면역.\n공격 후, 이번 라운드에 비행을 얻습니다.",
+            "polish": "Podwójny atak.\nOdporność na kontratak\nPo ataku zyskujesz Lot w tej rundzie.",
+            "russian": "Двойная атака.\nНе получает отпора.\nПосле атаки получает способность Полет до конца раунда.",
+            "simplified_chinese": "双重攻击。\n不触发反击。\n攻击后，本回合内获得飞行。",
+            "spanish": "Ataque doble.\nInmunidad a represalias.\nDespués de atacar, proporciona Vuelo en esta ronda.",
+            "thai": "โจมตีสองครั้ง\nต้านทานการตอบโต้\nหลังจากโจมตี จะได้รับบินในรอบนี้",
+            "traditional_chinese": "加倍攻擊力。\n免疫反擊。\n攻擊後，本回合獲得飛行。",
+            "turkish": "Çifte saldırı.\nMisillemeye Karşı Bağışık.\nSaldırdıktan sonra, bu turda Uçma kazan."
+          }
+        }
+      ],
+      "name_key": "card.unit.sargon.name"
     }
   ],
   "date": "2026-12-22",
