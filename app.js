@@ -370,6 +370,8 @@
     }
     if (rotation.state === "LimitedSupply") {
       out.push(`<span class="badge orange">${esc(t("limited"))}</span>`);
+    } else if (card.limited_edition) {
+      out.push(`<span class="badge orange">${esc(t("limited_version"))}</span>`);
     }
     if (card.token) out.push(`<span class="badge">${esc(t("token"))}</span>`);
     return out.join("");
@@ -811,6 +813,7 @@
           <canvas id="card-canvas" class="card-canvas"></canvas>
           <button type="button" id="download" class="primary">${esc(t("download_png"))}</button>
           ${card.illustration_limited ? `<button type="button" id="limited-art" class="secondary" aria-pressed="false">${esc(t("limited_art"))}</button>` : ""}
+          ${card.limited_edition && !card.illustration_limited ? `<p class="muted limited-art-note">${esc(t("limited_art_missing"))}</p>` : ""}
           <div class="badges">${badgeHtml(card)}</div>
         </section>
         <section class="card-info">
