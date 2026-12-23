@@ -326,10 +326,7 @@
     "date": "2026-12-22",
     "hidden_change_count": 1,
     "initial": false,
-    "removed": [
-      "Clashing tides",
-      "Cold Fear"
-    ],
+    "removed": [],
     "rotation_week": "2026-12-22",
     "unreleased_added": [
       "card.artifact.helmet_of_the_naga_lord.name",
