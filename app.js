@@ -7,9 +7,12 @@
   const SLUG = document.body.dataset.slug || window.CARD_SLUG || "";
   const APP = document.getElementById("app");
   const PER_PAGE = 48;
-  // Cards that are not obtainable yet stay out of the UI; the catalog shows
-  // them only with an explicit `?unreleased=1` in the URL.
-  const SHOW_UNRELEASED = new URLSearchParams(location.search).get("unreleased") === "1";
+  // Cards that are not obtainable yet stay out of the UI; the catalog and the
+  // changelogs show them only with an explicit `?unreleased=1` (also accepted
+  // as `?unavailable=1`) in the URL.
+  const URL_FLAGS = new URLSearchParams(location.search);
+  const SHOW_UNRELEASED = URL_FLAGS.get("unreleased") === "1"
+    || URL_FLAGS.get("unavailable") === "1";
 
   const LANG_NAMES = {
     english: "English", russian: "Русский", french: "Français",
@@ -969,14 +972,12 @@
         <div class="event-meta">
           <span>${release.card_count} ${esc(t("cards"))}</span>
           <span>${release.change_count} ${esc(t("changes"))}</span>
-          ${release.added.length ? `<span class="ok-text">+${release.added.length}</span>` : ""}
           ${release.removed.length ? `<span class="bad-text">−${release.removed.length}</span>` : ""}
           ${availabilityNote}
         </div>
         ${release.initial ? `<p class="muted">${esc(t("initial_release"))}</p>` : ""}
         ${changeItems ? `<ul class="change-list">${changeItems}</ul>` : ""}
-        ${(release.added || []).length ? `<div class="event-section"><h4>${esc(t("arrived"))}</h4>${nameList(release.added)}</div>` : ""}
-        ${(release.unreleased_added || []).length ? `<div class="event-section"><h4>${esc(t("unreleased_arrived"))}</h4>${nameList(release.unreleased_added)}</div>` : ""}
+        ${SHOW_UNRELEASED && (release.unreleased_added || []).length ? `<div class="event-section"><h4>${esc(t("unreleased_arrived"))}</h4>${nameList(release.unreleased_added)}</div>` : ""}
         ${(release.removed || []).length ? `<div class="event-section"><h4>${esc(t("left"))}</h4>${nameList(release.removed)}</div>` : ""}
       </div>
     </article>`;
@@ -1006,14 +1007,14 @@
     </article>`;
   }
 
-  // A release is worth reading about only when it changed what a player can
-  // actually get or how a card plays: a balance change, or a card arriving or
-  // leaving the rotation. A build that only moved data around stays hidden
-  // until the reader asks for it. ``unreleased_added`` is deliberately not
-  // counted: those cards shipped in the data but are still not obtainable.
+  // A release is worth reading about only when it changed how a card plays or
+  // took a card out of the data. Cards never arrive with a patch — arrivals
+  // belong to the weekly rotation (``releaseIsSignificant`` ignores ``added``
+  // and ``unreleased_added``: those lists are data changes, not arrivals).
+  // A build that only moved data around stays hidden until the reader asks
+  // for it.
   function releaseIsSignificant(release) {
     return (release.change_count || 0) > 0
-      || (release.added || []).length > 0
       || (release.removed || []).length > 0;
   }
 
