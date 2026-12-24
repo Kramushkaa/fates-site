@@ -322,42 +322,71 @@
   {
     "added": [
       "card.artifact.evercold_icicle.name",
+      "card.artifact.helmet_of_the_naga_lord.name",
       "card.artifact.necklace_of_tears.name",
       "card.artifact.silksword_of_the_kirin.name",
+      "card.building.hidden_temple.name",
+      "card.building.holy_lighthouse.name",
+      "card.building.kabuki_dojo.name",
       "card.building.kensei_dojo.name",
+      "card.building.mass_grave.name",
       "card.building.underwater_fortress.name",
       "card.hero.daimyo_hiroshi.name",
+      "card.spell.air.storm_arrows.name",
+      "card.spell.dark.bone_to_bone.name",
+      "card.spell.light.cleanse.name",
+      "card.spell.neutral.reserves.name",
+      "card.spell.prime.soul_syphon.name",
       "card.spell.water.avalanche.name",
       "card.spell.water.blizzard.name",
+      "card.spell.water.clashing_tides.name",
       "card.spell.water.cold_fear.name",
+      "card.spell.water.focused_mind.name",
       "card.spell.water.ice_splinters.name",
       "card.spell.water.ink_warrior.name",
       "card.spell.water.summon_ice_wall.name",
       "card.spell.water.typhoon.name",
       "card.spell.water.whirlpool.name",
       "card.unit.coral_ohyaku.name",
+      "card.unit.coral_priestess.name",
+      "card.unit.fire_goat.name",
       "card.unit.greater_kirin.name",
+      "card.unit.hatching_breeder.name",
+      "card.unit.honor_bound_kami.name",
       "card.unit.kabuki_illusionist.name",
       "card.unit.kabuki_infiltrator.name",
       "card.unit.kabuki_seductress.name",
+      "card.unit.kabuki_sentry.name",
+      "card.unit.kabuki_tei.name",
       "card.unit.kaiko_invoker_of_the_depths.name",
       "card.unit.kappa.name",
       "card.unit.kensei.name",
       "card.unit.kirin.name",
+      "card.unit.madcap_imp.name",
       "card.unit.mizu_kami.name",
+      "card.unit.naga_tide_master.name",
+      "card.unit.naga_warrior.name",
       "card.unit.naga_yokujin.name",
+      "card.unit.okane_no_okane.name",
       "card.unit.sayama_champion.name",
       "card.unit.sayama_dune_prowler.name",
       "card.unit.sayama_spy.name",
       "card.unit.sayama_stalker.name",
       "card.unit.sayama_warden.name",
+      "card.unit.shalan_voice_of_the_lotus.name",
+      "card.unit.shanriya_guard.name",
       "card.unit.shanriya_priestess.name",
       "card.unit.shark_bodyguard.name",
+      "card.unit.shinje_warrior.name",
+      "card.unit.shinobi_blackmailer.name",
+      "card.unit.shinobi_gunshi.name",
       "card.unit.shinobi_thief.name",
+      "card.unit.shinobi_whisperer.name",
       "card.unit.silver_bowl_spirit.name",
       "card.unit.stream_singer.name",
       "card.unit.unmei_kami.name",
       "card.unit.ushio_naga.name",
+      "card.unit.venerable_kappa.name",
       "card.unit.wanizame.name",
       "card.unit.waterfall_guardians.name",
       "card.unit.yuki_onna.name",
@@ -433,38 +462,1088 @@
     "removed": [],
     "rotation_week": "2026-12-22",
     "unreleased_added": [
-      "card.artifact.helmet_of_the_naga_lord.name",
-      "card.artifact.libram_of_last_rites.name",
-      "card.building.hidden_temple.name",
-      "card.building.holy_lighthouse.name",
-      "card.building.kabuki_dojo.name",
-      "card.building.mass_grave.name",
-      "card.spell.air.storm_arrows.name",
-      "card.spell.dark.bone_to_bone.name",
-      "card.spell.light.cleanse.name",
-      "card.spell.neutral.reserves.name",
-      "card.spell.prime.soul_syphon.name",
-      "card.spell.water.clashing_tides.name",
-      "card.spell.water.focused_mind.name",
-      "card.unit.coral_priestess.name",
-      "card.unit.fire_goat.name",
-      "card.unit.hatching_breeder.name",
-      "card.unit.honor_bound_kami.name",
-      "card.unit.kabuki_sentry.name",
-      "card.unit.kabuki_tei.name",
-      "card.unit.madcap_imp.name",
-      "card.unit.naga_tide_master.name",
-      "card.unit.naga_warrior.name",
-      "card.unit.okane_no_okane.name",
-      "card.unit.shalan_voice_of_the_lotus.name",
-      "card.unit.shanriya_guard.name",
-      "card.unit.shinje_warrior.name",
-      "card.unit.shinobi_blackmailer.name",
-      "card.unit.shinobi_gunshi.name",
-      "card.unit.shinobi_whisperer.name",
-      "card.unit.venerable_kappa.name"
+      "card.artifact.libram_of_last_rites.name"
     ],
     "version": "9.0.1640",
+    "version_known": true
+  },
+  {
+    "added": [],
+    "availability_known": true,
+    "build": "build_27602309_2026_12_24",
+    "card_count": 546,
+    "change_count": 33,
+    "changes": [
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Your Hero has Unstoppable.",
+            "new_i18n": {
+              "brazilian": "Seu Herói tem Irrefreável.",
+              "french": "Votre héros a Inarrêtable.",
+              "german": "Dein Held hat Unaufhaltsam.",
+              "italian": "Il tuo eroe ha Inarrestabile.",
+              "japanese": "自分のヒーローがアンストッパブルを得る。",
+              "korean": "내 영웅이 저지 불가를 얻습니다.",
+              "polish": "Twój Bohater zyskuje Niepowstrzymanie.",
+              "simplified_chinese": "你的英雄拥有势不可挡。",
+              "spanish": "Tu héroe tiene Imparable.",
+              "thai": "ฮีโร่ของคุณมีสถานะไม่อาจหยุดยั้ง",
+              "traditional_chinese": "你的英雄獲得攻堅。",
+              "turkish": "Kahramanının Durdurulamaz özelliği olur."
+            },
+            "old": "Your Hero has Unstoppable.",
+            "old_i18n": {
+              "brazilian": "Enquanto você tiver menos criaturas em campo do que seu adversário, seu Herói fica Irrefreável.",
+              "french": "Tant que vous avez moins de créatures sur le champ de bataille que l'adversaire, votre héros a Inarrêtable.",
+              "german": "Solange du weniger Kreaturen auf dem Spielfeld hast als dein Gegner, ist dein Held unaufhaltsam.",
+              "italian": "Finché hai meno creature sul campo rispetto al tuo avversario, il tuo eroe ha Inarrestabile.",
+              "japanese": "戦場のクリーチャーの数が相手より少ないとき、自分のヒーローはアンストッパブルを得る。",
+              "korean": "필드에 있는 내 생물 수가 상대보다 적을 때, 내 영웅이 저지 불가를 얻습니다.",
+              "polish": "Gdy masz na polu bitwy mniej istot niż przeciwnik, twój Bohater zyskuje Niepowstrzymanie.",
+              "simplified_chinese": "场上单位少于对手时，你的英雄拥有势不可挡。",
+              "spanish": "Mientras tengas menos criaturas en el tablero que tu oponente, tu héroe tiene Imparable.",
+              "thai": "ในขณะที่คุณมีสิ่งมีชีวิตในสนามน้อยกว่าฝ่ายตรงข้าม ฮีโร่ของคุณจะมีสถานะไม่อาจหยุดยั้ง",
+              "traditional_chinese": "場上我方生物數量少於對手時，你的英雄獲得攻堅。",
+              "turkish": "Sahada rakibinden daha az yaratığın varken Kahramanın Durdurulamaz olur."
+            }
+          }
+        ],
+        "name_key": "card.artifact.silksword_of_the_kirin.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Surge\nAdjacent characters have +2 Attack.\nActivate: Recall this card.",
+            "new_i18n": {
+              "french": "Ruée\nLes personnages adjacents ont +2 Attaque.\nActivation : Rappelle cette carte."
+            },
+            "old": "Surge\nAdjacent characters have +2 Attack.\nActivate: Recall this card.",
+            "old_i18n": {
+              "french": "Afflux\nLes personnages adjacents ont +2 Attaque.\nActivation : Rappelle cette carte."
+            }
+          }
+        ],
+        "name_key": "card.building.hidden_temple.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "name",
+            "new": "Mass Grave",
+            "new_i18n": {
+              "brazilian": "Vala Comum",
+              "french": "Charnier",
+              "german": "Massengrab",
+              "italian": "Fossa comune",
+              "japanese": "集団墓地",
+              "korean": "집단 묘지",
+              "polish": "Zbiorowa Mogiła",
+              "simplified_chinese": "乱葬岗",
+              "spanish": "Fosa común",
+              "thai": "หลุมศพรวม",
+              "traditional_chinese": "亂葬崗",
+              "turkish": "Toplu Mezar"
+            },
+            "old": "Mass Grave",
+            "old_i18n": {
+              "brazilian": "Mass Grave",
+              "french": "Mass Grave",
+              "german": "Mass Grave",
+              "italian": "Mass Grave",
+              "japanese": "Mass Grave",
+              "korean": "Mass Grave",
+              "polish": "Mass Grave",
+              "simplified_chinese": "Mass Grave",
+              "spanish": "Mass Grave",
+              "thai": "Mass Grave",
+              "traditional_chinese": "Mass Grave",
+              "turkish": "Mass Grave"
+            }
+          },
+          {
+            "field": "desc",
+            "new": "Activate: Summon a Skeleton.\nDeath: Summon 3 Skeletons.",
+            "new_i18n": {
+              "brazilian": "Ativar: Invoque um Esqueleto.\nMorte: Invoque 3 Esqueletos.",
+              "french": "Activation : Invoque un Squelette.\nMort : Invoque 3 Squelettes.",
+              "german": "Aktivieren: Beschwört ein Skelett.\nTod: Beschwört 3 Skelette.",
+              "italian": "Attiva: Evoca uno scheletro.\nMorte: Evoca 3 scheletri.",
+              "japanese": "発動：スケルトンを1体召喚する。\n死亡時：スケルトンを3体召喚する。",
+              "korean": "활성화: 해골 보병 1기를 소환합니다.\n사망: 해골 보병 3기를 소환합니다.",
+              "polish": "Aktywacja: przywołujesz Szkielet.\nŚmierć: przywołujesz 3 szkielety.",
+              "simplified_chinese": "激活：召唤 1 个骷髅。\n死亡：召唤 3 个骷髅。",
+              "spanish": "Activación: Invoca a un esqueleto.\nMuerte: Invoca a 3 esqueletos.",
+              "thai": "เปิดใช้งาน: เรียกโครงกระดูก\nตาย: เรียกโครงกระดูก 3 ตน",
+              "traditional_chinese": "啟動：召喚 1 個骷髏。\n死亡：召喚 3 個骷髏。",
+              "turkish": "Etkinleştirme: Bir İskelet çağır.\nÖlüm: 3 İskelet çağır."
+            },
+            "old": "Activate: Summon a Skeleton.\nDeath: Summon 3 Skeletons.",
+            "old_i18n": {
+              "brazilian": "Activate: Summon a Skeleton.\nDeath: Summon 3 Skeletons.",
+              "french": "Activate: Summon a Skeleton.\nDeath: Summon 3 Skeletons.",
+              "german": "Activate: Summon a Skeleton.\nDeath: Summon 3 Skeletons.",
+              "italian": "Activate: Summon a Skeleton.\nDeath: Summon 3 Skeletons.",
+              "japanese": "Activate: Summon a Skeleton.\nDeath: Summon 3 Skeletons.",
+              "korean": "Activate: Summon a Skeleton.\nDeath: Summon 3 Skeletons.",
+              "polish": "Activate: Summon a Skeleton.\nDeath: Summon 3 Skeletons.",
+              "simplified_chinese": "Activate: Summon a Skeleton.\nDeath: Summon 3 Skeletons.",
+              "spanish": "Activate: Summon a Skeleton.\nDeath: Summon 3 Skeletons.",
+              "thai": "Activate: Summon a Skeleton.\nDeath: Summon 3 Skeletons.",
+              "traditional_chinese": "Activate: Summon a Skeleton.\nDeath: Summon 3 Skeletons.",
+              "turkish": "Activate: Summon a Skeleton.\nDeath: Summon 3 Skeletons."
+            }
+          }
+        ],
+        "name_key": "card.building.mass_grave.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Activate: Give +2/+2 to a random creature in your hand.",
+            "new_i18n": {
+              "brazilian": "Ativar: Conceda +2/+2 a uma criatura aleatória na sua mão.",
+              "french": "Activation : Donne +2/+2 à une créature aléatoire dans votre main.",
+              "german": "Aktivieren: Verleiht einer zufälligen Kreatur auf deiner Hand +2/+2.",
+              "italian": "Attiva: Conferisci +2/+2 a una creatura casuale nella tua mano.",
+              "japanese": "発動：手札のランダムなクリーチャー1体に+2/+2を与える。",
+              "korean": "활성화: 손에 있는 무작위 생물에게 +2/+2를 부여합니다.",
+              "polish": "Aktywacja: przyznajesz +2/+2 losowej istocie w ręce.",
+              "simplified_chinese": "激活：使你手牌中的一个随机单位获得 +2/+2。",
+              "spanish": "Activación: Proporciona +2/+2 a una criatura aleatoria de tu mano.",
+              "thai": "เปิดใช้งาน: สุ่มมอบ +2/+2 ให้กับสิ่งมีชีวิตในมือของคุณ",
+              "traditional_chinese": "啟動：賦予你手牌中一個隨機生物 +2/+2。",
+              "turkish": "Etkinleştirme: Elindeki rastgele bir yaratığa +2/+2 ver."
+            },
+            "old": "Activate: Give +2/+2 to a random creature in your hand.",
+            "old_i18n": {
+              "brazilian": "Ativar: Conceda +1/+1 a uma criatura aleatória na sua mão.",
+              "french": "Activation : Donne +1/+1 à une créature aléatoire dans votre main.",
+              "german": "Aktivieren: Verleiht einer zufälligen Kreatur in deiner Hand +1/+1.",
+              "italian": "Attiva: conferisci +1/+1 a una creatura casuale nella tua mano.",
+              "japanese": "発動：手札のランダムなクリーチャー1体に+1/+1を与える。",
+              "korean": "활성화: 손에 있는 무작위 생물에게 +1/+1을 부여합니다.",
+              "polish": "Aktywacja: przyznajesz +1/+1 losowej istocie w ręce.",
+              "simplified_chinese": "激活：使你手牌中的一个随机单位获得 +1/+1。",
+              "spanish": "Activación: Proporciona +1/+1 a una criatura aleatoria de tu mano.",
+              "thai": "เปิดใช้งาน: สุ่มมอบ +1/+1 ให้กับสิ่งมีชีวิตในมือของคุณ",
+              "traditional_chinese": "啟動：賦予你手牌中一個隨機生物 +1/+1。",
+              "turkish": "Etkinleştirme: Elindeki rastgele bir yaratığa +1/+1 ver."
+            }
+          }
+        ],
+        "name_key": "card.building.underwater_fortress.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Ranged\nSlay: Gain 1 XP.",
+            "new_i18n": {
+              "brazilian": "Longo Alcance\nMassacrar: Ganhe 1 de XP.",
+              "english": "Ranged\nSlay: Gain 1 XP.",
+              "french": "Portée\nÉlimination : Gagne 1 XP.",
+              "german": "Fernkampf\nTöten: Erhalte 1 EP.",
+              "italian": "A distanza\nUccidi: Ottieni 1 PE.",
+              "japanese": "遠距離\nスレイ：1XPを獲得する。",
+              "korean": "원거리\n처치: 경험치를 1 얻습니다.",
+              "polish": "Atak z dystansu\nUśmiercenie: zyskujesz 1 PD.",
+              "russian": "Дальний бой\nУбийство: получает 1 ед. опыта.",
+              "simplified_chinese": "远程\n消灭：获得 1 点经验值。",
+              "spanish": "Largo alcance\nAsesinato: Proporciona 1 de EXP.",
+              "thai": "ระยะไกล\nสังหาร: ได้รับ 1 XP",
+              "traditional_chinese": "遠程\n屠殺：獲得 1 點經驗值。",
+              "turkish": "Menzilli\nÖldürme: 1 DP kazan."
+            },
+            "old": "Ranged",
+            "old_i18n": {
+              "brazilian": "Longo Alcance",
+              "english": "Ranged",
+              "french": "Portée",
+              "german": "Fernkampf",
+              "italian": "A distanza",
+              "japanese": "遠距離",
+              "korean": "원거리",
+              "polish": "Atak z dystansu",
+              "russian": "Дальний бой",
+              "simplified_chinese": "远程",
+              "spanish": "Largo alcance",
+              "thai": "ระยะไกล",
+              "traditional_chinese": "遠程",
+              "turkish": "Menzilli"
+            }
+          }
+        ],
+        "name_key": "card.hero.jezebeth.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "name",
+            "new": "Storm Arrows",
+            "new_i18n": {
+              "brazilian": "Flechas da Tempestade",
+              "french": "Flèches Éclairs",
+              "german": "Sturmpfeile",
+              "italian": "Frecce della tempesta",
+              "japanese": "ストームアロー",
+              "korean": "화살 비",
+              "polish": "Strzały Burzy",
+              "simplified_chinese": "风暴箭",
+              "spanish": "Flechas tormenta",
+              "thai": "ลูกธนูพายุ",
+              "traditional_chinese": "風暴箭",
+              "turkish": "Fırtına Okları"
+            },
+            "old": "Storm Arrows",
+            "old_i18n": {
+              "brazilian": "Storm Arrows",
+              "french": "Storm Arrows",
+              "german": "Storm Arrows",
+              "italian": "Storm Arrows",
+              "japanese": "Storm Arrows",
+              "korean": "Storm Arrows",
+              "polish": "Storm Arrows",
+              "simplified_chinese": "Storm Arrows",
+              "spanish": "Storm Arrows",
+              "thai": "Storm Arrows",
+              "traditional_chinese": "Storm Arrows",
+              "turkish": "Storm Arrows"
+            }
+          },
+          {
+            "field": "desc",
+            "new": "Discard 1 random card to deal 2 damage to a random enemy creature or building. Repeat this effect twice.",
+            "new_i18n": {
+              "brazilian": "Descarte 1 carta aleatória para causar 2 de dano a uma criatura ou construção inimiga aleatória. Repita este efeito duas vezes.",
+              "french": "Jette 1 carte aléatoire pour infliger 2 dégâts à une créature ou un bâtiment ennemi aléatoire. L'effet est répété deux fois.",
+              "german": "Wirf 1 zufällige Karte ab, um 2 Schadenspunkte an einer zufälligen gegnerischen Kreatur oder einem Gebäude zu verursachen. Wiederhole diesen Effekt zweimal.",
+              "italian": "Scarta 1 carta casuale per infliggere 2 danni a una creatura o edificio nemico casuale. Ripeti questo effetto due volte.",
+              "japanese": "ランダムなカードを1枚捨て、ランダムな敵クリーチャーまたは建造物に2ダメージを与える。この効果を2回繰り返す。",
+              "korean": "무작위 카드 1장을 버려 무작위 적 생물 또는 건물에 피해를 2 줍니다. 이 효과를 두 번 반복합니다.",
+              "polish": "Odrzucasz 1 losową kartę, aby zadać 2 pkt. obrażeń losowej wrogiej istocie lub budynkowi. Efekt powtarza się 2 razy.",
+              "simplified_chinese": "随机弃置 1 张牌，对一个随机敌方单位或建筑造成 2 点伤害。重复此效果 2 次。",
+              "spanish": "Descarta 1 carta aleatoria para infligir 2 de daño a una criatura o edificio enemigo aleatorio. Repite este efecto dos veces.",
+              "thai": "สุ่มทิ้งการ์ด 1 ใบเพื่อสุ่มสร้างความเสียหาย 2 หน่วยให้กับสิ่งมีชีวิตหรือสิ่งปลูกสร้างของศัตรู ทำเอฟเฟกต์นี้ซ้ำสองครั้ง",
+              "traditional_chinese": "捨棄 1 張隨機卡牌，對 1 個隨機敵方生物或建築物造成 2 點傷害。重複此效果 2 次。",
+              "turkish": "Rastgele 1 kartı yok ederek rastgele bir düşman yaratığa veya binaya 2 hasar ver. Bu etkiyi iki kez tekrarla."
+            },
+            "old": "Discard 1 random card to deal 2 damage to a random enemy creature or building. Repeat this effect twice.",
+            "old_i18n": {
+              "brazilian": "Discard 1 random card to deal 2 damage to a random enemy creature or building. Repeat this effect twice.",
+              "french": "Discard 1 random card to deal 2 damage to a random enemy creature or building. Repeat this effect twice.",
+              "german": "Discard 1 random card to deal 2 damage to a random enemy creature or building. Repeat this effect twice.",
+              "italian": "Discard 1 random card to deal 2 damage to a random enemy creature or building. Repeat this effect twice.",
+              "japanese": "Discard 1 random card to deal 2 damage to a random enemy creature or building. Repeat this effect twice.",
+              "korean": "Discard 1 random card to deal 2 damage to a random enemy creature or building. Repeat this effect twice.",
+              "polish": "Discard 1 random card to deal 2 damage to a random enemy creature or building. Repeat this effect twice.",
+              "simplified_chinese": "Discard 1 random card to deal 2 damage to a random enemy creature or building. Repeat this effect twice.",
+              "spanish": "Discard 1 random card to deal 2 damage to a random enemy creature or building. Repeat this effect twice.",
+              "thai": "Discard 1 random card to deal 2 damage to a random enemy creature or building. Repeat this effect twice.",
+              "traditional_chinese": "Discard 1 random card to deal 2 damage to a random enemy creature or building. Repeat this effect twice.",
+              "turkish": "Discard 1 random card to deal 2 damage to a random enemy creature or building. Repeat this effect twice."
+            }
+          }
+        ],
+        "name_key": "card.spell.air.storm_arrows.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "name",
+            "new": "Bone to Bone",
+            "new_i18n": {
+              "brazilian": "Osso a Osso",
+              "french": "Os contre Os",
+              "german": "Knochen auf Knochen",
+              "italian": "Ossa contro ossa",
+              "japanese": "骨の連鎖",
+              "korean": "뼈에서 뼈로",
+              "polish": "Kość w Kość",
+              "simplified_chinese": "骸骨相连",
+              "spanish": "Hueso a hueso",
+              "thai": "กระดูกต่อกระดูก",
+              "traditional_chinese": "骨肉相連",
+              "turkish": "Kemik Kemiğe"
+            },
+            "old": "Bone to Bone",
+            "old_i18n": {
+              "brazilian": "Bone to Bone",
+              "french": "Bone to Bone",
+              "german": "Bone to Bone",
+              "italian": "Bone to Bone",
+              "japanese": "Bone to Bone",
+              "korean": "Bone to Bone",
+              "polish": "Bone to Bone",
+              "simplified_chinese": "Bone to Bone",
+              "spanish": "Bone to Bone",
+              "thai": "Bone to Bone",
+              "traditional_chinese": "Bone to Bone",
+              "turkish": "Bone to Bone"
+            }
+          }
+        ],
+        "name_key": "card.spell.dark.bone_to_bone.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Destroy target friendly creature.\nDraw 2 cards.",
+            "new_i18n": {
+              "brazilian": "Destrua uma criatura-alvo aliada.\nCompre 2 cartas.",
+              "french": "Détruit la créature alliée ciblée.\nPiochez 2 cartes.",
+              "german": "Zerstöre eine verbündete Kreatur,\num 2 Karten zu ziehen.",
+              "italian": "Distruggi la creatura amica bersaglio.\nPesca 2 carte.",
+              "japanese": "味方クリーチャー1体を対象として破壊し、\nカードを2枚引く。",
+              "korean": "대상 아군 생물을 파괴합니다.\n카드 2장을 뽑습니다.",
+              "polish": "Niszczysz wybraną sojuszniczą istotę.\nDobierasz 2 karty.",
+              "simplified_chinese": "摧毁目标友方单位。\n抽 2 张牌。",
+              "spanish": "Destruye a la criatura aliada objetivo.\nRoba 2 cartas.",
+              "thai": "ทําลายสิ่งมีชีวิตฝ่ายเดียวกันที่เป็นเป้าหมาย\nจั่วการ์ด 2 ใบ",
+              "traditional_chinese": "摧毀目標我方生物。\n抽 2 張牌。",
+              "turkish": "Hedef dost yaratığı yok et.\n2 kart çek."
+            },
+            "old": "Destroy target friendly creature.\nDraw 2 cards.",
+            "old_i18n": {
+              "brazilian": "Destrua uma criatura-alvo aliada para comprar 2 cartas.",
+              "french": "Détruit la créature alliée ciblée pour piocher 2 cartes.",
+              "german": "Zerstöre eine verbündete Kreatur, um 2 Karten zu ziehen.",
+              "italian": "Distruggi la creatura amica bersaglio per pescare 2 carte.",
+              "japanese": "味方クリーチャー1体を対象として破壊し、カードを2枚引く。",
+              "korean": "대상 아군 생물을 파괴하여 카드를 2장 뽑습니다.",
+              "polish": "Niszczysz wybraną sojuszniczą istotę, aby dobrać 2 karty.",
+              "simplified_chinese": "摧毁一个目标友方单位，抽 2 张牌。",
+              "spanish": "Destruye una criatura aliada objetivo para robar 2 cartas.",
+              "thai": "ทำลายสิ่งมีชีวิตฝ่ายเดียวกันที่เป็นเป้าหมายเพื่อจั่วการ์ด 2 ใบ",
+              "traditional_chinese": "摧毀目標我方生物以抽取 2 張牌。",
+              "turkish": "Hedef dost yaratığı yok ederek 2 kart çek."
+            }
+          }
+        ],
+        "name_key": "card.spell.dark.soulreaver.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "name",
+            "new": "Cleanse",
+            "new_i18n": {
+              "brazilian": "Purificar",
+              "french": "Purification",
+              "german": "Reinigen",
+              "italian": "Purificazione",
+              "japanese": "浄化",
+              "korean": "정화",
+              "polish": "Oczyszczenie",
+              "simplified_chinese": "净化",
+              "spanish": "Limpieza",
+              "thai": "ชำระล้าง",
+              "traditional_chinese": "淨化",
+              "turkish": "Arındırma"
+            },
+            "old": "Cleanse",
+            "old_i18n": {
+              "brazilian": "Cleanse",
+              "french": "Cleanse",
+              "german": "Cleanse",
+              "italian": "Cleanse",
+              "japanese": "Cleanse",
+              "korean": "Cleanse",
+              "polish": "Cleanse",
+              "simplified_chinese": "Cleanse",
+              "spanish": "Cleanse",
+              "thai": "Cleanse",
+              "traditional_chinese": "Cleanse",
+              "turkish": "Cleanse"
+            }
+          },
+          {
+            "field": "desc",
+            "new": "Remove Stun and Can't Attack from target friendly creature, and if you do, Shelve 1 card.",
+            "new_i18n": {
+              "brazilian": "Remova Atordoar e Não Pode Atacar da criatura-alvo aliada e, se fizer isso, Guarde 1 carta.",
+              "french": "Retire Étourdissement et Ne peut pas attaquer de la créature alliée ciblée. Le cas échéant, réserve 1 carte.",
+              "german": "Entferne Betäubung und Kann nicht angreifen von der gewählten verbündeten Kreatur. Wenn du das tust, lege 1 Karte ab.",
+              "italian": "Rimuovi Stordisci e Impossibile attaccare dalla creatura amica bersaglio e, se lo fai, Metti da parte 1 carta.",
+              "japanese": "対象の味方クリーチャーのスタンと攻撃不可を解除する。解除した場合、カードを1枚山札の一番下に入れる。",
+              "korean": "대상 아군 생물에게서 기절 및 공격 불가를 제거합니다. 제거하면 카드 1장을 보관합니다.",
+              "polish": "Usuwasz ogłuszenie i status Nie może atakować z wybranej sojuszniczej istoty. Jeśli to zrobisz, dobierasz 1 kartę.",
+              "simplified_chinese": "移除目标友方单位的眩晕和无法攻击状态。如果成功移除，则搁置 1 张牌。",
+              "spanish": "Elimina Aturdimiento e Imposible atacar de la criatura aliada objetivo. Si lo haces, guarda 1 carta.",
+              "thai": "ลบสตันและโจมตีไม่ได้ออกจากสิ่งมีชีวิตฝ่ายเดียวกันที่เป็นเป้าหมาย และหากทําเช่นนั้น เก็บการ์ด 1 ใบ",
+              "traditional_chinese": "從目標我方生物移除暈眩和無法攻擊效果。成功移除時，擱置 1 張牌。",
+              "turkish": "Hedef dost yaratıktaki Sersemletme ve Saldıramaz etkilerini kaldır. Kaldırırsan 1 kartı Sakla."
+            },
+            "old": "Remove Stun and Can't Attack from target friendly creature, and if you do, Shelve 1 card.",
+            "old_i18n": {
+              "brazilian": "Remove Stun and Can't Attack from target friendly creature, and if you do, Shelve 1 card.",
+              "french": "Remove Stun and Can't Attack from target friendly creature, and if you do, Shelve 1 card.",
+              "german": "Remove Stun and Can't Attack from target friendly creature, and if you do, Shelve 1 card.",
+              "italian": "Remove Stun and Can't Attack from target friendly creature, and if you do, Shelve 1 card.",
+              "japanese": "Remove Stun and Can't Attack from target friendly creature, and if you do, Shelve 1 card.",
+              "korean": "Remove Stun and Can't Attack from target friendly creature, and if you do, Shelve 1 card.",
+              "polish": "Remove Stun and Can't Attack from target friendly creature, and if you do, Shelve 1 card.",
+              "simplified_chinese": "Remove Stun and Can't Attack from target friendly creature, and if you do, Shelve 1 card.",
+              "spanish": "Remove Stun and Can't Attack from target friendly creature, and if you do, Shelve 1 card.",
+              "thai": "Remove Stun and Can't Attack from target friendly creature, and if you do, Shelve 1 card.",
+              "traditional_chinese": "Remove Stun and Can't Attack from target friendly creature, and if you do, Shelve 1 card.",
+              "turkish": "Remove Stun and Can't Attack from target friendly creature, and if you do, Shelve 1 card."
+            }
+          }
+        ],
+        "name_key": "card.spell.light.cleanse.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "name",
+            "new": "Reserves",
+            "new_i18n": {
+              "brazilian": "Reservas",
+              "french": "Réserves",
+              "german": "Reserven",
+              "italian": "Riserve",
+              "japanese": "予備軍",
+              "korean": "예비군",
+              "polish": "Rezerwy",
+              "simplified_chinese": "预备队",
+              "spanish": "Reservas",
+              "thai": "กองหนุน",
+              "traditional_chinese": "預備隊",
+              "turkish": "Rezerv Kuvvet"
+            },
+            "old": "Reserves",
+            "old_i18n": {
+              "brazilian": "Reserves",
+              "french": "Reserves",
+              "german": "Reserves",
+              "italian": "Reserves",
+              "japanese": "Reserves",
+              "korean": "Reserves",
+              "polish": "Reserves",
+              "simplified_chinese": "Reserves",
+              "spanish": "Reserves",
+              "thai": "Reserves",
+              "traditional_chinese": "Reserves",
+              "turkish": "Reserves"
+            }
+          },
+          {
+            "field": "desc",
+            "new": "Summon a Legionnaire.\nIf your Hero is level 3 or more, Summon a Vindicator instead.",
+            "new_i18n": {
+              "brazilian": "Invoque um Legionário.\nSe seu Herói estiver no nível 3 ou superior, invoque um Vingador.",
+              "french": "Invoque un Légionnaire.\nSi votre héros est niveau 3 ou plus, invoque un Vengeur à la place.",
+              "german": "Beschwöre einen Legionär.\nWenn dein Held mindestens Level 3 ist, beschwöre stattdessen einen Rächer.",
+              "italian": "Evoca un Legionario.\nSe il tuo eroe è di livello 3 o superiore, evoca invece un Vendicatore.",
+              "japanese": "レジオネールを召喚する。\nヒーローのレベルが3以上の場合、代わりにヴィンディケーターを召喚する。",
+              "korean": "군단병 1기를 소환합니다.\n내 영웅이 레벨 3 이상이면 대신 증명자를 소환합니다.",
+              "polish": "Przywołujesz Legionistę.\nJeśli twój Bohater jest na co najmniej 3. poziomie, zamiast Legionisty przywołujesz Egzekutora.",
+              "simplified_chinese": "召唤一名军团士兵。\n如果你的英雄等级达到 3 或以上，则改为召唤一名复仇骑士。",
+              "spanish": "Invoca a un legionario.\nSi tu héroe es de nivel 3 o superior, invoca a un justiciero en su lugar.",
+              "thai": "เรียกกองทหาร\nหากฮีโร่ของคุณมีเลเวล 3 ขึ้นไป ให้เรียกผู้ปกป้องแทน",
+              "traditional_chinese": "召喚 1 個軍團士兵。\n若你的英雄等級為 3 或以上，改為召喚 1 個天道使者。",
+              "turkish": "Bir Lejyoner çağır.\nKahramanın 3 veya daha yüksek seviyedeyse onun yerine bir Savunucu çağır."
+            },
+            "old": "Summon a Legionnaire.\nIf your Hero is level 3 or more, Summon a Vindicator instead.",
+            "old_i18n": {
+              "brazilian": "Summon a Legionnaire.\nIf your Hero is level 3 or more, Summon a Vindicator instead.",
+              "french": "Summon a Legionnaire.\nIf your Hero is level 3 or more, Summon a Vindicator instead.",
+              "german": "Summon a Legionnaire.\nIf your Hero is level 3 or more, Summon a Vindicator instead.",
+              "italian": "Summon a Legionnaire.\nIf your Hero is level 3 or more, Summon a Vindicator instead.",
+              "japanese": "Summon a Legionnaire.\nIf your Hero is level 3 or more, Summon a Vindicator instead.",
+              "korean": "Summon a Legionnaire.\nIf your Hero is level 3 or more, Summon a Vindicator instead.",
+              "polish": "Summon a Legionnaire.\nIf your Hero is level 3 or more, Summon a Vindicator instead.",
+              "simplified_chinese": "Summon a Legionnaire.\nIf your Hero is level 3 or more, Summon a Vindicator instead.",
+              "spanish": "Summon a Legionnaire.\nIf your Hero is level 3 or more, Summon a Vindicator instead.",
+              "thai": "Summon a Legionnaire.\nIf your Hero is level 3 or more, Summon a Vindicator instead.",
+              "traditional_chinese": "Summon a Legionnaire.\nIf your Hero is level 3 or more, Summon a Vindicator instead.",
+              "turkish": "Summon a Legionnaire.\nIf your Hero is level 3 or more, Summon a Vindicator instead."
+            }
+          }
+        ],
+        "name_key": "card.spell.neutral.reserves.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Deal 1 damage to target character and adjacent characters. Restore 1 Health to your Hero for each damage inflicted.",
+            "new_i18n": {
+              "korean": "대상 캐릭터 및 인접한 캐릭터에게 피해를 1 줍니다. 가한 피해당 내 영웅의 생명력을 1 회복합니다.",
+              "turkish": "Hedef karaktere ve bitişiğindeki karakterlere 1 hasar ver. Verilen her hasar için Kahramanına 1 Canını geri kazandır."
+            },
+            "old": "Deal 1 damage to target character and adjacent characters. Restore 1 Health to your Hero for each damage inflicted.",
+            "old_i18n": {
+              "korean": "대상 캐릭터 및 인접한 캐릭터에게 1의 피해를 줍니다. 입힌 피해당 내 영웅의 생명력을 1 회복합니다.",
+              "turkish": "Hedef karaktere ve yanındaki karakterlere 1 hasar ver. Verilen her hasar için Kahramanının 1 Canını geri kazandır."
+            }
+          }
+        ],
+        "name_key": "card.spell.prime.soul_syphon.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Whenever you cast a Water spell, Stun a random enemy character.",
+            "new_i18n": {
+              "brazilian": "Sempre que você conjurar um feitiço de Água, Atordoe um personagem inimigo aleatório.",
+              "french": "Quand vous lancez un sort d'Eau, étourdit un personnage ennemi aléatoire.",
+              "german": "Immer wenn du einen Wasserzauber wirkst, betäubst du einen zufälligen gegnerischen Charakter.",
+              "italian": "Ogni volta che lanci un incantesimo d'acqua, stordisci un personaggio nemico casuale.",
+              "japanese": "水の呪文を唱えるたび、ランダムな敵キャラクターをスタンさせる。",
+              "korean": "물 주문을 시전할 때마다 무작위 적 캐릭터를 기절시킵니다.",
+              "polish": "Za każdym razem, gdy rzucasz zaklęcie Wody, ogłuszasz losową wrogą postać.",
+              "simplified_chinese": "每当你施放水系法术时，眩晕一个随机敌方角色。",
+              "spanish": "Cuando lanzas un hechizo de agua, aturde a un personaje enemigo aleatorio.",
+              "thai": "เมื่อใดก็ตามที่คุณร่ายคาถาวารี สตันตัวละครศัตรูแบบสุ่ม",
+              "traditional_chinese": "每當你施放水系法術時，暈眩一個隨機敵方角色。",
+              "turkish": "Bir Su büyüsü yaptığında rastgele bir düşman karakteri Sersemlet."
+            },
+            "old": "Whenever you cast a Water spell, Stun a random enemy character.",
+            "old_i18n": {
+              "brazilian": "Após esta criatura ser atacada por uma criatura, Atordoe o atacante.",
+              "french": "Quand cette créature est attaquée par une autre, étourdit l'assaillant.",
+              "german": "Nachdem diese Kreatur von einer Kreatur angegriffen wurde, betäubt sie den Angreifer.",
+              "italian": "Dopo che questa creatura viene attaccata da una creatura, stordisci l'attaccante.",
+              "japanese": "このクリーチャーがクリーチャーから攻撃された後、攻撃者にスタンを与える。",
+              "korean": "이 생물이 다른 생물에게 공격받은 후, 공격한 생물을 기절시킵니다.",
+              "polish": "Gdy ta istota zostanie zaatakowaną przez inną istotę, ogłuszasz napastnika.",
+              "simplified_chinese": "该单位受到单位攻击后，眩晕攻击者。",
+              "spanish": "Después de que esta criatura sea atacada por otra, aturde al atacante.",
+              "thai": "หลังจากสิ่งมีชีวิตนี้ถูกสิ่งมีชีวิตโจมตี สตันผู้โจมตี",
+              "traditional_chinese": "此生物被生物攻擊後，暈眩攻擊者。",
+              "turkish": "Bu yaratık bir yaratık tarafından saldırıya uğradığında saldırganı Sersemlet."
+            }
+          }
+        ],
+        "name_key": "card.unit.coral_priestess.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "name",
+            "new": "Fire Goat",
+            "new_i18n": {
+              "brazilian": "Cabra de Fogo",
+              "french": "Bouc de Feu",
+              "german": "Feuerziege",
+              "italian": "Capra di fuoco",
+              "japanese": "炎のヤギ",
+              "korean": "화염 염소",
+              "polish": "Ognista Koza",
+              "simplified_chinese": "火羊",
+              "spanish": "Cabra de fuego",
+              "thai": "แพะไฟ",
+              "traditional_chinese": "火焰山羊",
+              "turkish": "Ateş Keçisi"
+            },
+            "old": "Fire Goat",
+            "old_i18n": {
+              "brazilian": "Fire Goat",
+              "french": "Fire Goat",
+              "german": "Fire Goat",
+              "italian": "Fire Goat",
+              "japanese": "Fire Goat",
+              "korean": "Fire Goat",
+              "polish": "Fire Goat",
+              "simplified_chinese": "Fire Goat",
+              "spanish": "Fire Goat",
+              "thai": "Fire Goat",
+              "traditional_chinese": "Fire Goat",
+              "turkish": "Fire Goat"
+            }
+          },
+          {
+            "field": "desc",
+            "new": "Whenever you cast a Fire spell, gain 1 Gold.",
+            "new_i18n": {
+              "brazilian": "Sempre que você conjurar um feitiço de Fogo, ganhe 1 de Ouro.",
+              "french": "Quand vous lancez un sort de Feu, gagne 1 Or.",
+              "german": "Immer wenn du einen Feuerzauber wirkst, erhältst du 1 Gold.",
+              "italian": "Ogni volta che lanci un incantesimo di fuoco, ottieni 1 moneta d'oro.",
+              "japanese": "自分が炎の呪文を唱えるたびに、ゴールドを1獲得する。",
+              "korean": "화염 주문을 시전할 때마다 금을 1 얻습니다.",
+              "polish": "Za każdym razem, gdy rzucasz zaklęcie Ognia, zyskujesz 1 szt. złota.",
+              "simplified_chinese": "每当你施放火系法术时，获得 1 枚金币。",
+              "spanish": "Cuando lanzas un hechizo de fuego, proporciona 1 de oro.",
+              "thai": "เมื่อใดก็ตามที่คุณร่ายคาถาไฟ จะได้รับทอง 1 เหรียญ",
+              "traditional_chinese": "每當你施放火焰法術時，獲得 +1/+1。",
+              "turkish": "Bir Ateş büyüsü yaptığında 1 Altın kazanırsın."
+            },
+            "old": "Whenever you cast a Fire spell, gain 1 Gold.",
+            "old_i18n": {
+              "brazilian": "Whenever you cast a Fire spell, gain 1 Gold.",
+              "french": "Whenever you cast a Fire spell, gain 1 Gold.",
+              "german": "Whenever you cast a Fire spell, gain 1 Gold.",
+              "italian": "Whenever you cast a Fire spell, gain 1 Gold.",
+              "japanese": "Whenever you cast a Fire spell, gain 1 Gold.",
+              "korean": "Whenever you cast a Fire spell, gain 1 Gold.",
+              "polish": "Whenever you cast a Fire spell, gain 1 Gold.",
+              "simplified_chinese": "Whenever you cast a Fire spell, gain 1 Gold.",
+              "spanish": "Whenever you cast a Fire spell, gain 1 Gold.",
+              "thai": "Whenever you cast a Fire spell, gain 1 Gold.",
+              "traditional_chinese": "Whenever you cast a Fire spell, gain 1 Gold.",
+              "turkish": "Whenever you cast a Fire spell, gain 1 Gold."
+            }
+          }
+        ],
+        "name_key": "card.unit.fire_goat.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Surge\nDeploy: Summon a Fragile copy of target friendly creature. Recall the target.",
+            "new_i18n": {
+              "french": "Ruée\nDéploiement : Invoque une copie fragile de la créature alliée ciblée. Rappelle la cible."
+            },
+            "old": "Surge\nDeploy: Summon a Fragile copy of target friendly creature. Recall the target.",
+            "old_i18n": {
+              "french": "Afflux\nDéploiement : Invoque une copie fragile de la créature alliée ciblée. Rappelle la cible."
+            }
+          }
+        ],
+        "name_key": "card.unit.kabuki_illusionist.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Surge\nUnstoppable",
+            "new_i18n": {
+              "french": "Ruée\nInarrêtable"
+            },
+            "old": "Surge\nUnstoppable",
+            "old_i18n": {
+              "french": "Afflux\nInarrêtable"
+            }
+          }
+        ],
+        "name_key": "card.unit.kabuki_infiltrator.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Surge\nDeploy: Reduce target creature's Attack by 2 this round.",
+            "new_i18n": {
+              "french": "Ruée\nDéploiement : Réduit l'Attaque de la créature ciblée de 2 à cette manche."
+            },
+            "old": "Surge\nDeploy: Reduce target creature's Attack by 2 this round.",
+            "old_i18n": {
+              "french": "Afflux\nDéploiement : Réduit l'Attaque de la créature ciblée de 2 à cette manche."
+            }
+          }
+        ],
+        "name_key": "card.unit.kabuki_seductress.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Deploy: Shelve a creature with Surge.",
+            "new_i18n": {
+              "french": "Déploiement : Réserve une créature avec Ruée."
+            },
+            "old": "Deploy: Shelve a creature with Surge.",
+            "old_i18n": {
+              "french": "Déploiement : Réserve une créature avec Afflux."
+            }
+          }
+        ],
+        "name_key": "card.unit.kabuki_sentry.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Surge",
+            "new_i18n": {
+              "french": "Ruée"
+            },
+            "old": "Surge",
+            "old_i18n": {
+              "french": "Afflux"
+            }
+          }
+        ],
+        "name_key": "card.unit.kirin.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "name",
+            "new": "Madcap Imp",
+            "new_i18n": {
+              "brazilian": "Diabrete Louco",
+              "french": "Diablotin capricieux",
+              "german": "Verrückter Kobold",
+              "italian": "Folletto stravagante",
+              "japanese": "狂騒インプ",
+              "korean": "매드캡 임프",
+              "polish": "Szurnięty Imp",
+              "simplified_chinese": "莽撞小恶魔",
+              "spanish": "Diablillo loco",
+              "thai": "ภูตจิ๋วจอมซน",
+              "traditional_chinese": "瘋狂小鬼",
+              "turkish": "Zıpır İblis"
+            },
+            "old": "Madcap Imp",
+            "old_i18n": {
+              "brazilian": "Madcap Imp",
+              "french": "Madcap Imp",
+              "german": "Madcap Imp",
+              "italian": "Madcap Imp",
+              "japanese": "Madcap Imp",
+              "korean": "Madcap Imp",
+              "polish": "Madcap Imp",
+              "simplified_chinese": "Madcap Imp",
+              "spanish": "Madcap Imp",
+              "thai": "Madcap Imp",
+              "traditional_chinese": "Madcap Imp",
+              "turkish": "Madcap Imp"
+            }
+          },
+          {
+            "field": "desc",
+            "new": "Deploy: If you have dealt damage to the enemy Hero this turn, draw the bottom card of your opponent's deck. It costs 1 less.",
+            "new_i18n": {
+              "brazilian": "Posicionar: Se você tiver causado dano ao Herói inimigo neste turno, compre a carta de baixo do deck do seu adversário. Ela custa 1 a menos.",
+              "french": "Déploiement : Si vous avez infligé des dégâts au héros ennemi à ce tour, piochez la carte au bas du deck de votre adversaire. Elle coûte -1.",
+              "german": "Einsatz: Wenn du dem gegnerischen Helden in diesem Zug Schaden zugefügt hast, ziehe die unterste Karte des Decks deines Gegners. Sie kostet 1 weniger.",
+              "italian": "Schieramento: Se hai inflitto danni all'eroe nemico in questo turno, pesca la carta in fondo al mazzo del tuo avversario. Costa 1 in meno.",
+              "japanese": "配備：このターンに敵ヒーローにダメージを与えていた場合、相手のデッキの一番下のカードを引く。コストは1減る。",
+              "korean": "배치: 이번 턴에 적 영웅에게 피해를 가했다면 상대 덱 맨 아래의 카드를 뽑습니다. 그 카드의 비용이 1 감소합니다.",
+              "polish": "Rozmieszczenie: jeśli w tej turze zadasz obrażenia wrogiemu Bohaterowi, dobierasz dolną kartę z talii przeciwnika. Kosztuje ona o 1 szt. złota mniej.",
+              "simplified_chinese": "部署：如果你在本回合对敌方英雄造成过伤害，则从对手牌组底部抽 1 张牌。该牌费用减少 1。",
+              "spanish": "Despliegue: Si has infligido daño al héroe enemigo en este turno, roba la carta inferior del mazo de tu oponente. Cuesta 1 menos.",
+              "thai": "วางพล: หากคุณสร้างความเสียหายให้กับฮีโร่ฝ่ายศัตรูในเทิร์นนี้ จั่วการ์ดใบล่างสุดจากสำรับของฝ่ายตรงข้าม การ์ดใบนั้นจะมีค่าใช้น้อยลง 1",
+              "traditional_chinese": "部署：如果你在本回合已對敵方英雄造成傷害，從對方牌組抽取最下方的牌，使其費用減少 1。",
+              "turkish": "Yerleştirme: Bu tur düşman Kahramana hasar verdiysen rakibinin destesinin en altındaki kartı çek. Bu kartın maliyeti 1 azalır."
+            },
+            "old": "Deploy: If you have dealt damage to the enemy Hero this turn, draw the bottom card of your opponent's deck. It costs 1 less.",
+            "old_i18n": {
+              "brazilian": "Deploy: If you have dealt damage to the enemy Hero this turn, draw the bottom card of your opponent's deck. It costs 1 less.",
+              "french": "Deploy: If you have dealt damage to the enemy Hero this turn, draw the bottom card of your opponent's deck. It costs 1 less.",
+              "german": "Deploy: If you have dealt damage to the enemy Hero this turn, draw the bottom card of your opponent's deck. It costs 1 less.",
+              "italian": "Deploy: If you have dealt damage to the enemy Hero this turn, draw the bottom card of your opponent's deck. It costs 1 less.",
+              "japanese": "Deploy: If you have dealt damage to the enemy Hero this turn, draw the bottom card of your opponent's deck. It costs 1 less.",
+              "korean": "Deploy: If you have dealt damage to the enemy Hero this turn, draw the bottom card of your opponent's deck. It costs 1 less.",
+              "polish": "Deploy: If you have dealt damage to the enemy Hero this turn, draw the bottom card of your opponent's deck. It costs 1 less.",
+              "simplified_chinese": "Deploy: If you have dealt damage to the enemy Hero this turn, draw the bottom card of your opponent's deck. It costs 1 less.",
+              "spanish": "Deploy: If you have dealt damage to the enemy Hero this turn, draw the bottom card of your opponent's deck. It costs 1 less.",
+              "thai": "Deploy: If you have dealt damage to the enemy Hero this turn, draw the bottom card of your opponent's deck. It costs 1 less.",
+              "traditional_chinese": "Deploy: If you have dealt damage to the enemy Hero this turn, draw the bottom card of your opponent's deck. It costs 1 less.",
+              "turkish": "Deploy: If you have dealt damage to the enemy Hero this turn, draw the bottom card of your opponent's deck. It costs 1 less."
+            }
+          }
+        ],
+        "name_key": "card.unit.madcap_imp.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Deploy: Recall Target creature, artifact or building.",
+            "new_i18n": {
+              "polish": "Rozmieszczenie: nakazujesz Powrót wybranej istocie, artefaktowi lub budynkowi."
+            },
+            "old": "Deploy: Recall Target creature, artifact or building.",
+            "old_i18n": {
+              "polish": "Rozmieszczenie: Przywołujesz wybraną istotę, artefakt lub budynek."
+            }
+          }
+        ],
+        "name_key": "card.unit.mizu_kami.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "name",
+            "new": "Naga Tide Master",
+            "new_i18n": {
+              "polish": "Mistrz Przypływu Nag"
+            },
+            "old": "Naga Tide Master",
+            "old_i18n": {
+              "polish": "Mistrz Przypływu Naga"
+            }
+          }
+        ],
+        "name_key": "card.unit.naga_tide_master.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "name",
+            "new": "Naga Warrior",
+            "new_i18n": {
+              "polish": "Wojownik Nag"
+            },
+            "old": "Naga Warrior",
+            "old_i18n": {
+              "polish": "Wojownik Naka"
+            }
+          }
+        ],
+        "name_key": "card.unit.naga_warrior.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "name",
+            "new": "Naga Yokujin",
+            "new_i18n": {
+              "polish": "Yokujin Nag"
+            },
+            "old": "Naga Yokujin",
+            "old_i18n": {
+              "polish": "Yokujin Naga"
+            }
+          }
+        ],
+        "name_key": "card.unit.naga_yokujin.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Surge\nIf this card is Recalled, it costs 3 less.",
+            "new_i18n": {
+              "brazilian": "Surto\nSe esta carta for Devolvida, ela custa 3 a menos.",
+              "french": "Ruée\nSi cette carte est rappelée, elle coûte -3 à cette manche.",
+              "italian": "Picco\nSe questa carta viene richiamata, costa 3 in meno.",
+              "japanese": "サージ\nこのカードがリコールされた場合、コストが3減少する。",
+              "korean": "급습\n이 카드를 되부르면 비용이 3 감소합니다.",
+              "polish": "Wezbranie\nJeśli nakażesz tej karcie Powrót, będzie kosztować o 3 szt. złota mniej.",
+              "simplified_chinese": "激涌\n如果这张牌被召回，则其费用减少 3。",
+              "spanish": "Sobrecarga\nSi esta carta se retira, cuesta 3 menos.",
+              "thai": "ระเบิดพลัง\nหากการ์ดใบนี้ถูกเรียกกลับ จะมีค่าใช้น้อยลง 3",
+              "traditional_chinese": "奇襲\n如果此牌被召回，使其費用減少 3。",
+              "turkish": "Taşma\nBu kart Geri Çağrılırsa 3 daha az maliyete sahip olur."
+            },
+            "old": "Surge\nIf this card is Recalled, it costs 3 less.",
+            "old_i18n": {
+              "brazilian": "Surto\nSe esta carta for Devolvida, ela custa 3 a menos nesta rodada.",
+              "french": "Afflux\nSi cette carte est rappelée, elle coûte -3 à cette manche.",
+              "italian": "Picco\nSe questa carta viene richiamata, costa 3 in meno in questo round.",
+              "japanese": "サージ\nこのカードがリコールされた場合、このラウンドのコストが3減少する。",
+              "korean": "급습\n이 카드를 되부르면 이번 라운드에 비용이 3 감소합니다.",
+              "polish": "Wezbranie\nJeśli nakażesz tej karcie Powrót, w tej rundzie będzie kosztować o 3 szt. złota mniej.",
+              "simplified_chinese": "激涌\n如果这张牌被召回，则其在本回合内费用减少 3。",
+              "spanish": "Sobrecarga\nSi esta carta se retira, cuesta 3 menos en esta ronda.",
+              "thai": "ระเบิดพลัง\nหากการ์ดใบนี้ถูกเรียกกลับ จะมีค่าใช้น้อยลง 3 ในรอบนี้",
+              "traditional_chinese": "奇襲\n如果此牌被召回，使其本回合費用減少 3。",
+              "turkish": "Taşma\nBu kart Geri Çağrılırsa bu tur 3 daha az maliyete sahip olur."
+            }
+          }
+        ],
+        "name_key": "card.unit.sayama_dune_prowler.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Ranged\nFlanking: Draw a creature with Surge and give it +1/+1.",
+            "new_i18n": {
+              "brazilian": "Longo Alcance\nFlanqueio: Compre uma criatura com Surto e conceda a ela +1/+1.",
+              "french": "Portée\nContournement : Pioche une créature avec Ruée et lui donne +1/+1.",
+              "german": "Fernkampf\nFlankieren: Ziehe eine Kreatur mit Aufbruch und verleihe ihr +1/+1.",
+              "italian": "A distanza\nFiancheggiamento: Pesca una creatura con Picco e conferiscile +1/+1.",
+              "japanese": "遠距離\n側面攻撃：サージを持つクリーチャーを1体引き、それに+1/+1を付与する。",
+              "korean": "원거리\n측면 공격: 급습 능력을 가진 생물을 뽑고 +1/+1을 부여합니다.",
+              "polish": "Atak z dystansu\nFlankowanie: dobierasz istotę z Wezbraniem i przyznajesz jej +1/+1.",
+              "simplified_chinese": "远程\n侧翼攻击：抽取 1 张拥有激涌的单位牌，并使其获得 +1/+1。",
+              "spanish": "Largo alcance\nFlanqueo: Roba una criatura con Sobrecarga y le proporciona +1/+1.",
+              "thai": "ระยะไกล\nตีขนาบ: จั่วสิ่งมีชีวิตที่มีสถานะระเบิดพลัง และมอบ +1/+1 ให้กับสิ่งมีชีวิตนั้น",
+              "traditional_chinese": "遠程\n側擊：抽取一個擁有奇襲的生物牌，並賦予其 +1/+1。",
+              "turkish": "Menzilli\nYandan Saldırı: Taşma özelliğine sahip bir yaratık çek ve ona +1/+1 ver."
+            },
+            "old": "Ranged\nFlanking: Draw a creature with Surge and give it +1/+1.",
+            "old_i18n": {
+              "brazilian": "Longo Alcance\nFlanqueio: Compre uma criatura com Surto.",
+              "french": "Portée\nContournement : Piochez une créature avec Afflux.",
+              "german": "Fernkampf\nFlankieren: Ziehe eine Kreatur mit Aufbruch.",
+              "italian": "A distanza\nFiancheggiamento: Pesca una creatura con Picco.",
+              "japanese": "遠距離\n側面攻撃：サージを持つクリーチャーを1体引く。",
+              "korean": "원거리\n측면 공격: 급습 능력을 지닌 생물을 뽑습니다.",
+              "polish": "Atak z dystansu\nFlankowanie: dobierasz istotę z Wezbraniem.",
+              "simplified_chinese": "远程\n侧翼攻击：抽取 1 张拥有激涌的单位牌。",
+              "spanish": "Largo alcance\nFlanqueo: Roba una criatura con Sobrecarga.",
+              "thai": "ระยะไกล\nตีโอบ: จั่วสิ่งมีชีวิตที่มีสถานะระเบิดพลัง",
+              "traditional_chinese": "遠程\n側擊：抽取一個擁有奇襲的生物。",
+              "turkish": "Menzilli\nYandan Saldırı: Taşma özelliğine sahip bir yaratık çek."
+            }
+          }
+        ],
+        "name_key": "card.unit.sayama_stalker.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Creatures in your hand have Surge.",
+            "new_i18n": {
+              "french": "Les créatures de votre main ont Ruée."
+            },
+            "old": "Creatures in your hand have Surge.",
+            "old_i18n": {
+              "french": "Les créatures de votre main ont Afflux."
+            }
+          }
+        ],
+        "name_key": "card.unit.shalan_voice_of_the_lotus.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Surge\nProtector",
+            "new_i18n": {
+              "french": "Ruée\nProtecteur"
+            },
+            "old": "Surge\nProtector",
+            "old_i18n": {
+              "french": "Afflux\nProtecteur"
+            }
+          }
+        ],
+        "name_key": "card.unit.shark_bodyguard.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Unstoppable\nStrike on Hero: Steal 3 gold from your opponent.",
+            "new_i18n": {
+              "french": "Inarrêtable\nFrappe contre le héros : Vole 3 Or à votre adversaire.",
+              "german": "Unaufhaltsam\nSchlag auf Helden: Stiehlt deinem Gegner 3 Gold.",
+              "italian": "Inarrestabile\nColpo all'eroe: Ruba 3 monete d'oro al tuo avversario.",
+              "korean": "저지 불가\n영웅 타격 시: 상대에게서 금 3을 훔칩니다.",
+              "polish": "Niepowstrzymanie\nUderzenie w Bohatera: kradniesz przeciwnikowi 3 szt. złota.",
+              "spanish": "Imparable\nGolpe a héroe: Roba 3 de oro a tu oponente."
+            },
+            "old": "Unstoppable\nStrike on Hero: Steal 3 gold from your opponent.",
+            "old_i18n": {
+              "french": "Inarrêtable\nFrappe le héros : Vole 3 Or à votre adversaire.",
+              "german": "Unaufhaltsam\nSchlagheld: Stiehlt deinem Gegner 3 Gold.",
+              "italian": "Inarrestabile\nColpo eroe: Ruba 3 monete d'oro al tuo avversario.",
+              "korean": "저지 불가\n영웅 타격: 상대에게서 금을 3 훔칩니다.",
+              "polish": "Niepowstrzymanie\nAtak bohatera: kradniesz 3 szt. złota od przeciwnika.",
+              "spanish": "Imparable\nHéroe de ataque: Roba 3 de oro a tu oponente."
+            }
+          }
+        ],
+        "name_key": "card.unit.shinobi_thief.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Deploy: Recall target friendly creature and reduce its cost by 1.",
+            "new_i18n": {
+              "polish": "Rozmieszczenie: nakazujesz Powrót wybranej sojuszniczej istocie i zmniejszasz jej koszt o 1."
+            },
+            "old": "Deploy: Recall target friendly creature and reduce its cost by 1.",
+            "old_i18n": {
+              "polish": "Rozmieszczenie: przywołujesz wybraną sojuszniczą istotę i zmniejszasz jej koszt o 1."
+            }
+          }
+        ],
+        "name_key": "card.unit.stream_singer.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Immune to Spells\nBefore attacking a character, Stun it.",
+            "new_i18n": {
+              "polish": "Odporność na zaklęcia\nPrzed atakiem na postać ogłuszasz ją."
+            },
+            "old": "Immune to Spells\nBefore attacking a character, Stun it.",
+            "old_i18n": {
+              "polish": "Odporność na zaklęcia\nPrzed atakiem na postać ogłusza ją."
+            }
+          }
+        ],
+        "name_key": "card.unit.unmei_kami.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Deploy: Recall target friendly creature, and if you do, summon a Waterfall Guardians.",
+            "new_i18n": {
+              "polish": "Rozmieszczenie: nakazujesz Powrót wybranej sojuszniczej istocie. Jeśli to zrobisz, przywołujesz Strażników Wodospadu."
+            },
+            "old": "Deploy: Recall target friendly creature, and if you do, summon a Waterfall Guardians.",
+            "old_i18n": {
+              "polish": "Rozmieszczenie: nakazujesz Powrót wybranej sojusznicze istocie. Jeśli to zrobisz, przywołujesz Strażników Wodospadu."
+            }
+          }
+        ],
+        "name_key": "card.unit.ushio_naga.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "After attacking, Recall the attacked target if it is still alive.",
+            "new_i18n": {
+              "brazilian": "Após atacar, Devolva o alvo atacado se ele ainda estiver vivo.",
+              "english": "After attacking, Recall the attacked target if it is still alive.",
+              "french": "Après avoir attaqué, rappelle la cible attaquée si elle est encore en vie.",
+              "polish": "Po ataku nakazujesz Powrót zaatakowanemu celowi, jeśli nadal żyje.",
+              "simplified_chinese": "攻击后，如果攻击目标仍然存活，则使其被召回。",
+              "spanish": "Después de atacar, retira al objetivo atacado, si sigue vivo.",
+              "traditional_chinese": "攻擊後，如果被攻擊的目標仍然存活，則將其召回。",
+              "turkish": "Saldırdıktan sonra, saldırılan hedef hâlâ hayattaysa onu Geri Çağır."
+            },
+            "old": "After attacking, Recall the attack target if it is still alive.",
+            "old_i18n": {
+              "brazilian": "Após atacar, Devolva o alvo do ataque se ele ainda estiver vivo.",
+              "english": "After attacking, Recall the attack target if it is still alive.",
+              "french": "Après avoir attaqué, rappelle la cible de l'attaque si elle est encore en vie.",
+              "polish": "Po ataku nakazujesz Powrót celowi ataku, jeśli nadal żyje.",
+              "simplified_chinese": "攻击后，如果攻击目标仍然存活，则召回该目标。",
+              "spanish": "Después de atacar, retira al objetivo del ataque, si sigue vivo.",
+              "traditional_chinese": "攻擊後，如果攻擊目標仍然存活，則將其召回。",
+              "turkish": "Saldırdıktan sonra, saldırı hedefi hâlâ hayattaysa onu Geri Çağır."
+            }
+          }
+        ],
+        "name_key": "card.unit.venerable_kappa.name"
+      },
+      {
+        "fields": [
+          {
+            "field": "desc",
+            "new": "Fly, Surge\nDeploy: Recall all other friendly creatures. Gain 1 Gold for each.",
+            "new_i18n": {
+              "french": "Vol, Ruée\nDéploiement : Rappelle toutes les autres créatures alliées. Gagne 1 Or pour chacune."
+            },
+            "old": "Fly, Surge\nDeploy: Recall all other friendly creatures. Gain 1 Gold for each.",
+            "old_i18n": {
+              "french": "Vol, Afflux\nDéploiement : Rappelle toutes les autres créatures alliées. Gagne 1 Or pour chacune."
+            }
+          }
+        ],
+        "name_key": "card.unit.yukiko_seeker_of_honor.name"
+      }
+    ],
+    "date": "2026-12-24",
+    "hidden_change_count": 0,
+    "initial": false,
+    "removed": [],
+    "rotation_week": "2026-12-22",
+    "unreleased_added": [],
+    "version": "9.1.1652",
     "version_known": true
   }
 ]
